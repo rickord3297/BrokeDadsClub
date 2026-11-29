@@ -16,7 +16,7 @@ import {
 } from "@/lib/guide-pagination";
 import { getLiveResources } from "@/lib/printables";
 import {
-  getGuidesForBrowse,
+  getGuides,
   partitionGuidesForBrowse,
   toGuideListItem,
 } from "@/lib/guides";
@@ -84,7 +84,7 @@ export default async function GuidesPage({
 }) {
   const params = await searchParams;
   const page = parseGuidePage(params);
-  const guides = getGuidesForBrowse();
+  const guides = getGuides();
   const categories = GUIDE_PILLARS.map((pillar) => pillar.category).filter(
     (category) => guides.some((guide) => guide.category === category),
   );

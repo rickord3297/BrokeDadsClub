@@ -127,6 +127,15 @@ export function compareGuidesForBrowse(
   );
 }
 
+function compareNewestFirst(
+  a: { publishedAt: string },
+  b: { publishedAt: string },
+): number {
+  return (
+    new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
+  );
+}
+
 export function partitionGuidesForBrowse<T extends { slug: string; publishedAt: string }>(
   guides: T[],
   now: Date = new Date(),
@@ -140,7 +149,7 @@ export function partitionGuidesForBrowse<T extends { slug: string; publishedAt: 
       current.push(guide);
     }
   }
-  current.sort((a, b) => compareGuidesForBrowse(a, b, now));
-  pastSeason.sort((a, b) => compareGuidesForBrowse(a, b, now));
+  current.sort(compareNewestFirst);
+  pastSeason.sort(compareNewestFirst);
   return { current, pastSeason };
 }

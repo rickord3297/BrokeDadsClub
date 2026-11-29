@@ -94,7 +94,7 @@ export function GuideCard({
                 ) : null}
               </p>
               <span
-                className="inline-flex h-10 items-center rounded-full bg-pine px-4 text-sm font-semibold text-paper transition group-hover:bg-pine-2"
+                className="inline-flex h-10 shrink-0 items-center whitespace-nowrap rounded-full bg-pine px-4 text-sm font-semibold text-paper transition group-hover:bg-pine-2"
                 aria-hidden
               >
                 Read the guide
@@ -155,8 +155,8 @@ export function GuideCard({
               ))}
             </ul>
           ) : null}
-          <div className="mt-4 flex items-end justify-between gap-3 border-t border-rule/80 pt-4">
-            <p className="text-xs text-ink-soft/80">
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-rule/80 pt-4">
+            <p className="min-w-0 text-xs leading-5 text-ink-soft/80">
               <time dateTime={guide.publishedAt}>
                 Published {formatDate(guide.publishedAt)}
               </time>
@@ -172,7 +172,7 @@ export function GuideCard({
               ) : null}
             </p>
             <span
-              className="inline-flex h-10 items-center rounded-full bg-pine px-4 text-sm font-semibold text-paper transition group-hover:bg-pine-2"
+              className="inline-flex h-10 shrink-0 items-center whitespace-nowrap rounded-full bg-pine px-4 text-sm font-semibold text-paper transition group-hover:bg-pine-2"
               aria-hidden
             >
               Read the guide
