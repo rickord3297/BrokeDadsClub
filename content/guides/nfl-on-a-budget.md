@@ -2,7 +2,7 @@
 title: NFL on a budget
 slug: nfl-on-a-budget
 seoTitle: "NFL on a Budget: Watch, Stadium, Watch Party, Fantasy | Broke Dads Club"
-description: "NFL Sundays without wrecking the month: how to watch without stacking apps, when the stadium is vacation money, a home watch party that still feels like game day, and fantasy with your kid."
+description: "NFL Sundays on one paycheck: watch without stacking apps, treat the stadium as vacation money, and keep a home watch party or fantasy with your kid."
 excerpt: Four ways to do football season without pretending $1,475 is "just tickets." Pick the lane that fits this paycheck.
 category: Money
 readTime: 5 min
