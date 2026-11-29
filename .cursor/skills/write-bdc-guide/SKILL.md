@@ -99,6 +99,15 @@ faq:
 - Soft shop links only if the user asks. Do not insert product callouts into guides.
 - **Never use em dashes or en dashes.** They read as fake/AI. Prefer a period, comma, colon, parentheses, or a plain hyphen in ranges (`15-45`, `$150-$200`). For labeled lists write `**Label:** rest` (colon), not a long dash.
 
+## Factual pricing (required)
+
+Whenever a guide quotes grocery, gear, or household prices, verify current real-world prices before writing. Do not guess or reuse stale numbers from memory.
+
+- Check real listings across major retailers readers actually use: **Walmart, Target, Amazon, Whole Foods** (and Aldi/Costco when relevant).
+- Name the store, pack size, and tier when it changes the math (for example: Great Value frozen bone-in thighs vs boneless skinless, 73/27 vs 85/15 ground beef, regular vs cage-free eggs).
+- When prices vary by tier or region, give the verified low-end baseline and the upgraded/leaner option or a tight real range rather than one invented number.
+- Note that prices move by zip code and week; keep the math honest and reproducible.
+
 ## Impact (skim weight + scripts)
 
 Articles render markdown blockquotes (`>`) as styled callout boxes on the site. Use them on purpose.
