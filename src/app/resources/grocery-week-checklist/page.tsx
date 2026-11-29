@@ -82,7 +82,8 @@ export default function GroceryWeekChecklistPage() {
           <p className="mt-3 text-base leading-7">
             <strong>Seven dinners for 3-4 people.</strong> Every item covers
             two nights, so nothing gets bought for one dinner. This cart came to
-            $44.04 at Walmart in October 2026.
+            $42.58 at Walmart in November 2026 using standard cuts (or about
+            $52.41 with boneless chicken, leaner beef, and cage-free eggs).
           </p>
           <p className="mt-3 text-base leading-7 text-ink-soft">
             Breakfast and lunch are a separate line: oats, peanut butter, two

@@ -9,7 +9,7 @@ excerpt: >-
 category: Money
 readTime: 7 min
 publishedAt: '2026-08-04'
-updatedAt: "2026-11-07"
+updatedAt: "2026-11-29"
 priceYear: 2026
 priceRefreshBy: "2027-08-01"
 status: published
@@ -32,9 +32,11 @@ shop:
 faq:
   - question: Can you really feed a family for $47 a week?
     answer: >-
-      Dinners, yes. Seven dinners for four came to $44.04 at Walmart in October
-      2026. Breakfast and lunch are a separate line, about $28 more, so the whole
-      week lands near $72 for a family with young kids.
+      Dinners, yes. Seven dinners for four came to $42.58 at Walmart in November
+      2026 using standard cuts (or about $52.41 if you upgrade to boneless
+      chicken, leaner beef, and cage-free eggs). Breakfast and lunch are a
+      separate line, about $28 more, so the whole week lands near $71-$80 for a
+      family with young kids.
   - question: How do you make one pack of chicken cover two meals?
     answer: >-
       Cook the whole pack the first night and eat half. Pull the rest off the bone
@@ -50,13 +52,13 @@ faq:
       targets, so you can check it off in the aisle.
 takeaways:
   - Every item covers two dinners, so nothing is bought for one night
-  - Seven dinners for four came to $44.04 at Walmart
+  - Seven dinners for four came to $42.58 at Walmart (or ~$52.41 with leaner cuts)
 action: Write this week's two-night pairs on the fridge before you shop.
 ---
 
 You do not need a 37-step meal-prep Sunday. You need a cart where nothing is bought for one night.
 
-That is the whole trick. One pack of chicken is Monday's dinner and Tuesday's quesadillas. One pound of ground beef is Wednesday's spaghetti and Thursday's taco bowls. One bag of potatoes is two dinners. Buy for pairs, not for nights, and seven dinners for a family of four came to **$44.04 at Walmart** in October 2026.
+That is the whole trick. One pack of chicken is Monday's dinner and Tuesday's quesadillas. One pound of ground beef is Wednesday's spaghetti and Thursday's taco bowls. One bag of potatoes is two dinners. Buy for pairs, not for nights, and seven dinners for a family of four came to **$42.58 at Walmart** in November 2026 (or about **$52.41** if you prefer boneless chicken, leaner beef, and cage-free eggs).
 
 This is a dinner plan for about 3-4 people. Breakfast and lunch are a separate line, priced out further down, because a list that claims to cover every meal for four people on $47 is not being honest with you. Print the [free grocery-week checklist](/resources/grocery-week-checklist) if you want the cart on the fridge.
 
@@ -69,27 +71,37 @@ This is the grocery hub. Two related guides go deeper on one piece each:
 
 ## The cart
 
-Store brand, Walmart prices checked October 10, 2026. Your store will be a little different. The shape will not.
+Store brand, Walmart prices checked November 29, 2026. Your store will be a little different. The shape will not.
 
 | Item | Price | Covers |
 |---|---|---|
-| Chicken thighs, bone-in, 4 lb bag | $7.96 | Mon + Tue |
-| Ground beef, 1 lb | $6.44 | Wed + Thu |
-| Eggs, 18 count | $2.47 | Fri + Sun |
+| Chicken thighs, bone-in, 4 lb bag (Great Value frozen, $1.99/lb; fresh Tyson bone-in family pack ~$7.08 at $1.77/lb) | $7.96 | Mon + Tue |
+| Ground beef, 1 lb (73% lean / 27% fat tray) | $5.44 | Wed + Thu |
+| Eggs, 18 count (Great Value Large White) | $2.47 | Fri + Sun |
 | Black beans, 2 cans | $1.72 | Thu + Sat |
 | Shredded cheddar, 16 oz | $3.48 | Tue + Thu + Sat |
 | Burrito tortillas, 8 count | $2.12 | Tue |
-| Long grain rice, 5 lb | $2.48 | Mon + Thu + Sun |
+| Long grain rice, 5 lb (Great Value Enriched) | $3.52 | Mon + Thu + Sun |
 | Spaghetti, 1 lb | $1.24 | Wed |
 | Pasta sauce, 24 oz | $1.97 | Wed |
 | Salsa, 16 oz | $1.97 | Tue + Thu |
-| Russet potatoes, 5 lb | $3.97 | Fri + Sat |
+| Russet potatoes, 5 lb (Fresh Whole Russet) | $2.47 | Fri + Sat |
 | Yellow onions, 3 lb | $2.78 | Mon + Wed + Fri + Sun |
 | Frozen mixed vegetables, 4 bags | $3.92 | Mon + Wed + Sat + Sun |
 | White bread, 1 loaf | $1.52 | Fri |
-| **Total** | **$44.04** | **7 dinners for 4** |
+| **Total** | **$42.58** | **7 dinners for 4** |
 
-That is about $1.47 a plate. Fourteen items. You walk out with leftovers for next week too: about 3 lb of rice, half a loaf, a few eggs, an onion.
+That is about $1.52 a plate. Fourteen items. The five core staples (chicken, beef, eggs, rice, potatoes) come to **$21.86**, and you still walk out with leftovers for next week: about 3 lb of rice, half a loaf, a few eggs, an onion.
+
+### Upgraded cuts and leaner picks
+
+If you prefer boneless/skinless chicken, leaner ground beef, and cage-free eggs, here is the real Walmart math on those same five core staples (**~$31.69** instead of $21.86, putting the full 14-item cart near **$52.41**):
+
+- **Chicken thighs (4 lb):** ~$15.68 (Freshness Guaranteed boneless skinless at $3.92/lb, or ~$12.88 in a family pack at $3.22/lb)
+- **Ground beef (1 lb):** $7.42-$7.97 (85% lean tray at $7.42, or 93% lean tray at $7.97)
+- **Eggs (18 ct):** $2.76-$3.93 (Great Value Cage-Free XL at $2.76, or Marketside Cage-Free Brown at $3.93)
+- **Rice (5 lb):** $3.52 (Great Value Long Grain, 5 lb)
+- **Potatoes (5 lb):** $2.47 (Russet, 5 lb; or $5.54 for a 5 lb bag of red potatoes)
 
 Oil, salt, and whatever seasoning is already in the cabinet are assumed. If the pantry is truly empty, a bottle of oil is the first add.
 
