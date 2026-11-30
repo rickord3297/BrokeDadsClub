@@ -9,7 +9,7 @@ excerpt: >-
 category: Money
 readTime: 6 min
 publishedAt: "2026-11-30"
-updatedAt: "2026-11-25"
+updatedAt: "2026-11-30"
 status: scheduled
 priceYear: 2026
 priceRefreshBy: "2027-09-01"
@@ -21,11 +21,11 @@ keywords:
   - free santa visit photo package cost
   - one santa photo not the package
 related:
+  - the-tree-is-one-price
   - the-list-is-one-name
   - the-dad-tax
   - explaining-we-cant-go
   - birthday-party-math
-  - the-book-fair-is-one-number
 takeaways:
   - The visit is often free. The package is the bill
   - Buy one digital pose, then leave. Wallets are a second cart
@@ -107,7 +107,7 @@ If there is no picture, say that in the same breath. Do not apologize in the foo
 
 > Say: "We saw Santa. The picture can wait."
 
-A short no is the same muscle as [explaining we can't go](/guides/explaining-we-cant-go). A photo package does not come out of the gift name, and the gift name does not become a reason to add wallets.
+A short no is the same muscle as [explaining we can't go](/guides/explaining-we-cant-go). A photo package does not come out of the gift name, and the gift name does not become a reason to add wallets. The tree is a separate errand in [the tree is one price](/guides/the-tree-is-one-price).
 
 > Remember: One file, then you leave. December 24 is the last chair, not an upgrade deadline.
 

@@ -21,11 +21,11 @@ keywords:
   - doordash gift card for a teacher
   - teacher tumbler vs a handwritten card
 related:
-  - the-class-party-signup-is-one-job
+  - the-list-is-one-name
+  - the-label-is-one-date
   - the-dad-tax
   - explaining-we-cant-go
-  - the-book-fair-is-one-number
-  - the-list-is-one-name
+  - the-class-party-signup-is-one-job
 takeaways:
   - The card your kid writes is the thank-you before break
   - A $15 to $30 tumbler is a second gift. December is still coming

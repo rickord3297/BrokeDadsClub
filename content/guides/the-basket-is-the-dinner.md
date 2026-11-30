@@ -9,7 +9,7 @@ excerpt: >-
 category: Money
 readTime: 6 min
 publishedAt: "2026-11-06"
-updatedAt: "2026-10-31"
+updatedAt: "2026-11-30"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-10-01"
@@ -22,6 +22,7 @@ keywords:
   - how much to spend on thanksgiving dinner
 related:
   - four-seats-or-one-car
+  - the-car-leaves-before-noon
   - the-47-dollar-grocery-week
   - explaining-we-cant-go
   - the-dad-tax
@@ -93,7 +94,7 @@ The basket already has stuffing, potatoes, a vegetable, and, at Walmart or Aldi,
 
 Write the store on the fridge before you park. If the bird is not in yet, wait for the day the list is actually the list. Do not pre-build a cart of stand-ins and then buy the basket too.
 
-Getting there is a different cut. Seats versus the car is in [four seats or one car](/guides/four-seats-or-one-car). If you are staying home, this basket is the grocery version of that same decision. A normal week still uses the pair-the-nights plan in [the $47 grocery week](/guides/the-47-dollar-grocery-week). If the visit is not happening, the short no is in [explaining we can't go](/guides/explaining-we-cant-go). The wider pattern, small adds that become a real bill, is the [dad tax](/guides/the-dad-tax).
+Getting there is a different cut. Seats versus the car is in [four seats or one car](/guides/four-seats-or-one-car). The hours to avoid on the drive are in [the car leaves before noon](/guides/the-car-leaves-before-noon). If you are staying home, this basket is the grocery version of that same decision. A normal week still uses the pair-the-nights plan in [the $47 grocery week](/guides/the-47-dollar-grocery-week). If the visit is not happening, the short no is in [explaining we can't go](/guides/explaining-we-cant-go). The wider pattern, small adds that become a real bill, is the [dad tax](/guides/the-dad-tax).
 
 > Say: "One store. One list. I'm not doing a second cart."
 

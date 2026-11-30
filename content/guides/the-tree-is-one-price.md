@@ -9,7 +9,7 @@ excerpt: >-
 category: Money
 readTime: 6 min
 publishedAt: "2026-11-27"
-updatedAt: "2026-11-22"
+updatedAt: "2026-11-30"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-10-01"
@@ -21,11 +21,11 @@ keywords:
   - one christmas tree budget
   - flat price tree vs per foot farm
 related:
+  - the-photo-is-one-pose
   - the-list-is-one-name
   - the-dad-tax
   - explaining-we-cant-go
   - the-calendar-is-two-dollars
-  - the-book-fair-is-one-number
 takeaways:
   - The $49.98 pre-lit window ended November 25. Do not buy a second tree
   - One height and one price. Seven feet at $16 a foot is $112
@@ -111,7 +111,7 @@ The lot is a menu. You are taking one tree home.
 
 > To your kid: "That one is past the number."
 
-You do not owe a speech about wholesale prices. This is the same shape as [the calendar is two dollars](/guides/the-calendar-is-two-dollars) and [the book fair is one number](/guides/the-book-fair-is-one-number). One number, then you leave. The longer version is in [talking to kids about money](/guides/talking-to-kids-about-money).
+You do not owe a speech about wholesale prices. This is the same shape as [the calendar is two dollars](/guides/the-calendar-is-two-dollars) and [the book fair is one number](/guides/the-book-fair-is-one-number). One number, then you leave. The mall version is [the photo is one pose](/guides/the-photo-is-one-pose). The longer version is in [talking to kids about money](/guides/talking-to-kids-about-money).
 
 ## Before you leave
 

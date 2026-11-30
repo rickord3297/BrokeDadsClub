@@ -21,7 +21,7 @@ keywords:
   - store bought food for class parties
   - nut free drinks for a class party
 related:
-  - the-lonely-dad
+  - the-card-is-the-gift
   - one-halloween-costume-not-three-events
   - dont-say-yes-to-team-parent-first-huddle
   - the-dad-tax
