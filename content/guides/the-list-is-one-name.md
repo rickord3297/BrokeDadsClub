@@ -9,7 +9,7 @@ excerpt: >-
 category: Money
 readTime: 6 min
 publishedAt: "2026-11-18"
-updatedAt: "2026-11-13"
+updatedAt: "2026-12-01"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-10-01"
@@ -21,11 +21,12 @@ keywords:
   - how much to spend on one christmas toy
   - yahtzee candy land black friday price
 related:
+  - the-photo-is-one-pose
+  - the-tree-is-one-price
+  - the-card-is-the-gift
   - the-calendar-is-two-dollars
-  - the-book-fair-is-one-number
   - the-dad-tax
   - talking-to-kids-about-money
-  - the-porch-bowl-is-one-bag
 takeaways:
   - A $5 game is the gift. A $128 TV is a second cart
   - Three sale dates still get one name
@@ -105,7 +106,7 @@ The ad is a menu. You are not taking the whole menu home.
 
 > To your kid: "Pick one. We'll get that one."
 
-If the name they want is past the number on your note, say that. You do not owe a speech about three sale dates. The longer version is in [talking to kids about money](/guides/talking-to-kids-about-money). Same shape as [the book fair is one number](/guides/the-book-fair-is-one-number) and [the calendar is two dollars](/guides/the-calendar-is-two-dollars). This one is the sale.
+If the name they want is past the number on your note, say that. You do not owe a speech about three sale dates. The longer version is in [talking to kids about money](/guides/talking-to-kids-about-money). Same shape as [the book fair is one number](/guides/the-book-fair-is-one-number) and [the calendar is two dollars](/guides/the-calendar-is-two-dollars). December uses the same rule for [the tree is one price](/guides/the-tree-is-one-price) and [the photo is one pose](/guides/the-photo-is-one-pose). A teacher thank-you is not this cart. That one is [the card is the gift](/guides/the-card-is-the-gift). This one is the sale.
 
 > To your kid: "That one's past the number."
 
