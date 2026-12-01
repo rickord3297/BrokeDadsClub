@@ -113,6 +113,7 @@ const RELATED_HOOKS: Record<string, string> = {
   "the-tree-is-one-price": "If the lot wants a taller tree than the stand",
   "the-photo-is-one-pose": "If the Santa line wants a photo package",
   "the-label-is-one-date": "If the counter wants Express for a gift that can wait",
+  "the-envelope-is-five-dollars": "If the holiday shop envelope wants every name",
 };
 
 export function relatedGuideHook(slug: string, category: string): string {
