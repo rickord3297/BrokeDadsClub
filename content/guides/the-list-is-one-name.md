@@ -9,7 +9,7 @@ excerpt: >-
 category: Money
 readTime: 6 min
 publishedAt: "2026-11-18"
-updatedAt: "2026-11-13"
+updatedAt: "2026-12-02"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-10-01"
@@ -21,10 +21,13 @@ keywords:
   - how much to spend on one christmas toy
   - yahtzee candy land black friday price
 related:
+  - the-tree-is-one-price
+  - the-photo-is-one-pose
+  - the-label-is-one-date
   - the-calendar-is-two-dollars
-  - the-book-fair-is-one-number
   - the-dad-tax
   - talking-to-kids-about-money
+  - the-book-fair-is-one-number
   - the-porch-bowl-is-one-bag
 takeaways:
   - A $5 game is the gift. A $128 TV is a second cart
@@ -123,6 +126,6 @@ If the name they want is past the number on your note, say that. You do not owe 
 
 ## The point
 
-Broke does not mean broken. A $5 game under the tree is a real gift. The second sale is how a list with one name becomes the cart you did not mean to fill.
+Broke does not mean broken. A $5 game under the tree is a real gift. The tree itself is one height and one price: [the tree is one price](/guides/the-tree-is-one-price). The Santa line is one digital pose, not a package: [the photo is one pose](/guides/the-photo-is-one-pose). The second sale is how a list with one name becomes the cart you did not mean to fill.
 
 > Remember: Write the name, then close the tab.

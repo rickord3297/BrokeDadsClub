@@ -9,7 +9,7 @@ excerpt: >-
 category: Money
 readTime: 6 min
 publishedAt: "2026-11-09"
-updatedAt: "2026-11-04"
+updatedAt: "2026-12-02"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-10-01"
@@ -21,6 +21,7 @@ keywords:
   - advent calendar on a budget for kids
   - when to start opening an advent calendar
 related:
+  - the-tree-is-one-price
   - the-47-dollar-grocery-week
   - the-basket-is-the-dinner
   - the-book-fair-is-one-number
@@ -91,7 +92,7 @@ Write the number down the way you capped a school book fair. One number, decided
 
 Advent 2026 starts Sunday, November 29. A 24-door calendar opened on December 1 runs through December 24. Bought the week of November 4, the box sits in a cabinet for most of a month.
 
-That month is how "we might as well get the good one" starts. The good one is a gift. This aisle is not the gift list. You do not open a door on November 9 because the store stocked the box in November.
+That month is how "we might as well get the good one" starts. The good one is a gift. This aisle is not the gift list. The tree is not this aisle either. One height and one price is [the tree is one price](/guides/the-tree-is-one-price). You do not open a door on November 9 because the store stocked the box in November.
 
 > Remember: A calendar bought in November lives in a closet until December.
 

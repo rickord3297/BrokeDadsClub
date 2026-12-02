@@ -1,7 +1,7 @@
 ---
 title: The tree is one price
 slug: the-tree-is-one-price
-seoTitle: "Christmas Tree: One Price | Broke Dads Club"
+seoTitle: "Real Christmas Tree Price in 2026 | Broke Dads Club"
 description: "Home Depot's $49.98 pre-lit sale ended on November 25. A real tree is one height and one price. Seven feet at $16 a foot is $112, not the flat $60 tree."
 excerpt: >-
   Home Depot's $49.98 pre-lit sale ended November 25. If you are buying a
@@ -9,7 +9,7 @@ excerpt: >-
 category: Money
 readTime: 6 min
 publishedAt: "2026-11-27"
-updatedAt: "2026-11-22"
+updatedAt: "2026-12-02"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-10-01"
@@ -21,6 +21,7 @@ keywords:
   - one christmas tree budget
   - flat price tree vs per foot farm
 related:
+  - the-photo-is-one-pose
   - the-list-is-one-name
   - the-dad-tax
   - explaining-we-cant-go

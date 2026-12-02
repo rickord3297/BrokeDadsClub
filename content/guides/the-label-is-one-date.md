@@ -1,7 +1,7 @@
 ---
 title: The label is one date
 slug: the-label-is-one-date
-seoTitle: "Holiday Shipping: One Date | Broke Dads Club"
+seoTitle: "USPS Holiday Shipping Deadlines 2026 | Broke Dads Club"
 description: "USPS says mail overseas and most military gifts by December 9. Lower 48 Ground Advantage is December 17. Write one date, ship one box, and skip Express."
 excerpt: >-
   Hanukkah starts December 4, so that gift is a local buy. Overseas and most

@@ -9,7 +9,7 @@ excerpt: >-
 category: Money
 readTime: 6 min
 publishedAt: "2026-11-21"
-updatedAt: "2026-11-16"
+updatedAt: "2026-12-02"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-01-15"
@@ -21,6 +21,7 @@ keywords:
   - doordash gift card for a teacher
   - teacher tumbler vs a handwritten card
 related:
+  - the-envelope-is-five-dollars
   - the-class-party-signup-is-one-job
   - the-dad-tax
   - explaining-we-cant-go
