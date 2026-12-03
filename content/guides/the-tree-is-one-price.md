@@ -1,7 +1,7 @@
 ---
 title: The tree is one price
 slug: the-tree-is-one-price
-seoTitle: "Christmas Tree: One Price | Broke Dads Club"
+seoTitle: "Real Christmas Tree Price in 2026 | Broke Dads Club"
 description: "Home Depot's $49.98 pre-lit sale ended on November 25. A real tree is one height and one price. Seven feet at $16 a foot is $112, not the flat $60 tree."
 excerpt: >-
   Home Depot's $49.98 pre-lit sale ended November 25. If you are buying a
@@ -9,7 +9,7 @@ excerpt: >-
 category: Money
 readTime: 6 min
 publishedAt: "2026-11-27"
-updatedAt: "2026-11-22"
+updatedAt: "2026-12-03"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-10-01"
@@ -21,6 +21,7 @@ keywords:
   - one christmas tree budget
   - flat price tree vs per foot farm
 related:
+  - the-photo-is-one-pose
   - the-list-is-one-name
   - the-dad-tax
   - explaining-we-cant-go
@@ -97,7 +98,7 @@ If the $60 trees are picked over, you do not owe the upgrade. A shorter tree tha
 
 Lights you already own are this year's lights. The $5.98 box was inside the November 5 through 25 sale. A new strand because you are in the parking lot is how one tree becomes a cart.
 
-Same shape as [the list is one name](/guides/the-list-is-one-name). The toy ad is a different trip. Do not tour both on Friday. A small yes on the way to the car is the [dad tax](/guides/the-dad-tax): the tree was the plan, and the wreath was the bill.
+Same shape as [the list is one name](/guides/the-list-is-one-name). The toy ad is a different trip. Do not tour both on Friday. The Santa line is a different receipt. One pose, then leave: [the photo is one pose](/guides/the-photo-is-one-pose). A small yes on the way to the car is the [dad tax](/guides/the-dad-tax): the tree was the plan, and the wreath was the bill.
 
 USA Today also said some Home Depot real trees could be delivered, sometimes free, from November 19 through 23. That window is already over. Friday is the lot, or it is the closet.
 
