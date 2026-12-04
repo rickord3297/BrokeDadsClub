@@ -11,7 +11,7 @@ category: Money
 readTime: 6 min
 publishedAt: "2026-12-03"
 updatedAt: "2026-11-28"
-status: scheduled
+status: published
 priceYear: 2026
 priceRefreshBy: "2027-09-01"
 keywords:
