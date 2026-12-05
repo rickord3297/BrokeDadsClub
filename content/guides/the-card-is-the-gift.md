@@ -9,7 +9,7 @@ excerpt: >-
 category: Money
 readTime: 6 min
 publishedAt: "2026-11-21"
-updatedAt: "2026-11-16"
+updatedAt: "2026-12-05"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-01-15"
@@ -21,6 +21,7 @@ keywords:
   - doordash gift card for a teacher
   - teacher tumbler vs a handwritten card
 related:
+  - the-label-is-one-date
   - the-class-party-signup-is-one-job
   - the-dad-tax
   - explaining-we-cant-go
@@ -110,4 +111,4 @@ If you added the $5 card, say that in the same breath. Do not apologize for the 
 
 ## The point
 
-Broke doesn't mean broken. Write the sentence this weekend. Slide it into the backpack. Leave the tumbler in the tab. December can have one gift if you still want one. This week has a card.
+Broke doesn't mean broken. Write the sentence this weekend. Slide it into the backpack. Leave the tumbler in the tab. December can have one gift if you still want one. If it has to be mailed, [the label is one date](/guides/the-label-is-one-date) is one box and one send-by date. This week has a card.

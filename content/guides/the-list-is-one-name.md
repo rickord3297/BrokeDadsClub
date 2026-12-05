@@ -9,7 +9,7 @@ excerpt: >-
 category: Money
 readTime: 6 min
 publishedAt: "2026-11-18"
-updatedAt: "2026-11-13"
+updatedAt: "2026-12-05"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-10-01"
@@ -21,6 +21,8 @@ keywords:
   - how much to spend on one christmas toy
   - yahtzee candy land black friday price
 related:
+  - the-label-is-one-date
+  - the-envelope-is-five-dollars
   - the-calendar-is-two-dollars
   - the-book-fair-is-one-number
   - the-dad-tax
@@ -123,6 +125,6 @@ If the name they want is past the number on your note, say that. You do not owe 
 
 ## The point
 
-Broke does not mean broken. A $5 game under the tree is a real gift. The second sale is how a list with one name becomes the cart you did not mean to fill.
+Broke does not mean broken. A $5 game under the tree is a real gift. The second sale is how a list with one name becomes the cart you did not mean to fill. If that one gift has to be mailed, [the label is one date](/guides/the-label-is-one-date) is the send-by date. Skip Express.
 
 > Remember: Write the name, then close the tab.
