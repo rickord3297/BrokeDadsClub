@@ -21,6 +21,7 @@ keywords:
   - doordash gift card for a teacher
   - teacher tumbler vs a handwritten card
 related:
+  - the-envelope-is-five-dollars
   - the-class-party-signup-is-one-job
   - the-dad-tax
   - explaining-we-cant-go
@@ -95,6 +96,8 @@ This is the same shape as the class party sheet. One job, then stop. That plan i
 If the number stings, the line is a no, not a budget speech. [Explaining we can't go](/guides/explaining-we-cant-go) is the same muscle. The [dad tax](/guides/the-dad-tax) is the pile these $15 asks join.
 
 The kid's own present is a different list. One name, then close the ad: [the list is one name](/guides/the-list-is-one-name). A teacher bottle does not come out of that name, and that name does not become a teacher gift.
+
+The shop envelope in the backpack is a different five dollars. One name, and the $12.50 row stays on the table. [The envelope is five dollars](/guides/the-envelope-is-five-dollars).
 
 > Remember: One thank-you. Not a November gift and a December gift.
 
