@@ -21,6 +21,7 @@ keywords:
   - store bought food for class parties
   - nut free drinks for a class party
 related:
+  - the-ticket-is-one-adult
   - the-lonely-dad
   - one-halloween-costume-not-three-events
   - dont-say-yes-to-team-parent-first-huddle
@@ -98,6 +99,8 @@ They may want you in the room. That is a fair want. It is not the same as a debt
 If you are staying, say that too, and do not also promise the fancy snack on the way in. One job.
 
 > Remember: Missing the party is not missing your kid.
+
+A winter concert is a different sheet, and it is not another snack slot. The flyers checked for December 2026 put the door at $10. Advance seats are $5, $7, or $8 through Friday, December 11. One adult is the concert. [The ticket is one adult](/guides/the-ticket-is-one-adult).
 
 ## The point
 
