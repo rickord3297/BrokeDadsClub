@@ -21,6 +21,7 @@ keywords:
   - how much to spend on one christmas toy
   - yahtzee candy land black friday price
 related:
+  - the-label-is-one-date
   - the-calendar-is-two-dollars
   - the-book-fair-is-one-number
   - the-dad-tax
@@ -106,6 +107,8 @@ The ad is a menu. You are not taking the whole menu home.
 > To your kid: "Pick one. We'll get that one."
 
 If the name they want is past the number on your note, say that. You do not owe a speech about three sale dates. The longer version is in [talking to kids about money](/guides/talking-to-kids-about-money). Same shape as [the book fair is one number](/guides/the-book-fair-is-one-number) and [the calendar is two dollars](/guides/the-calendar-is-two-dollars). This one is the sale.
+
+If that one name lives in another house, mail it on one date. Overseas and most military mail is Wednesday, December 9. Lower 48 Ground Advantage is December 17. The short version is [the label is one date](/guides/the-label-is-one-date). Express is a late fee.
 
 > To your kid: "That one's past the number."
 
