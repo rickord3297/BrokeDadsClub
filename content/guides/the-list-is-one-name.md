@@ -21,6 +21,7 @@ keywords:
   - how much to spend on one christmas toy
   - yahtzee candy land black friday price
 related:
+  - the-label-is-one-date
   - the-calendar-is-two-dollars
   - the-book-fair-is-one-number
   - the-dad-tax
@@ -120,6 +121,8 @@ If the name they want is past the number on your note, say that. You do not owe 
 - Two kids means two names. It does not mean two stores.
 
 > Say: "One name. Then I'm done."
+
+If that one name has to leave the house, give it one date. Lower 48 Ground Advantage is December 17. If the box is going overseas and you missed December 9, the express date is December 16. [The label is one date](/guides/the-label-is-one-date).
 
 ## The point
 

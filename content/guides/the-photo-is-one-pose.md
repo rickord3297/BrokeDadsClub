@@ -21,6 +21,7 @@ keywords:
   - free santa visit photo package cost
   - one santa photo not the package
 related:
+  - the-ticket-is-one-adult
   - the-list-is-one-name
   - the-dad-tax
   - explaining-we-cant-go
@@ -110,6 +111,8 @@ If there is no picture, say that in the same breath. Do not apologize in the foo
 A short no is the same muscle as [explaining we can't go](/guides/explaining-we-cant-go). A photo package does not come out of the gift name, and the gift name does not become a reason to add wallets.
 
 > Remember: One file, then you leave. December 24 is the last chair, not an upgrade deadline.
+
+The winter concert is the other December door. These school flyers posted a $10 door. Advance seats are $5, $7, or $8 through Friday, December 11. Buy one adult. [The ticket is one adult](/guides/the-ticket-is-one-adult).
 
 ## The point
 
