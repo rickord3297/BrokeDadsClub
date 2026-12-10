@@ -115,6 +115,8 @@ const RELATED_HOOKS: Record<string, string> = {
   "the-label-is-one-date": "If the counter wants Express for a gift that can wait",
   "the-envelope-is-five-dollars": "If the holiday shop envelope wants every name",
   "the-ticket-is-one-adult": "If the winter concert wants a row of adults",
+  "the-swap-is-five-dollars": "If the class swap wants ten dollars",
+  "the-bow-is-the-sweater": "If ugly sweater day wants a new sweater",
 };
 
 export function relatedGuideHook(slug: string, category: string): string {
