@@ -1,0 +1,70 @@
+# One-shot opener for the Dec 11 SEO branch. Deletes itself, then opens the PR.
+name: Open SEO PR
+
+on:
+  push:
+    branches:
+      - cursor/seo-dec11-links-79d1
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  open:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: cursor/seo-dec11-links-79d1
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Remove this opener
+        run: |
+          if [ -f .github/workflows/open-seo-pr.yml ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git rm .github/workflows/open-seo-pr.yml
+            git commit -m "Remove one-shot SEO PR opener"
+            git push
+          fi
+
+      - name: Open the pull request
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const head = "cursor/seo-dec11-links-79d1";
+            const { data: existing } = await github.rest.pulls.list({
+              owner,
+              repo,
+              head: `${owner}:${head}`,
+              state: "open",
+            });
+            if (existing.length) {
+              core.info(`Already open: ${existing[0].html_url}`);
+              return;
+            }
+            const { data: pr } = await github.rest.pulls.create({
+              owner,
+              repo,
+              title: "SEO: Keep Going hooks, NFL meta, and December links",
+              head,
+              base: "main",
+              body: [
+                "## Summary",
+                "- Add specific Keep Going lines for five published guides that were falling back to a generic category hook.",
+                "- Shorten the NFL hub meta description from 189 characters to 129 so the snippet is no longer cut off.",
+                "- Link the live holiday shop guide from the teacher-gift guide, and the live winter-concert guide from the Santa photo guide. The Dec 12 class swap and Dec 15 sweater guide are related slugs only, so they show up in Keep Going after they go live and do not 404 today.",
+                "",
+                "`npm run build` passed (guide markdown check and Next.js production build).",
+                "",
+                "## Test plan",
+                "- [ ] Teacher gift guide links to the holiday shop guide, and Keep Going lists it.",
+                "- [ ] Santa photo guide links to the winter concert guide.",
+                "- [ ] Holiday shop Keep Going does not show the class swap until Dec 12. Concert Keep Going does not show the sweater guide until Dec 15.",
+                "- [ ] NFL guide meta description is the full 129-character line.",
+              ].join("\n"),
+            });
+            core.info(`Opened ${pr.html_url}`);
