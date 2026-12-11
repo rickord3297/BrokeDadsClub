@@ -117,6 +117,11 @@ const RELATED_HOOKS: Record<string, string> = {
   "the-ticket-is-one-adult": "If the winter concert wants a row of adults",
   "the-swap-is-five-dollars": "If the class swap wants ten dollars",
   "the-bow-is-the-sweater": "If ugly sweater day wants a new sweater",
+  "dropping-one-activity-so-the-week-can-breathe": "If the week needs one less activity",
+  "packing-school-lunch-without-a-guilt-spiral": "If school lunch is a second grocery trip",
+  "second-grocery-trip-blows-the-week": "If a second grocery trip is blowing the week",
+  "the-after-school-collapse-is-not-a-bad-kid": "If pickup ends in a meltdown",
+  "when-you-yelled-and-youre-the-last-one-awake": "If you yelled and you are still awake",
 };
 
 export function relatedGuideHook(slug: string, category: string): string {

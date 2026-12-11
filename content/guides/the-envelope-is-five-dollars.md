@@ -21,6 +21,7 @@ keywords:
   - what to tell your kid at the school gift shop
   - cheap school christmas shop one gift
 related:
+  - the-swap-is-five-dollars
   - the-book-fair-is-one-number
   - the-card-is-the-gift
   - the-list-is-one-name

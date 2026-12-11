@@ -21,6 +21,7 @@ keywords:
   - what to tell your kid if you miss the concert
   - cheap school concert ticket one adult
 related:
+  - the-bow-is-the-sweater
   - the-donut-ends-at-the-bell
   - the-photo-is-one-pose
   - the-card-is-the-gift

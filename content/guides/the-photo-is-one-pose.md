@@ -9,7 +9,7 @@ excerpt: >-
 category: Money
 readTime: 6 min
 publishedAt: "2026-11-30"
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-11"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-09-01"
@@ -21,6 +21,7 @@ keywords:
   - free santa visit photo package cost
   - one santa photo not the package
 related:
+  - the-ticket-is-one-adult
   - the-list-is-one-name
   - the-dad-tax
   - explaining-we-cant-go
@@ -108,6 +109,8 @@ If there is no picture, say that in the same breath. Do not apologize in the foo
 > Say: "We saw Santa. The picture can wait."
 
 A short no is the same muscle as [explaining we can't go](/guides/explaining-we-cant-go). A photo package does not come out of the gift name, and the gift name does not become a reason to add wallets.
+
+The winter concert is a different door. One adult is the ticket. [The ticket is one adult](/guides/the-ticket-is-one-adult).
 
 > Remember: One file, then you leave. December 24 is the last chair, not an upgrade deadline.
 
