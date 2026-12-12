@@ -24,7 +24,7 @@ related:
   - the-list-is-one-name
   - the-dad-tax
   - explaining-we-cant-go
-  - birthday-party-math
+  - the-ticket-is-one-adult
   - the-book-fair-is-one-number
 takeaways:
   - The visit is often free. The package is the bill
@@ -110,6 +110,8 @@ If there is no picture, say that in the same breath. Do not apologize in the foo
 A short no is the same muscle as [explaining we can't go](/guides/explaining-we-cant-go). A photo package does not come out of the gift name, and the gift name does not become a reason to add wallets.
 
 > Remember: One file, then you leave. December 24 is the last chair, not an upgrade deadline.
+
+A school winter concert is a different line. One adult at the advance price, then you are done. [The ticket is one adult](/guides/the-ticket-is-one-adult).
 
 ## The point
 

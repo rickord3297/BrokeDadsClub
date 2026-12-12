@@ -5,9 +5,8 @@ publishedAt: "2026-10-30"
 title: Youth sports all-in cost worksheet
 seoTitle: "Free Youth Sports Cost Worksheet (Printable Budget Checklist)"
 description: >-
-  Free printable youth sports cost worksheet: registration, processing fees,
-  gear, travel, photos, volunteer buyout, team fees, and a misc buffer. Add the
-  all-in number before you click pay.
+  Free youth sports cost worksheet: registration, fees, gear, travel, photos,
+  and a buffer. Write the all-in number before you click pay.
 excerpt: >-
   Signup is the down payment. Write every line, add the all-in number, and send
   one email before anyone clicks pay.

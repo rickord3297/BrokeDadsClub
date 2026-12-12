@@ -24,7 +24,7 @@ related:
   - the-class-party-signup-is-one-job
   - the-dad-tax
   - explaining-we-cant-go
-  - the-book-fair-is-one-number
+  - the-envelope-is-five-dollars
   - the-list-is-one-name
 takeaways:
   - The card your kid writes is the thank-you before break
@@ -97,6 +97,8 @@ If the number stings, the line is a no, not a budget speech. [Explaining we can'
 The kid's own present is a different list. One name, then close the ad: [the list is one name](/guides/the-list-is-one-name). A teacher bottle does not come out of that name, and that name does not become a teacher gift.
 
 > Remember: One thank-you. Not a November gift and a December gift.
+
+The school holiday shop is a different five dollars. One name in the envelope, not a tumbler for the teacher. [The envelope is five dollars](/guides/the-envelope-is-five-dollars).
 
 ## What you tell your kid
 

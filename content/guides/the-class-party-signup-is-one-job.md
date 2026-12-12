@@ -21,7 +21,7 @@ keywords:
   - store bought food for class parties
   - nut free drinks for a class party
 related:
-  - the-lonely-dad
+  - the-swap-is-five-dollars
   - one-halloween-costume-not-three-events
   - dont-say-yes-to-team-parent-first-huddle
   - the-dad-tax
@@ -88,6 +88,8 @@ Do it in the reply, not in a long apology. You are handing back slots someone el
 If money is the pinch, pick the cheapest named slot that is still sealed and allowed. Drinks and pretzels usually beat cupcakes. If every remaining slot is a bakery order, your job is the short no, not a speech about the budget. [Dad tax examples](/guides/the-dad-tax) are the same shape: one yes feels tiny until it sits next to the costume.
 
 Lunch packing is a different problem, and it already has a ceiling in [packing school lunch without a guilt spiral](/guides/packing-school-lunch-without-a-guilt-spiral). Do not let a class party reset that number for one Friday.
+
+A December class swap is one gift, not the whole sheet. Five dollars, then stop. [The swap is five dollars](/guides/the-swap-is-five-dollars).
 
 ## What you tell your kid
 
