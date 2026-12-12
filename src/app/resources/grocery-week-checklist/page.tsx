@@ -12,7 +12,7 @@ export const metadata: Metadata = resourcePageMetadata(resource);
 const cart = [
   {
     group: "Protein",
-    target: "about $19",
+    target: "about $18",
     paidName: "paid-protein",
     items: [
       { name: "check-thighs", label: "Chicken thighs, bone-in, 4 lb bag (Mon + Tue)" },
@@ -127,7 +127,7 @@ export default function GroceryWeekChecklistPage() {
         <div>
           <h2 className="font-display text-3xl">The cart</h2>
           <p className="mt-3 text-base leading-7 text-ink-soft">
-            Store brand, Walmart prices from October 2026: $44.04 total. Skip
+            Store brand, Walmart prices from November 2026: $42.58 total. Skip
             anything you already have. Type what you actually paid next to the
             category target.
           </p>

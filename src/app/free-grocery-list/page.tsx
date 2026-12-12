@@ -9,11 +9,11 @@ import { site } from "@/lib/site";
 import preview from "../../../public/lead-magnets/grocery-reset-trunk-kit-preview.jpg";
 
 export const metadata: Metadata = {
-  title: "Free grocery list: 7 family dinners for $44",
+  title: "Free grocery list: 7 family dinners for $42.58",
   description:
-    "A free one-page Walmart grocery list where every item covers two dinners. Seven family dinners came to $44.04.",
+    "A free one-page Walmart grocery list where every item covers two dinners. Seven family dinners came to $42.58.",
   openGraph: {
-    title: "Free grocery list: 7 family dinners for $44",
+    title: "Free grocery list: 7 family dinners for $42.58",
     description: "A free one-page Walmart grocery list where every item covers two dinners.",
     url: `${site.url}/free-grocery-list`,
     siteName: site.name,
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Free grocery list: 7 family dinners for $44",
+    title: "Free grocery list: 7 family dinners for $42.58",
     description: "A free one-page Walmart grocery list where every item covers two dinners.",
     images: [GROCERY_LIST_OG_IMAGE.url],
   },
@@ -70,7 +70,7 @@ export default function FreeGroceryListPage() {
             Free printable PDF
           </p>
           <h1 className="mt-3 font-display text-4xl leading-[1.1] text-ink sm:text-5xl">
-            7 family dinners for $44.
+            7 family dinners for $42.58.
           </h1>
           <p className="mt-4 max-w-xl text-lg leading-8 text-ink-soft">
             A real Walmart list where every item covers two nights. One pack of chicken
@@ -125,12 +125,12 @@ export default function FreeGroceryListPage() {
             ))}
             <li className="flex flex-col justify-center rounded-lg bg-pine px-4 py-3 text-paper">
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-gold">Total</p>
-              <p className="mt-1 font-display text-2xl">$44.04</p>
-              <p className="text-xs text-paper/75">about $1.47 a plate</p>
+              <p className="mt-1 font-display text-2xl">$42.58</p>
+              <p className="text-xs text-paper/75">about $1.52 a plate</p>
             </li>
           </ol>
           <p className="mt-5 text-xs leading-5 text-ink-soft">
-            Dinners for 3 to 4 people. Store-brand prices checked at Walmart in October 2026.
+            Dinners for 3 to 4 people. Store-brand prices checked at Walmart in November 2026.
             Your store will be a little different. Breakfast and lunch are not included.
           </p>
           <a

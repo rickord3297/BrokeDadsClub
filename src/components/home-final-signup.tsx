@@ -10,7 +10,7 @@ export function HomeFinalSignup() {
             Free grocery list
           </p>
           <h2 className="mt-2 font-display text-3xl leading-tight sm:text-4xl">
-            7 family dinners for $44. One page.
+            7 family dinners for $42.58. One page.
           </h2>
           <p className="mt-3 max-w-xl text-base leading-7 text-paper/80">
             The whole Walmart cart, which two dinners each item covers, and a swap

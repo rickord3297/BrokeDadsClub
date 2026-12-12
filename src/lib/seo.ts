@@ -16,7 +16,7 @@ export const GROCERY_LIST_OG_IMAGE = {
   url: "/og/grocery-list",
   width: 1200,
   height: 630,
-  alt: "Free grocery list: 7 family dinners for $44 at Walmart. Broke Dads Club.",
+  alt: "Free grocery list: 7 family dinners for $42.58 at Walmart. Broke Dads Club.",
 } as const;
 
 export const NOINDEX: Metadata = {

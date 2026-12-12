@@ -27,7 +27,7 @@ export const metadata: Metadata = buildPageMetadata({
 const INSIDE = [
   {
     title: "The $47 cart",
-    body: "14 items, $44.04 at Walmart in October 2026. Four groups, each with a price target and a Paid line.",
+    body: "14 items, $42.58 at Walmart in November 2026. Four groups, each with a price target and a Paid line.",
   },
   {
     title: "Seven dinners",

@@ -35,7 +35,7 @@ export const resources: Resource[] = [
     description:
       "Printable grocery checklist for seven family dinners for about $47 at Walmart: every item covers two meals, with category targets and a swap box.",
     excerpt:
-      "Seven dinners for 3-4 people, $44 at Walmart. One bag of chicken is Monday and Tuesday. Nothing gets bought for one night.",
+      "Seven dinners for 3-4 people, $42.58 at Walmart. One bag of chicken is Monday and Tuesday. Nothing gets bought for one night.",
     intro:
       "Print this before you walk into the store, or type your numbers on your phone first. Every item is paired with the two nights it covers. The swap box handles a price spike without a second trip.",
     printLabel: "Print checklist",

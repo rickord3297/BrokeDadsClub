@@ -6,10 +6,10 @@ publishedAt: "2026-10-11"
 readTime: 4 min
 excerpt: >-
   The $47 grocery week got rebuilt with real Walmart prices. Seven dinners for
-  four came to $44.04, because nothing in the cart gets bought for one night.
+  four came to $42.58, because nothing in the cart gets bought for one night.
 takeaways:
   - "Buy for pairs, not for nights. One pack of chicken is Monday's dinner and Tuesday's quesadillas."
-  - "Seven dinners for four came to $44.04 at Walmart. Breakfast and lunch are about $28 more, and we say so."
+  - "Seven dinners for four came to $42.58 at Walmart. Breakfast and lunch are about $28 more, and we say so."
   - "Cook the whole pack the first night. Leftovers you planned are dinner. Leftovers you did not plan are trash."
 featuredGuideSlug: the-47-dollar-grocery-week
 featuredGuideNote: >-
@@ -48,7 +48,7 @@ deals:
 
 The $47 grocery week had a problem. The list was cheap, but it pretended to cover every meal for four people, and no honest list does that for $47. So I took it to Walmart prices and rebuilt it around one rule: **nothing in the cart gets bought for one night.**
 
-One bag of chicken thighs is Monday's baked chicken and Tuesday's quesadillas. One pound of ground beef is Wednesday's spaghetti and Thursday's taco bowls. Eggs are Friday's breakfast for dinner and Sunday's fried rice. Seven dinners for a family of four came to **$44.04**. Breakfast and lunch run about $28 more, and the guide says so instead of hiding it.
+One bag of chicken thighs is Monday's baked chicken and Tuesday's quesadillas. One pound of ground beef is Wednesday's spaghetti and Thursday's taco bowls. Eggs are Friday's breakfast for dinner and Sunday's fried rice. Seven dinners for a family of four came to **$42.58**. Breakfast and lunch run about $28 more, and the guide says so instead of hiding it.
 
 The move that makes it work is boring: **cook the whole pack the first night.** Eat half. Put the other half in a container before anyone goes back for seconds. Leftovers you planned are dinner. Leftovers you did not plan are trash on Friday.
 

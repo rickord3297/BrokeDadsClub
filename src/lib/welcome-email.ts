@@ -28,7 +28,7 @@ export function buildWelcomeEmail(unsubscribeUrl: string): { subject: string; ht
   const text = [
     "You're in.",
     "",
-    "The grocery list is attached as a PDF, in case the download on the site didn't stick. Seven dinners for a family of four came to $44.04 at Walmart, because every item covers two nights.",
+    "The grocery list is attached as a PDF, in case the download on the site didn't stick. Seven dinners for a family of four came to $42.58 at Walmart, because every item covers two nights.",
     "",
     "HOW TO USE IT",
     ...steps.map((step) => `- ${step}`),
@@ -54,7 +54,7 @@ export function buildWelcomeEmail(unsubscribeUrl: string): { subject: string; ht
   <title>${escapeHtml(subject)}</title>
 </head>
 <body style="margin:0;padding:0;background:${PAPER};color:${INK};">
-  <div style="display:none;max-height:0;overflow:hidden;opacity:0;">Seven dinners for $44.04. The list is attached, plus what happens on Sunday.</div>
+  <div style="display:none;max-height:0;overflow:hidden;opacity:0;">Seven dinners for $42.58. The list is attached, plus what happens on Sunday.</div>
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${PAPER};">
     <tr>
       <td align="center" style="padding:24px 12px;">
@@ -68,7 +68,7 @@ export function buildWelcomeEmail(unsubscribeUrl: string): { subject: string; ht
           <tr>
             <td style="background:#fff;padding:32px;border-left:1px solid ${RULE};border-right:1px solid ${RULE};">
               <h1 style="margin:0 0 16px;font-family:Georgia,serif;font-size:28px;line-height:1.2;color:${INK};font-weight:normal;">You're in.</h1>
-              <p style="margin:0 0 18px;font-family:Georgia,serif;font-size:17px;line-height:1.65;color:${INK};">The grocery list is <strong>attached as a PDF</strong>, in case the download on the site didn't stick. Seven dinners for a family of four came to <strong>$44.04</strong> at Walmart, because every item covers two nights.</p>
+              <p style="margin:0 0 18px;font-family:Georgia,serif;font-size:17px;line-height:1.65;color:${INK};">The grocery list is <strong>attached as a PDF</strong>, in case the download on the site didn't stick. Seven dinners for a family of four came to <strong>$42.58</strong> at Walmart, because every item covers two nights.</p>
               <div style="font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:${RUST};padding-top:6px;">How to use it</div>
               <ol style="margin:10px 0 22px;padding-left:22px;font-family:Georgia,serif;font-size:16px;line-height:1.6;color:${INK};">
                 ${steps.map((step) => `<li style="margin:0 0 8px;">${escapeHtml(step)}</li>`).join("")}

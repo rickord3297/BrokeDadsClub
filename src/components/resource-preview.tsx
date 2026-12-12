@@ -130,7 +130,7 @@ function GroceryCardPreview() {
           <h3 className="mt-2 font-display text-2xl leading-tight">
             Grocery week
           </h3>
-          <p className="mt-1 text-sm text-ink-soft">7 dinners · 3-4 people · $44</p>
+          <p className="mt-1 text-sm text-ink-soft">7 dinners · 3-4 people · $42.58</p>
         </div>
         <div className="rounded-md border border-ink px-2 py-1 text-[10px] font-semibold uppercase tracking-wider">
           Print

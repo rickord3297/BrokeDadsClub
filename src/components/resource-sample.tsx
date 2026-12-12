@@ -51,7 +51,7 @@ function GrocerySample() {
         <FillLine name="s-starch" label="Starch paid" sample="$11.33" />
         <FillLine name="s-produce" label="Produce paid" sample="$6.70" />
         <FillLine name="s-pantry" label="Pantry paid" sample="$7.42" />
-        <FillLine name="s-total" label="Cart total" sample="$44.04" />
+        <FillLine name="s-total" label="Cart total" sample="$42.58" />
       </div>
       <div>
         <h2 className="font-display text-3xl">Swap this week</h2>

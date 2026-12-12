@@ -32,7 +32,7 @@ export function GET() {
             {site.name} · Free printable
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
-            <div style={{ fontSize: 76, lineHeight: 1.02, fontWeight: 800 }}>7 family dinners for $44.</div>
+            <div style={{ fontSize: 76, lineHeight: 1.02, fontWeight: 800 }}>7 family dinners for $42.58.</div>
             <div style={{ fontSize: 32, lineHeight: 1.3, color: "#f0e6d4" }}>
               The free grocery list where every item covers two nights. Walmart prices.
             </div>
@@ -69,7 +69,7 @@ export function GET() {
           ))}
           <div style={{ display: "flex", justifyContent: "space-between", marginTop: "auto", paddingTop: 18, borderTop: `2px solid ${INK}`, fontSize: 30, fontWeight: 800 }}>
             <span>Total</span>
-            <span style={{ color: PINE }}>$44.04</span>
+            <span style={{ color: PINE }}>$42.58</span>
           </div>
         </div>
       </div>

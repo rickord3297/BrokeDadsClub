@@ -2,9 +2,9 @@
 title: The $47 grocery week
 slug: the-47-dollar-grocery-week
 seoTitle: '7 Family Dinners for $47: A Real Walmart Grocery List'
-description: "Seven dinners for a family of four for about $44 at Walmart. Every item covers two meals: one pack of chicken, two nights. Real prices, real list."
+description: "Seven dinners for a family of four for $42.58 at Walmart. Every item covers two meals: one pack of chicken, two nights. Real prices, real list."
 excerpt: >-
-  Seven dinners for a family of four, about $44 at Walmart. Every item on the
+  Seven dinners for a family of four, $42.58 at Walmart. Every item on the
   list covers two meals, so nothing gets bought for one night.
 category: Money
 readTime: 7 min

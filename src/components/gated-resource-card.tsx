@@ -8,7 +8,7 @@ const TRUST_LINE =
   "Sent every Sunday at 9 AM CT. Free forever. Unsubscribe anytime.";
 
 const PREVIEW_POINTS = [
-  "Seven dinners for $44.04, every item covering two nights",
+  "Seven dinners for $42.58, every item covering two nights",
   "Swap box for store markdowns without blowing the week",
   "Fillable on your phone or print after signup",
 ];

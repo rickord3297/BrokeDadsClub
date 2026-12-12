@@ -77,7 +77,7 @@ export function ResourceLayout({
           body={
             resource.slug === "grocery-week-checklist"
               ? "This sheet stays free here. Leave your email for the PDF copy and one short dad tactic every Sunday."
-              : "Seven dinners for about $44 at Walmart. This sheet stays free here. The grocery list PDF comes with the Sunday email."
+              : "Seven dinners for $42.58 at Walmart. This sheet stays free here. The grocery list PDF comes with the Sunday email."
           }
           submitLabel="Get the free list"
           successHref={

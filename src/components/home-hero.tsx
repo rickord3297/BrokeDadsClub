@@ -21,7 +21,7 @@ export function HomeHero() {
           <p className="mt-3 max-w-2xl text-base leading-7 text-ink-soft sm:text-lg sm:leading-8">
             Get the{" "}
             <strong className="font-semibold text-ink">$47 Grocery Week Checklist</strong>
-            : 7 family dinners came to $44.04 at Walmart; $47 leaves a buffer for price
+            : 7 family dinners came to $42.58 at Walmart; $47 leaves a buffer for price
             changes. Plus our free Sunday tactical drop.
           </p>
 
@@ -53,7 +53,7 @@ export function HomeHero() {
               cardWidthClass="max-w-[19rem] lg:max-w-[22rem]"
             />
             <figcaption className="mt-4 text-center text-sm text-ink-soft">
-              The $44 dinner breakdown you get. Every item covers two nights.
+              The $42.58 dinner breakdown you get. Every item covers two nights.
             </figcaption>
           </figure>
         ) : null}

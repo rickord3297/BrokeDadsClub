@@ -19,7 +19,7 @@ First-party email stays for people who opted in. Site visitors who never signed 
 ## Creative angles (no em dashes)
 
 ### Primary: grocery list
-- Primary text: Seven dinners for about $44 at Walmart. Every item covers two nights. Free list. One Sunday email after that.
+- Primary text: Seven dinners for $42.58 at Walmart. Every item covers two nights. Free list. One Sunday email after that.
 - Headline: Get the $47 grocery week list
 - Description: Free PDF. Unsubscribe anytime.
 - Destination: `https://brokedadsclub.com/free-grocery-list`

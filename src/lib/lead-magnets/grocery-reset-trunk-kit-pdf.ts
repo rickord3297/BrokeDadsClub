@@ -33,7 +33,7 @@ const RULES = [
 const CART = [
   {
     group: "Protein",
-    target: "about $19",
+    target: "about $18",
     items: ["Chicken thighs, bone-in, 4 lb bag", "Ground beef, 1 lb", "Eggs, 18 count", "Black beans, 2 cans"],
   },
   {
@@ -82,7 +82,7 @@ const SWAPS = [
 ] as const;
 
 const PUT_BACK =
-  "Over at the register? Put back in this order: the bread, one bag of frozen veg, then the salsa. Still over? Find the items that were not on the list. Walmart prices, Oct 2026: $44.04.";
+  "Over at the register? Put back in this order: the bread, one bag of frozen veg, then the salsa. Still over? Find the items that were not on the list. Walmart prices, Nov 2026: $42.58.";
 
 type Fonts = { display: PDFFont; stamp: PDFFont; body: PDFFont; bodyBold: PDFFont };
 
