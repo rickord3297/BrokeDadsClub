@@ -2,6 +2,10 @@ import {
   GROCERY_RESET_TRUNK_KIT_TITLE,
   buildGroceryResetTrunkKitPdf,
 } from "@/lib/lead-magnets/grocery-reset-trunk-kit-pdf";
+import {
+  WEEK_DINNER_RECIPES_TITLE,
+  buildWeekDinnerRecipesPdf,
+} from "@/lib/lead-magnets/week-dinner-recipes-pdf";
 
 export type LeadMagnet = {
   slug: string;
@@ -20,6 +24,13 @@ export const LEAD_MAGNETS: Record<string, LeadMagnet> = {
     fileName: "broke-dads-club-47-grocery-reset-trunk-kit.pdf",
     source: "lead_magnet_grocery_reset_trunk_kit",
     build: buildGroceryResetTrunkKitPdf,
+  },
+  "week-dinner-recipes": {
+    slug: "week-dinner-recipes",
+    title: WEEK_DINNER_RECIPES_TITLE,
+    fileName: "broke-dads-club-7-simple-family-dinners.pdf",
+    source: "lead_magnet_week_dinner_recipes",
+    build: buildWeekDinnerRecipesPdf,
   },
 };
 

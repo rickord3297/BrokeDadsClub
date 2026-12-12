@@ -9,7 +9,7 @@ excerpt: >-
 category: Money
 readTime: 7 min
 publishedAt: '2026-08-04'
-updatedAt: "2026-11-29"
+updatedAt: "2026-12-12"
 priceYear: 2026
 priceRefreshBy: "2027-08-01"
 status: published
@@ -50,6 +50,11 @@ faq:
     answer: >-
       Yes. The free $47 grocery-week checklist has this exact cart with category
       targets, so you can check it off in the aisle.
+  - question: Can I get the dinner recipes as a fridge sheet?
+    answer: >-
+      Yes. There is a separate free download with seven simple dinners, a few
+      ingredients each, matched to this cart. It is a different signup from the
+      grocery checklist.
 takeaways:
   - Every item covers two dinners, so nothing is bought for one night
   - Seven dinners for four came to $42.58 at Walmart (or ~$52.41 with leaner cuts)
@@ -124,6 +129,8 @@ Oil, salt, and whatever seasoning is already in the cabinet are assumed. If the 
 **Sun: Fried rice.** Day-old rice from Thursday, a few eggs, onion, the last bag of veg, and any chicken that survived. This is the clean-out night. *About $2.49.*
 
 The nights add up to about $41. The other $3 is what you take home: rice, bread, eggs, and an onion for next week.
+
+Want the fridge sheet with ingredients and the move for each night? [Get the 7 dinner recipes](#meal-recipes). That is a separate signup from the grocery checklist.
 
 ## Breakfast and lunch are a separate line
 

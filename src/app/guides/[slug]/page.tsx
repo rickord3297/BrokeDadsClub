@@ -20,6 +20,7 @@ import { GuideTableOfContents } from "@/components/guide-toc";
 import { GuideThePoint } from "@/components/guide-the-point";
 import { GuideViewTracker } from "@/components/guide-view-tracker";
 import { InlineEmailBar } from "@/components/inline-email-bar";
+import { GuideRecipeSignup } from "@/components/guide-recipe-signup";
 import { ReadingProgress } from "@/components/reading-progress";
 import { ShareGuide } from "@/components/share-guide";
 import { GuideProductCta } from "@/components/guide-product-cta";
@@ -330,6 +331,10 @@ export default async function GuidePage({
                   currentSlug={guide.slug}
                 />
               </div>
+            ) : null}
+
+            {guide.slug === "the-47-dollar-grocery-week" ? (
+              <GuideRecipeSignup guideSlug={guide.slug} />
             ) : null}
 
             <GuideThePoint

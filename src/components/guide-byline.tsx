@@ -1,11 +1,8 @@
 import Link from "next/link";
 import { siteAuthor } from "@/lib/author";
-import { formatDate } from "@/lib/format";
 
-export function GuideByline({
-  priceYear,
-  priceRefreshBy,
-}: {
+/** Author line only. priceYear / priceRefreshBy stay in frontmatter for editors, not the page. */
+export function GuideByline(_props?: {
   publishedAt?: string;
   updatedAt?: string;
   priceYear?: number;
@@ -22,17 +19,6 @@ export function GuideByline({
           {siteAuthor.name}
         </Link>
       </p>
-      {priceYear ? (
-        <p className="mt-2 text-sm text-ink-soft">
-          <span>{priceYear} prices</span>
-          {priceRefreshBy ? (
-            <>
-              <span className="mx-2 text-rule">·</span>
-              <span>Refresh by {formatDate(priceRefreshBy)}</span>
-            </>
-          ) : null}
-        </p>
-      ) : null}
     </div>
   );
 }

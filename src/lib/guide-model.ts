@@ -39,9 +39,9 @@ export type Guide = {
   productCta?: GuideProductCtaConfig;
   /** Optional next guide for post-signup / end-of-article CTAs. */
   nextGuide?: string;
-  /** Calendar year for dollar figures in seasonal / priced guides. */
+  /** Editor-only: calendar year for dollar figures. Not shown on the public page. */
   priceYear?: number;
-  /** ISO date when priced figures should be rechecked. */
+  /** Editor-only: ISO date to recheck priced figures. Not shown on the public page. */
   priceRefreshBy?: string;
   content: string;
 };
