@@ -74,8 +74,9 @@
 | The label is one date | live | 2026-12-03 | trend 2026-11-28: USPS holiday page, overseas and military December 9, lower 48 Ground Advantage December 17: [`the-label-is-one-date.md`](guides/the-label-is-one-date.md) |
 | The envelope is five dollars | live | 2026-12-06 | trend 2026-12-01: Pleasant Knoll shop Dec 8-10, items $0.50-$12.50; Cannon Dec 14-16, $0.75-$15.75, 75% under $7: [`the-envelope-is-five-dollars.md`](guides/the-envelope-is-five-dollars.md) |
 | The ticket is one adult | live | 2026-12-09 | trend 2026-12-04: Penn Alexander adult $5 by Dec 11, door $10; Glenelg $8 through Dec 11, door $10 cash; Oakton reprint $7 online: [`the-ticket-is-one-adult.md`](guides/the-ticket-is-one-adult.md) |
-| The swap is five dollars | scheduled | 2026-12-12 | trend 2026-12-10: Elmwood Ottawa Dec 15 exchange strictly $5-$10 CAD; US notes use $5 elementary. Walmart.com Play-Doh 3 oz 4-pack $3.48: [`the-swap-is-five-dollars.md`](guides/the-swap-is-five-dollars.md) |
+| The swap is five dollars | live | 2026-12-12 | trend 2026-12-10: Elmwood Ottawa Dec 15 exchange strictly $5-$10 CAD; US notes use $5 elementary. Walmart.com Play-Doh 3 oz 4-pack $3.48: [`the-swap-is-five-dollars.md`](guides/the-swap-is-five-dollars.md) |
 | The bow is the sweater | scheduled | 2026-12-15 | trend 2026-12-10: Ugly Sweater Day is Friday Dec 18. Target kids sweaters were $20-$25 on Dec 4. Tape a bow: [`the-bow-is-the-sweater.md`](guides/the-bow-is-the-sweater.md) |
+| The car leaves before 10 | scheduled | 2026-12-18 | trend 2026-12-13: AAA Dec 9, INRIX Wednesday Dec 23 leave before 10 a.m.; AAA Dec 10 regular $3.46: [`the-car-leaves-before-10.md`](guides/the-car-leaves-before-10.md) |
 
 ### Status
 

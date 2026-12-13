@@ -8,5 +8,5 @@ Open any file to edit. `status: scheduled` goes live automatically on `published
 
 | Title | Go live | File |
 |-------|---------|------|
-| The swap is five dollars | 2026-12-12 | [the-swap-is-five-dollars.md](guides/the-swap-is-five-dollars.md) |
 | The bow is the sweater | 2026-12-15 | [the-bow-is-the-sweater.md](guides/the-bow-is-the-sweater.md) |
+| The car leaves before 10 | 2026-12-18 | [the-car-leaves-before-10.md](guides/the-car-leaves-before-10.md) |
