@@ -117,6 +117,7 @@ const RELATED_HOOKS: Record<string, string> = {
   "the-ticket-is-one-adult": "If the winter concert wants a row of adults",
   "the-swap-is-five-dollars": "If the class swap wants ten dollars",
   "the-bow-is-the-sweater": "If ugly sweater day wants a new sweater",
+  "the-car-leaves-before-10": "If the Christmas drive wants an 11 a.m. start",
 };
 
 export function relatedGuideHook(slug: string, category: string): string {
