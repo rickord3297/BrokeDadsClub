@@ -20,6 +20,7 @@ keywords:
   - trunk or treat on a budget
   - how much to spend on a kids costume
 related:
+  - the-bow-is-the-sweater
   - the-47-dollar-grocery-week
   - birthday-party-math
   - the-dad-tax
@@ -116,6 +117,8 @@ Leave these for a different day, or skip them:
 Your bin in the garage is part of the budget. Most families already reuse at least half their costume pieces, and even more of the decor. Using it is not a downgrade. It is how October stays one line item instead of a pile of small yeses.
 
 This is [the dad tax](/guides/the-dad-tax) in October clothes. One costume is a clean yes. The accessories aisle is where a normal week tips, the same way an extra errand blows a grocery plan.
+
+December asks for a new sweater. The one already in the drawer, plus a bow, is the outfit. [The bow is the sweater](/guides/the-bow-is-the-sweater).
 
 ## The point
 

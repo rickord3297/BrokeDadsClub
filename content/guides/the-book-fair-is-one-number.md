@@ -21,11 +21,11 @@ keywords:
   - what to say at the school book fair
   - coinless book fair change
 related:
+  - the-envelope-is-five-dollars
   - the-47-dollar-grocery-week
   - talking-to-kids-about-money
   - school-supply-list
   - the-class-party-signup-is-one-job
-  - the-dad-tax
 takeaways:
   - Send one number, about $20 to $25, and books come before erasers
   - Coinless cash and an eWallet do not bring the same leftover home
@@ -108,6 +108,8 @@ If you do go at night, bring the same number. A family night is how a $20 cap be
 Some schools ran the fair last week. The number still matters for the school down the road, and for spring. Write it where you will see it while the flyer is still on the counter. October does not have to teach your kid that every sheet from school is a promise.
 
 The [school supply list](/guides/school-supply-list) was the same shape in August. A list with no cap spends the month. A list with a number spends an afternoon.
+
+December's holiday shop is the same shape. One name and five dollars in the envelope. [The envelope is five dollars](/guides/the-envelope-is-five-dollars).
 
 ## The point
 

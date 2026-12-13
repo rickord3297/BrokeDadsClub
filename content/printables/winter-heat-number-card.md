@@ -5,9 +5,8 @@ publishedAt: "2026-10-23"
 title: Winter heat number card
 seoTitle: "Free Winter Heating Bill Budget Printable for Families"
 description: >-
-  Free printable winter heating bill planner: last winter's number, the one
-  call to your oil, gas, or electric company, rooms that stay warm, and what to
-  do if the number does not fit.
+  Free winter heating bill planner: last winter's number, one call before the
+  tank is empty, and which rooms stay warm.
 excerpt: >-
   Find last winter's heat number, make one call, and agree on a figure with
   your partner before the first cold week.
