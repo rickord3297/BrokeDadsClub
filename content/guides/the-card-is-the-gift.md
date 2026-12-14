@@ -9,7 +9,7 @@ excerpt: >-
 category: Money
 readTime: 6 min
 publishedAt: "2026-11-21"
-updatedAt: "2026-11-16"
+updatedAt: "2026-12-14"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-01-15"
@@ -21,6 +21,7 @@ keywords:
   - doordash gift card for a teacher
   - teacher tumbler vs a handwritten card
 related:
+  - the-ticket-is-one-adult
   - the-class-party-signup-is-one-job
   - the-dad-tax
   - explaining-we-cant-go
@@ -95,6 +96,8 @@ This is the same shape as the class party sheet. One job, then stop. That plan i
 If the number stings, the line is a no, not a budget speech. [Explaining we can't go](/guides/explaining-we-cant-go) is the same muscle. The [dad tax](/guides/the-dad-tax) is the pile these $15 asks join.
 
 The kid's own present is a different list. One name, then close the ad: [the list is one name](/guides/the-list-is-one-name). A teacher bottle does not come out of that name, and that name does not become a teacher gift.
+
+The winter concert is a different bill. One adult seat, bought before the door price. [The ticket is one adult](/guides/the-ticket-is-one-adult).
 
 > Remember: One thank-you. Not a November gift and a December gift.
 

@@ -9,7 +9,7 @@ excerpt: >-
 category: Money
 readTime: 6 min
 publishedAt: "2026-11-18"
-updatedAt: "2026-11-13"
+updatedAt: "2026-12-14"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-10-01"
@@ -21,6 +21,7 @@ keywords:
   - how much to spend on one christmas toy
   - yahtzee candy land black friday price
 related:
+  - the-label-is-one-date
   - the-calendar-is-two-dollars
   - the-book-fair-is-one-number
   - the-dad-tax
@@ -120,6 +121,8 @@ If the name they want is past the number on your note, say that. You do not owe 
 - Two kids means two names. It does not mean two stores.
 
 > Say: "One name. Then I'm done."
+
+If that one gift has to leave the house, it gets one mail date. [The label is one date](/guides/the-label-is-one-date). Express is not the plan.
 
 ## The point
 
