@@ -9,7 +9,7 @@ excerpt: >-
 category: Time
 readTime: 6 min
 publishedAt: "2026-10-19"
-updatedAt: "2026-10-13"
+updatedAt: "2026-12-15"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-09-01"
@@ -21,6 +21,7 @@ keywords:
   - store bought food for class parties
   - nut free drinks for a class party
 related:
+  - the-bow-is-the-sweater
   - the-lonely-dad
   - one-halloween-costume-not-three-events
   - dont-say-yes-to-team-parent-first-huddle
@@ -71,7 +72,7 @@ If you can stay and you want to, stay. Let someone else bring the food. Two yese
 
 Spider crackers and ghost pretzels photograph well. The kids eat the pretzels. Store-brand pretzels in the bag they came in still get eaten. Orange and black napkins are fine if that slot is actually empty and you already said yes to it. They are not a personality test.
 
-The costume decision is a different bill. If you already picked one outfit for school, trunk-or-treat, and the 31st, this signup does not get to invent another look. That plan lives in [one Halloween costume, not three events](/guides/one-halloween-costume-not-three-events).
+The costume decision is a different bill. If you already picked one outfit for school, trunk-or-treat, and the 31st, this signup does not get to invent another look. That plan lives in [one Halloween costume, not three events](/guides/one-halloween-costume-not-three-events). December's version is the sweater, not another costume. Tape a bow on the one he already owns. That page is [the bow is the sweater](/guides/the-bow-is-the-sweater).
 
 Same muscle as [not saying yes to team parent in the first huddle](/guides/dont-say-yes-to-team-parent-first-huddle). A team clipboard is a season. This is one party. The sentence is shorter, and it still works.
 

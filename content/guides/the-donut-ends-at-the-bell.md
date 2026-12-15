@@ -9,7 +9,7 @@ excerpt: >-
 category: Time
 readTime: 6 min
 publishedAt: "2026-11-15"
-updatedAt: "2026-11-10"
+updatedAt: "2026-12-15"
 status: published
 keywords:
   - donuts with dads school event
@@ -19,6 +19,7 @@ keywords:
   - donuts with dads during work
   - dad volunteer breakfast before school
 related:
+  - the-ticket-is-one-adult
   - the-class-party-signup-is-one-job
   - dont-say-yes-to-team-parent-first-huddle
   - the-pickup-line-is-not-a-networking-event
@@ -121,6 +122,8 @@ Do this before you type "happy to help with whatever."
 - You cannot move your clock: one line the night before. No speech.
 
 > Say: "Donut and drop-off. I'm not staying for the tunnel."
+
+The winter concert is the same shape in December. One adult ticket, then you leave. The numbers from this year's flyers are in [the ticket is one adult](/guides/the-ticket-is-one-adult).
 
 ## The point
 

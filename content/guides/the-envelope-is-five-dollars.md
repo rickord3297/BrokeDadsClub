@@ -9,7 +9,7 @@ excerpt: >-
 category: Money
 readTime: 4 min
 publishedAt: "2026-12-06"
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-15"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-09-01"
@@ -21,6 +21,7 @@ keywords:
   - what to tell your kid at the school gift shop
   - cheap school christmas shop one gift
 related:
+  - the-swap-is-five-dollars
   - the-book-fair-is-one-number
   - the-card-is-the-gift
   - the-list-is-one-name
@@ -122,6 +123,8 @@ They will name the people they could not buy for. That list is why the envelope 
 > To your kid: "You picked one. They are going to like it."
 
 Do not drive to a store to cover the names you left off. The second trip is how five dollars becomes a cart. The envelope was the assignment.
+
+The class swap is a different note and the same five dollars. One gift, then stop. December 10 prices for that gift are in [the swap is five dollars](/guides/the-swap-is-five-dollars).
 
 ## The point
 
