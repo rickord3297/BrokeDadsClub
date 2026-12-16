@@ -9,7 +9,7 @@ excerpt: >-
 category: Time
 readTime: 6 min
 publishedAt: "2026-10-19"
-updatedAt: "2026-10-13"
+updatedAt: "2026-12-16"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-09-01"
@@ -21,6 +21,7 @@ keywords:
   - store bought food for class parties
   - nut free drinks for a class party
 related:
+  - the-ticket-is-one-adult
   - the-lonely-dad
   - one-halloween-costume-not-three-events
   - dont-say-yes-to-team-parent-first-huddle
@@ -98,6 +99,8 @@ They may want you in the room. That is a fair want. It is not the same as a debt
 If you are staying, say that too, and do not also promise the fancy snack on the way in. One job.
 
 > Remember: Missing the party is not missing your kid.
+
+A winter concert is a different sheet. Buy one adult ticket, then you are done. [The ticket is one adult](/guides/the-ticket-is-one-adult).
 
 ## The point
 

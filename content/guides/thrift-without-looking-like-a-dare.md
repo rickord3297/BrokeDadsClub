@@ -9,7 +9,7 @@ excerpt: >-
 category: Gear
 readTime: 5 min
 publishedAt: '2026-06-30'
-updatedAt: '2026-09-09'
+updatedAt: '2026-12-16'
 status: published
 keywords:
   - thrift shopping for families
@@ -18,6 +18,7 @@ keywords:
   - thrift without looking thrifted
   - cheap clothes that look good dads
 related:
+  - the-bow-is-the-sweater
   - which-tool-brand-to-buy
   - the-dad-tax
   - the-47-dollar-grocery-week
@@ -100,4 +101,4 @@ You will get some wrong. Plan the exit so a bad buy costs four dollars and not a
 
 > "There's sixty for shoes. Your call how you spend it."
 
-**You need a specific item by Friday.** A funeral, a wedding, a uniform, a field trip with a dress code. Thrift is a supply chain with no delivery date, so do not gamble on it. Borrow first: someone in your circle owns a blazer in that size. Then check the school office or the sports program, which often keep a swap closet nobody advertises. If both fail, buy it new and cheap, and let that be the end of it. A deadline is a hire-it-out situation, same logic as [dad math](/guides/dad-math): the cheap version is the one that is actually done on time.
+**You need a specific item by Friday.** A funeral, a wedding, a uniform, a field trip with a dress code. Thrift is a supply chain with no delivery date, so do not gamble on it. Borrow first: someone in your circle owns a blazer in that size. Then check the school office or the sports program, which often keep a swap closet nobody advertises. If both fail, buy it new and cheap, and let that be the end of it. A deadline is a hire-it-out situation, same logic as [dad math](/guides/dad-math): the cheap version is the one that is actually done on time. School sweater day is not that errand. [The bow is the sweater](/guides/the-bow-is-the-sweater). Tape a bow on one he already owns.
