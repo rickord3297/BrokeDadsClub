@@ -9,7 +9,7 @@ excerpt: >-
 category: Money
 readTime: 5 min
 publishedAt: "2026-12-12"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-17"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-09-01"
@@ -21,6 +21,7 @@ keywords:
   - can we skip the class gift exchange
   - cheap class party gift under 5 dollars
 related:
+  - the-bow-is-the-sweater
   - the-envelope-is-five-dollars
   - the-list-is-one-name
   - the-card-is-the-gift
@@ -94,6 +95,8 @@ Skipping is allowed on the sample notes. If five dollars is the grocery money, t
 > To your kid: "We're skipping the swap. You'll still go to the party."
 
 A teacher gift is a third piece of paper. [The card is the gift](/guides/the-card-is-the-gift). The Black Friday list was one name at home. [The list is one name](/guides/the-list-is-one-name). If the party sheet is still asking for cupcakes, that is one job, not this gift. [The class party signup is one job](/guides/the-class-party-signup-is-one-job).
+
+Sweater day is a different note. The sweater he already owns, plus a bow, is the outfit. [The bow is the sweater](/guides/the-bow-is-the-sweater).
 
 ## Wrap it and stop
 

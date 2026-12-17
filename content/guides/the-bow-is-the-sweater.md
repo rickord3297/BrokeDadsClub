@@ -1,7 +1,7 @@
 ---
 title: The bow is the sweater
 slug: the-bow-is-the-sweater
-seoTitle: "Ugly Sweater Day: Tape a Bow | Broke Dads Club"
+seoTitle: "Ugly Christmas Sweater Day: Tape a Bow | Broke Dads Club"
 description: "Ugly Sweater Day is Friday, December 18. On December 4, Target's kids sweaters were $20 to $25. Tape a bow on the sweater he already owns and skip the new one."
 excerpt: >-
   Friday, December 18 is the sweater day and, at some schools, pajama day.
@@ -9,7 +9,7 @@ excerpt: >-
 category: Money
 readTime: 5 min
 publishedAt: "2026-12-15"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-17"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-09-01"
