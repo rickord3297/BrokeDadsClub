@@ -9,7 +9,7 @@ excerpt: >-
 category: Money
 readTime: 4 min
 publishedAt: "2026-12-06"
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-18"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-09-01"
@@ -21,6 +21,7 @@ keywords:
   - what to tell your kid at the school gift shop
   - cheap school christmas shop one gift
 related:
+  - the-swap-is-five-dollars
   - the-book-fair-is-one-number
   - the-card-is-the-gift
   - the-list-is-one-name
@@ -82,6 +83,8 @@ If the thing they want is $12.50, the cheaper thing on the same table is the gif
 Cannon's page tells you to make a short list, then a total that fits. It also says you can leave people off.
 
 The teacher is a different piece of paper. [The card is the gift](/guides/the-card-is-the-gift) already made that call. Do not put the teacher on this envelope too.
+
+A class gift swap is a different five dollars. That gift is one classmate, carried in from home. [The swap is five dollars](/guides/the-swap-is-five-dollars). This envelope stays one name.
 
 Pick the person who will open it with your kid in the room. Mom, Grandpa, a sibling. One.
 

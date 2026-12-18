@@ -9,7 +9,7 @@ excerpt: >-
 category: Money
 readTime: 6 min
 publishedAt: "2026-10-07"
-updatedAt: "2026-10-01"
+updatedAt: "2026-12-18"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-09-01"
@@ -20,6 +20,7 @@ keywords:
   - trunk or treat on a budget
   - how much to spend on a kids costume
 related:
+  - the-bow-is-the-sweater
   - the-47-dollar-grocery-week
   - birthday-party-math
   - the-dad-tax
@@ -112,6 +113,8 @@ Leave these for a different day, or skip them:
 - Yard inflatables because the neighbor already has three
 - A matching family set you will wear for forty minutes
 - Candy you will rebuy because the bag got opened on a Tuesday
+
+December uses the same rule. Ugly sweater day does not get a new sweater. Tape a bow on one he already owns. [The bow is the sweater](/guides/the-bow-is-the-sweater).
 
 Your bin in the garage is part of the budget. Most families already reuse at least half their costume pieces, and even more of the decor. Using it is not a downgrade. It is how October stays one line item instead of a pile of small yeses.
 
