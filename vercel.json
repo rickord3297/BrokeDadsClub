@@ -1,8 +1,56 @@
 {
   "crons": [
     {
-      "path": "/api/cron/weekly-recap",
+      "path": "/api/cron/weekly-recap?slot=cdt",
       "schedule": "0 14 * * 0"
+    },
+    {
+      "path": "/api/cron/weekly-recap?slot=cst",
+      "schedule": "0 15 * * 0"
+    },
+    {
+      "path": "/api/cron/weekly-recap?slot=catchup",
+      "schedule": "0 16 * * 0"
+    },
+    {
+      "path": "/api/cron/signup-digest?slot=cdt",
+      "schedule": "0 3 * * *"
+    },
+    {
+      "path": "/api/cron/signup-digest?slot=cst",
+      "schedule": "0 4 * * *"
+    },
+    {
+      "path": "/api/cron/monday-digest?slot=cdt",
+      "schedule": "0 14 * * 1"
+    },
+    {
+      "path": "/api/cron/monday-digest?slot=cst",
+      "schedule": "0 15 * * 1"
+    },
+    {
+      "path": "/api/cron/subscriber-drip?slot=cdt",
+      "schedule": "0 15 * * *"
+    },
+    {
+      "path": "/api/cron/subscriber-drip?slot=cst",
+      "schedule": "0 16 * * *"
+    },
+    {
+      "path": "/api/cron/refresh-deals?slot=am-cdt",
+      "schedule": "0 13 * * *"
+    },
+    {
+      "path": "/api/cron/refresh-deals?slot=am-cst",
+      "schedule": "0 14 * * *"
+    },
+    {
+      "path": "/api/cron/refresh-deals?slot=pm-cdt",
+      "schedule": "0 19 * * *"
+    },
+    {
+      "path": "/api/cron/refresh-deals?slot=pm-cst",
+      "schedule": "0 20 * * *"
     }
   ]
 }

@@ -20,11 +20,25 @@ create table if not exists public.subscribers (
   source text,
   unsubscribe_token uuid not null default gen_random_uuid(),
   unsubscribed_at timestamptz,
-  created_at timestamptz not null default now()
+  created_at timestamptz not null default now(),
+  drip_day3_sent_at timestamptz,
+  drip_day7_sent_at timestamptz
 );
 
 -- If subscribers already exists without source:
 -- alter table public.subscribers add column if not exists source text;
+-- alter table public.subscribers add column if not exists drip_day3_sent_at timestamptz;
+-- alter table public.subscribers add column if not exists drip_day7_sent_at timestamptz;
+
+-- Signup attribution (where the reader came from before the form):
+alter table public.subscribers add column if not exists referrer text;
+alter table public.subscribers add column if not exists landing_path text;
+alter table public.subscribers add column if not exists utm_source text;
+alter table public.subscribers add column if not exists utm_medium text;
+alter table public.subscribers add column if not exists utm_campaign text;
+alter table public.subscribers add column if not exists utm_content text;
+alter table public.subscribers add column if not exists utm_term text;
+alter table public.subscribers add column if not exists click_source text;
 
 create table if not exists public.orders (
   id uuid primary key default gen_random_uuid(),
@@ -38,9 +52,45 @@ create table if not exists public.orders (
   created_at timestamptz not null default now()
 );
 
+-- One row per cron job per Central calendar day. Inserts claim the day; duplicates skip.
+create table if not exists public.cron_job_runs (
+  job text not null,
+  run_date date not null,
+  issue_slug text,
+  attempted integer not null default 0,
+  sent integer not null default 0,
+  failed integer not null default 0,
+  status text not null default 'claimed',
+  created_at timestamptz not null default now(),
+  completed_at timestamptz,
+  primary key (job, run_date)
+);
+
+-- Live Amazon markdowns from the Creators API deal scanner.
+create table if not exists public.scanned_deals (
+  asin text primary key,
+  title text not null,
+  url text not null,
+  merchant text not null default 'amazon',
+  price text not null,
+  was_price text not null,
+  discount_percent integer not null check (discount_percent > 0),
+  price_cents integer not null check (price_cents >= 0),
+  was_price_cents integer not null check (was_price_cents >= 0),
+  note text not null default '',
+  image_url text,
+  keyword text not null default '',
+  checked_at timestamptz not null default now()
+);
+
+create index if not exists scanned_deals_discount_idx
+  on public.scanned_deals (discount_percent desc, checked_at desc);
+
 alter table public.products enable row level security;
 alter table public.subscribers enable row level security;
 alter table public.orders enable row level security;
+alter table public.cron_job_runs enable row level security;
+alter table public.scanned_deals enable row level security;
 
 create policy "Public can read active products"
   on public.products for select

@@ -2,10 +2,11 @@
 
 Open any file to edit. `status: scheduled` goes live automatically on `publishedAt` after deploy. `status: draft` stays hidden.
 
+**Cadence:** about one new guide every 3 days. See [`AUTOMATIONS.md`](AUTOMATIONS.md) for the Cursor + GitHub Action auto-publish loop.
+
+**Review as the website renders them:** open [`/preview/guides`](/preview/guides) (all statuses) or a single article at `/preview/guides/<slug>`.
+
 | Title | Go live | File |
 |-------|---------|------|
-| When the other dad’s vacation photos hit | 2026-09-08 | [when-the-other-dads-vacation-photos-hit.md](guides/when-the-other-dads-vacation-photos-hit.md) |
-| What to say when someone asks what you do for fun | 2026-09-29 | [what-do-you-do-for-fun.md](guides/what-do-you-do-for-fun.md) |
-| The kid who won't sleep | 2026-10-06 | [the-kid-who-wont-sleep.md](guides/the-kid-who-wont-sleep.md) |
-| How to handle the early riser | 2026-10-13 | [how-to-handle-the-early-riser.md](guides/how-to-handle-the-early-riser.md) |
-| Kids who don't listen to Mom | 2026-10-20 | [kids-who-dont-listen-to-mom.md](guides/kids-who-dont-listen-to-mom.md) |
+| The car leaves before 10 | 2026-12-18 | [the-car-leaves-before-10.md](guides/the-car-leaves-before-10.md) |
+| The store closes at 6 | 2026-12-21 | [the-store-closes-at-6.md](guides/the-store-closes-at-6.md) |

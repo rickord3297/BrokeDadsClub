@@ -11,7 +11,22 @@ import {
 } from "@/lib/printify";
 import { createPublicClient } from "@/lib/supabase/public";
 
-export type ProductArt = "tee" | "mug" | "cap" | "sticker" | "hoodie" | "patch";
+export const SHOP_HIDDEN_SLUGS = new Set([
+  "castle-crest-tee",
+  "club-crest-tee",
+  "club-patch",
+  "candy-stripe-patch",
+]);
+
+export const PREMIUM_PRODUCT_SLUGS = [
+  "club-crest-vintage-tee",
+  "club-crest-heavy-tee",
+  "club-crest-hoodie",
+  "club-crest-crewneck",
+  "club-crest-tote",
+] as const;
+
+export type ProductArt = "tee" | "mug" | "cap" | "sticker" | "hoodie" | "patch" | "tote";
 
 export const APPAREL_SIZES = ["S", "M", "L", "XL", "2XL", "3XL", "4XL", "5XL"] as const;
 
@@ -97,6 +112,24 @@ export function productPriceRange(product: Product) {
   return { min: Math.min(...prices), max: Math.max(...prices) };
 }
 
+/** Short label for size/color availability on product cards. */
+export function productVariantSummary(product: Product): string {
+  const sizes = productSizes(product);
+  const colors = productColors(product);
+  const parts: string[] = [];
+
+  if (productNeedsSize(product)) {
+    parts.push(sizes.length ? `${sizes.length} sizes` : "Pick a size");
+  }
+  if (colors.length > 1) {
+    parts.push(`${colors.length} colors`);
+  } else if (colors.length === 1) {
+    parts.push(colors[0]);
+  }
+
+  return parts.length ? parts.join(" · ") : "In stock";
+}
+
 function slugify(value: string) {
   return (
     value
@@ -112,7 +145,9 @@ export function printifyProductSlug(productId: string, title: string) {
 
 function artFromPrintify(title: string, tags: string[]): ProductArt {
   const haystack = `${title} ${tags.join(" ")}`.toLowerCase();
-  if (haystack.includes("hoodie") || haystack.includes("sweatshirt")) return "hoodie";
+  if (haystack.includes("tote")) return "tote";
+  if (haystack.includes("hoodie") || haystack.includes("sweatshirt") || haystack.includes("crewneck"))
+    return "hoodie";
   if (haystack.includes("mug")) return "mug";
   if (haystack.includes("cap") || haystack.includes("hat")) return "cap";
   if (haystack.includes("sticker")) return "sticker";
@@ -120,9 +155,45 @@ function artFromPrintify(title: string, tags: string[]): ProductArt {
   return "tee";
 }
 
-/** Local iron-on patches stay off. Printify pins, caps, and tees can list. */
+/** Local iron-on patches stay off. Duplicate crest tees hidden when premium line is live. */
 function isShopListed(product: Product) {
-  return product.slug !== "club-patch" && product.slug !== "candy-stripe-patch";
+  return !SHOP_HIDDEN_SLUGS.has(product.slug);
+}
+
+/** Core brand-identity pieces, shown first in this order. */
+const SHOP_LEAD_ORDER: readonly string[] = [
+  "club-crest-vintage-tee",
+  "club-crest-heavy-tee",
+  "club-crest-cap",
+  "vintage-castle-patch-cap",
+  "club-crest-hoodie",
+  "club-crest-crewneck",
+  "club-crest-tote",
+];
+
+/** One-off graphic designs. Sorted to the bottom and grouped under the Novelty filter. */
+export const NOVELTY_PRODUCT_SLUGS: readonly string[] = [
+  "club-dog-tee",
+  "club-pup-tee",
+  "cool-penguin-on-pool-float-t-shirt-summer-penguin-drinking-lemonade",
+];
+
+export function isNoveltyProduct(product: Product) {
+  return NOVELTY_PRODUCT_SLUGS.includes(product.slug);
+}
+
+function shopSortRank(product: Product) {
+  const lead = SHOP_LEAD_ORDER.indexOf(product.slug);
+  if (lead !== -1) return lead;
+  return isNoveltyProduct(product) ? 200 : 100;
+}
+
+function sortShopProducts(products: Product[]) {
+  return [...products].sort((a, b) => {
+    const rankDiff = shopSortRank(a) - shopSortRank(b);
+    if (rankDiff !== 0) return rankDiff;
+    return b.price_cents - a.price_cents;
+  });
 }
 
 const printifyCopyOverrides: Record<
@@ -139,7 +210,56 @@ const printifyCopyOverrides: Record<
     slug: "club-pup-tee",
     name: "Club Pup Tee",
     description:
-      "The club dog is on his back. The wrench is in the grass. BROKE DADS CLUB is on the chest so another dad in the pickup line might actually nod at you. Soft Gildan cotton, printed after you check out. White, graphite heather, or military green. For dads whose best coworker still has four paws.",
+      "The club dog is on his back. The wrench is in the grass. BROKE DADS CLUB is on the chest so another dad in the pickup line might actually nod at you. Soft Gildan cotton in white, graphite heather, or military green. For dads whose best coworker still has four paws.",
+    price_cents: 1999,
+  },
+  "6a811a3803218922dd0a8389": {
+    slug: "club-dog-tee",
+    name: "Club Dog Tee",
+    description:
+      "The club dog is sitting. BROKE DADS CLUB is under his paws so another dad in the pickup line might actually nod at you. Soft Gildan cotton in sand, navy, black, and the rest of the dad palette.",
+    price_cents: 1999,
+  },
+  "6a826ed4aaef37be24051e48": {
+    slug: "broke-not-broken-tee",
+    name: "Broke Not Broken Tee",
+    description:
+      "Broke. NOT. Broken. Soft Gildan cotton for dads who are stretched thin and still in the game.",
+    price_cents: 1999,
+  },
+  "6a8cf0c0302c505a980a6b0f": {
+    slug: "castle-crest-tee",
+    name: "Castle Crest Tee",
+    description:
+      "The official Broke Dads Club crest. Castle you cannot actually afford, printed on soft Gildan cotton after you check out. White, sand, navy, black, and the rest of the dad palette.",
+    price_cents: 1999,
+  },
+  "6a8cf686dcfffff79a00cac4": {
+    slug: "club-crest-tee",
+    name: "Club Crest Tee",
+    description:
+      "The new Broke Dads Club crest on soft Gildan cotton, printed after you check out. Castle you cannot actually afford. White, sand, navy, black, and the rest of the dad palette.",
+    price_cents: 1999,
+  },
+  "6a8cf69ccef0457f720f277e": {
+    slug: "club-crest-cap",
+    name: "Club Crest Cap",
+    description:
+      "Sunwashed rope cap with the official Broke Dads Club crest up front. Five-panel, curved bill, braided rope. Tip it at the pickup line.",
+    price_cents: 2500,
+  },
+  "6a8f5ce06177c5df1f08f6bc": {
+    slug: "dad-of-all-trades-tee",
+    name: "Dad of All Trades Tee",
+    description:
+      "Plumber. Driver. Carpenter. Husband. Dad of all trades. Soft Gildan cotton for the guy who still fixes it himself.",
+    price_cents: 1999,
+  },
+  "6a938cdb838a5c7b9a0d7f8e": {
+    slug: "distressed-dad-tee",
+    name: "Distressed DAD Tee",
+    description:
+      "DAD in distressed cream type on soft Gildan cotton. Vintage worn-in look, no joke caption. Dark colors only: black, navy, dark heather, graphite heather, military green, and sport grey.",
     price_cents: 1999,
   },
   "6a7fd6ba2cde8b7dc1033d3f": {
@@ -149,6 +269,42 @@ const printifyCopyOverrides: Record<
       "The official club crest, in pin form. Navy, tan, and a castle you cannot actually afford. Stick it on the jacket that has seen every school drop-off.",
     price_cents: 500,
     defaultSize: "2.25\"",
+  },
+  "6a94832bedbb57ccf007d479": {
+    slug: "club-crest-vintage-tee",
+    name: "Club Crest Vintage Tee",
+    description:
+      "The official Broke Dads Club crest on a garment-dyed Comfort Colors tee. Washed earth tones, soft 6.1 oz cotton, and a fit that already looks broken in.",
+    price_cents: 2999,
+  },
+  "6a948335edbb57ccf007d487": {
+    slug: "club-crest-heavy-tee",
+    name: "Club Crest Heavy Tee",
+    description:
+      "The official crest on a 7.5 oz heavyweight tee with a boxy drape. Vintage navy, hunter green, cocoa, and washed heather tones.",
+    price_cents: 3299,
+  },
+  "6a94833ae46b0ca415066dd7": {
+    slug: "club-crest-hoodie",
+    name: "Club Crest Hoodie",
+    description:
+      "Garment-dyed Comfort Colors hoodie with the official crest up front. Heavy fleece, kangaroo pocket for snacks, and washed earth tones.",
+    price_cents: 5499,
+  },
+  "6a94834082d71bf6f808ed2d": {
+    slug: "club-crest-crewneck",
+    name: "Club Crest Crewneck",
+    description:
+      "Garment-dyed Comfort Colors crewneck with the official crest. Lighter than a hoodie, still fleece-lined enough for the school run.",
+    price_cents: 4799,
+  },
+  "6a9483465e1051b47605442e": {
+    slug: "club-crest-tote",
+    name: "Club Crest Tote",
+    description:
+      "Canvas tote with the official crest. Camel, khaki, and coal earth tones for groceries, library books, and the stuff your pockets gave up on.",
+    price_cents: 2499,
+    defaultSize: "One size",
   },
 };
 
@@ -204,7 +360,12 @@ async function getPrintifyProducts(): Promise<Product[]> {
           name: override?.name ?? clubCopy.name,
           description: override?.description ?? clubCopy.description,
           price_cents: pricing.price_cents,
-          category: art === "tee" || art === "hoodie" || art === "cap" ? "Apparel" : "Gear",
+          category:
+            art === "tee" || art === "hoodie" || art === "cap"
+              ? "Apparel"
+              : art === "tote"
+                ? "Bags"
+                : "Gear",
           art,
           image,
           images,
@@ -250,7 +411,10 @@ export const getProducts = cache(async (): Promise<Product[]> => {
     getLocalPhotoProducts(),
   ]);
   const slugs = new Set(printify.map((product) => product.slug));
-  return [...printify, ...local.filter((product) => !slugs.has(product.slug))];
+  return sortShopProducts([
+    ...printify,
+    ...local.filter((product) => !slugs.has(product.slug)),
+  ]);
 });
 
 export async function getProductsBySlugs(slugs: string[]): Promise<Product[]> {
@@ -260,6 +424,20 @@ export async function getProductsBySlugs(slugs: string[]): Promise<Product[]> {
     const product = products.find((item) => item.slug === slug);
     return product ? [product] : [];
   });
+}
+
+/** Homepage shop preview: best sellers and brand anchors. */
+export const HOME_SHOP_SLUGS = [
+  "club-crest-vintage-tee",
+  "club-crest-hoodie",
+  "club-crest-tote",
+] as const;
+
+export async function getHomeShopProducts(): Promise<Product[]> {
+  const curated = await getProductsBySlugs([...HOME_SHOP_SLUGS]);
+  if (curated.length >= 2) return curated.slice(0, 3);
+  const products = await getProducts();
+  return products.slice(0, 3);
 }
 
 export const seedProducts: Product[] = [

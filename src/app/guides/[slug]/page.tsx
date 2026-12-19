@@ -1,21 +1,59 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import ReactMarkdown from "react-markdown";
-import remarkGfm from "remark-gfm";
+import { ActionBox } from "@/components/guide-action-box";
+import { FieldChecklist } from "@/components/field-checklist";
+import { GuideAuthorBio } from "@/components/guide-author-bio";
+import { GuideByline } from "@/components/guide-byline";
 import { GuideBreadcrumbs } from "@/components/guide-breadcrumbs";
+import {
+  GuideCompanionPrintables,
+  GuidePrintableEmbed,
+} from "@/components/guide-companion-tools";
 import { GuideEmailCta } from "@/components/guide-email-cta";
+import { GuideFaqAccordion } from "@/components/guide-faq";
+import { GuideFeedback } from "@/components/guide-feedback";
+import { GuideKeepGoing } from "@/components/guide-keep-going";
+import { GuideMarkdown } from "@/components/guide-markdown";
+import { GuideStickyBar } from "@/components/guide-sticky-bar";
+import { GuideTableOfContents } from "@/components/guide-toc";
+import { GuideThePoint } from "@/components/guide-the-point";
+import { GuideViewTracker } from "@/components/guide-view-tracker";
+import { InlineEmailBar } from "@/components/inline-email-bar";
+import { GuideRecipeSignup } from "@/components/guide-recipe-signup";
 import { ReadingProgress } from "@/components/reading-progress";
-import { RelatedGuides } from "@/components/related-guides";
 import { ShareGuide } from "@/components/share-guide";
-import { formatDate } from "@/lib/format";
+import { GuideProductCta } from "@/components/guide-product-cta";
+import {
+  extractTocHeadings,
+  partitionGuideBody,
+  splitAtMiddleHeading,
+} from "@/lib/guide-content";
+import {
+  guideShowsEarlySignup,
+  guideSignupCopy,
+} from "@/lib/guide-signup-cta";
+import { getProduct } from "@/lib/products";
 import {
   getGuide,
   getGuides,
   getRelatedGuides,
   guideKeywords,
-  splitGuideContent,
+  splitGuideIntro,
+  toGuideListItem,
 } from "@/lib/guides";
+import { getLiveResourceForGuide, otherLiveResources } from "@/lib/printables";
+import { authorBio, authorJsonLd } from "@/lib/author";
+import { formatDate } from "@/lib/format";
+import { guideCategoryPath, guideSchemaDate } from "@/lib/guide-pillars";
+import { JsonLd } from "@/components/json-ld";
+import {
+  NOINDEX,
+  ORGANIZATION_ID,
+  absoluteUrl,
+  guideMetaDescription,
+  guideMetaTitle,
+} from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const revalidate = 3600;
@@ -30,60 +68,46 @@ export async function generateMetadata({
 }: PageProps<"/guides/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   const guide = getGuide(slug);
-  if (!guide) return { title: "Guide" };
+  if (!guide) return { title: "Guide not found", ...NOINDEX };
 
-  const url = `${site.url}/guides/${guide.slug}`;
+  const url = absoluteUrl(`/guides/${guide.slug}`);
+  const title = guideMetaTitle(guide);
+  const description = guideMetaDescription(guide);
   const keywords = guideKeywords(guide);
 
+  const ogImage = {
+    url: absoluteUrl(`/guides/${guide.slug}/opengraph-image`),
+    width: 1200,
+    height: 630,
+    alt: guide.title,
+  };
+
   return {
-    title: { absolute: guide.seoTitle },
-    description: guide.description,
+    title: { absolute: title },
+    description,
     keywords,
+    authors: [{ name: authorBio().name, url: absoluteUrl(authorBio().aboutHref) }],
     alternates: { canonical: url },
     openGraph: {
       type: "article",
-      title: guide.seoTitle,
-      description: guide.description,
+      title,
+      description,
       url,
       siteName: site.name,
-      publishedTime: guide.publishedAt,
+      locale: "en_US",
+      publishedTime: guideSchemaDate(guide.publishedAt),
+      modifiedTime: guideSchemaDate(guide.updatedAt),
+      section: guide.category,
       tags: keywords,
-      images: ["/brand/club-logo.png"],
+      images: [ogImage],
     },
     twitter: {
       card: "summary_large_image",
-      title: guide.seoTitle,
-      description: guide.description,
-      images: ["/brand/club-logo.png"],
+      title,
+      description,
+      images: [{ url: ogImage.url, alt: guide.title }],
     },
   };
-}
-
-function Markdown({ content }: { content: string }) {
-  return (
-    <ReactMarkdown
-      remarkPlugins={[remarkGfm]}
-      components={{
-        a: ({ href, children }) => {
-          if (!href) return <span>{children}</span>;
-          const external = href.startsWith("http");
-          return (
-            <Link
-              href={href}
-              className="font-medium text-pine underline decoration-rule underline-offset-2 hover:text-rust"
-              {...(external
-                ? { target: "_blank", rel: "noopener noreferrer" }
-                : {})}
-            >
-              {children}
-            </Link>
-          );
-        },
-      }}
-    >
-      {content}
-    </ReactMarkdown>
-  );
 }
 
 export default async function GuidePage({
@@ -93,33 +117,49 @@ export default async function GuidePage({
   const guide = getGuide(slug);
   if (!guide) notFound();
 
-  const url = `${site.url}/guides/${guide.slug}`;
+  const url = absoluteUrl(`/guides/${guide.slug}`);
+  const description = guideMetaDescription(guide);
   const keywords = guideKeywords(guide);
-  const related = getRelatedGuides(guide);
-  const [beforeCta, afterCta] = splitGuideContent(guide.content);
+  const related = getRelatedGuides(guide, 6).map((item) =>
+    toGuideListItem(item),
+  );
+  const nextGuide = guide.nextGuide ? getGuide(guide.nextGuide) : null;
+  const actionSteps = [guide.action].filter((step) => step.trim());
+  const [intro, body] = splitGuideIntro(guide.content);
+  const { fieldProtocol, main, thePoint } = partitionGuideBody(body);
+  const headings = extractTocHeadings(main);
+  const [mainFirst, mainSecond] = splitAtMiddleHeading(main);
+  const ctaProduct = guide.productCta ? await getProduct(guide.productCta.slug) : null;
+  const headingCounts = new Map<string, number>();
+  const companionPrintable = getLiveResourceForGuide(guide.slug);
+  const showToc = headings.length >= 2;
+  const showEarlySignup = guideShowsEarlySignup(guide);
+  const earlySignupCopy = guideSignupCopy(guide.slug);
 
   const articleLd = {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: guide.title,
-    description: guide.description,
-    datePublished: guide.publishedAt,
-    dateModified: guide.publishedAt,
-    author: {
-      "@type": "Organization",
-      name: site.name,
-      url: site.url,
-    },
-    publisher: {
-      "@type": "Organization",
-      name: site.name,
-      url: site.url,
-      logo: {
+    description,
+    url,
+    inLanguage: "en-US",
+    isAccessibleForFree: true,
+    datePublished: guideSchemaDate(guide.publishedAt),
+    dateModified: guideSchemaDate(guide.updatedAt),
+    author: authorJsonLd(),
+    publisher: { "@id": ORGANIZATION_ID },
+    image: [
+      {
         "@type": "ImageObject",
-        url: `${site.url}/brand/club-logo.png`,
+        url: absoluteUrl(`/guides/${guide.slug}/opengraph-image`),
+        width: 1200,
+        height: 630,
       },
+    ],
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": url,
     },
-    mainEntityOfPage: url,
     keywords: keywords.join(", "),
     articleSection: guide.category,
   };
@@ -144,7 +184,7 @@ export default async function GuidePage({
         "@type": "ListItem",
         position: 3,
         name: guide.category,
-        item: `${site.url}/guides?topic=${encodeURIComponent(guide.category)}`,
+        item: `${site.url}${guideCategoryPath(guide.category)}`,
       },
       {
         "@type": "ListItem",
@@ -173,78 +213,193 @@ export default async function GuidePage({
 
   return (
     <>
-      <ReadingProgress />
-      <article
-        data-reading-progress
-        className="mx-auto max-w-3xl px-4 py-14 sm:px-6"
-      >
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLd) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
-        />
-        {faqLd ? (
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }}
-          />
-        ) : null}
+      <GuideViewTracker slug={guide.slug} category={guide.category} />
+      <ReadingProgress slug={guide.slug} />
+      <GuideStickyBar
+        title={guide.title}
+        url={url}
+        slug={guide.slug}
+        listCta={showEarlySignup}
+      />
+
+      <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+        <JsonLd data={faqLd ? [articleLd, breadcrumbLd, faqLd] : [articleLd, breadcrumbLd]} />
 
         <GuideBreadcrumbs category={guide.category} title={guide.title} />
 
-        <p className="mt-6 text-xs font-bold uppercase tracking-[0.18em] text-rust">
-          {guide.category} · {guide.readTime}
-        </p>
-        <h1 className="mt-3 font-display text-4xl leading-tight sm:text-5xl">
-          {guide.title}
-        </h1>
-        <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-b border-rule pb-5">
-          <p className="text-sm text-ink-soft">
-            <span className="font-medium text-ink">{site.name}</span>
-            <span className="mx-2 text-rule">·</span>
-            {formatDate(guide.publishedAt)}
-          </p>
-          <ShareGuide title={guide.title} url={url} />
+        <div
+          className={
+            showToc
+              ? "mt-8 lg:grid lg:grid-cols-[minmax(0,42rem)_13rem] lg:items-start lg:justify-between lg:gap-12"
+              : "mt-8"
+          }
+        >
+          <article data-reading-progress className="min-w-0 max-w-3xl pb-6">
+            <h1 className="font-display text-4xl leading-tight sm:text-5xl">
+              {guide.title}
+            </h1>
+            <p className="mt-3 text-sm text-ink-soft">
+              <time dateTime={guide.publishedAt}>
+                Published {formatDate(guide.publishedAt)}
+              </time>
+              <span className="mx-2 text-rule" aria-hidden>
+                ·
+              </span>
+              <time dateTime={guide.updatedAt}>
+                Updated {formatDate(guide.updatedAt)}
+              </time>
+            </p>
+            <div className="mt-5 flex flex-wrap items-start justify-between gap-4 border-b border-rule pb-5">
+              <GuideByline
+                publishedAt={guide.publishedAt}
+                updatedAt={guide.updatedAt}
+                priceYear={guide.priceYear}
+                priceRefreshBy={guide.priceRefreshBy}
+              />
+              <ShareGuide title={guide.title} url={url} slug={guide.slug} />
+            </div>
+            <p className="mt-4 text-xs font-bold uppercase tracking-[0.18em] text-rust">
+              {guide.category} · {guide.readTime}
+            </p>
+
+            <div className="prose-guide mt-6">
+              <GuideMarkdown
+                content={intro}
+                headingCounts={headingCounts}
+                currentSlug={guide.slug}
+              />
+            </div>
+
+            {fieldProtocol ? (
+              <FieldChecklist protocol={fieldProtocol} />
+            ) : (
+              <ActionBox steps={actionSteps} />
+            )}
+
+            {showEarlySignup ? (
+              <InlineEmailBar
+                embedded
+                source={`guide-inline:${guide.slug}`}
+                title={earlySignupCopy?.title}
+                body={earlySignupCopy?.body}
+                submitLabel={earlySignupCopy?.button}
+              />
+            ) : null}
+
+            {companionPrintable ? (
+              <GuidePrintableEmbed
+                resource={companionPrintable}
+                placement="inline"
+              />
+            ) : null}
+
+            {showToc ? (
+              <GuideTableOfContents
+                headings={headings}
+                includeFaq={guide.faq.length > 0}
+                includeKeepGoing={related.length > 0}
+                variant="mobile"
+              />
+            ) : null}
+
+            {mainFirst ? (
+              <div className="prose-guide mt-8">
+                <GuideMarkdown
+                  content={mainFirst}
+                  headingCounts={headingCounts}
+                  currentSlug={guide.slug}
+                />
+              </div>
+            ) : null}
+
+            {guide.productCta && ctaProduct ? (
+              <GuideProductCta
+                headline={guide.productCta.headline}
+                description={guide.productCta.description}
+                productTitle={ctaProduct.name}
+                productHref={`/shop/${ctaProduct.slug}`}
+                productImage={ctaProduct.images?.[0]?.src ?? ctaProduct.image}
+                badgeText={guide.productCta.badge}
+              />
+            ) : null}
+
+            {mainSecond ? (
+              <div className="prose-guide">
+                <GuideMarkdown
+                  content={mainSecond}
+                  headingCounts={headingCounts}
+                  currentSlug={guide.slug}
+                />
+              </div>
+            ) : null}
+
+            {guide.slug === "the-47-dollar-grocery-week" ? (
+              <GuideRecipeSignup guideSlug={guide.slug} />
+            ) : null}
+
+            <GuideThePoint
+              content={thePoint}
+              headingCounts={headingCounts}
+              currentSlug={guide.slug}
+            />
+
+            {guide.faq.length > 0 ? (
+              <GuideFaqAccordion items={guide.faq} />
+            ) : null}
+
+            <GuideCompanionPrintables
+              printables={
+                companionPrintable
+                  ? otherLiveResources(companionPrintable.slug)
+                  : []
+              }
+            />
+
+            <GuideKeepGoing guides={related} />
+
+            <GuideAuthorBio />
+
+            <GuideEmailCta
+              source={`guide:${guide.slug}`}
+              successHref={
+                nextGuide
+                  ? `/guides/${nextGuide.slug}`
+                  : "/resources/grocery-week-checklist"
+              }
+              successLinkLabel={
+                nextGuide
+                  ? `Read next: ${nextGuide.title}`
+                  : "Print the grocery checklist"
+              }
+            />
+
+            <GuideFeedback slug={guide.slug} />
+
+            <p className="mt-10 border-t border-rule pt-6 text-sm">
+              <Link href="/guides" className="text-pine hover:text-rust">
+                ← All guides
+              </Link>
+              <span className="mx-2 text-rule">·</span>
+              <Link
+                href={guideCategoryPath(guide.category)}
+                className="text-pine hover:text-rust"
+              >
+                More in {guide.category}
+              </Link>
+            </p>
+          </article>
+
+          {showToc ? (
+            <aside className="hidden min-w-0 lg:block">
+              <GuideTableOfContents
+                headings={headings}
+                includeFaq={guide.faq.length > 0}
+                includeKeepGoing={related.length > 0}
+                variant="desktop"
+              />
+            </aside>
+          ) : null}
         </div>
-
-        <div className="prose-guide mt-10">
-          <Markdown content={beforeCta} />
-        </div>
-
-        <GuideEmailCta source={`guide:${guide.slug}`} />
-
-        {afterCta ? (
-          <div className="prose-guide">
-            <Markdown content={afterCta} />
-          </div>
-        ) : null}
-
-        {guide.faq.length > 0 ? (
-          <section className="mt-12 border-t border-rule pt-8">
-            <h2 className="font-display text-3xl">Quick answers</h2>
-            <dl className="mt-6 space-y-5">
-              {guide.faq.map((item) => (
-                <div key={item.question}>
-                  <dt className="font-display text-xl">{item.question}</dt>
-                  <dd className="mt-2 text-base leading-7 text-ink-soft">
-                    {item.answer}
-                  </dd>
-                </div>
-              ))}
-            </dl>
-          </section>
-        ) : null}
-      </article>
-      <div className="mx-auto max-w-6xl px-4 pb-14 sm:px-6">
-        <RelatedGuides guides={related} />
-        <p className="mt-12 border-t border-rule pt-6 text-sm">
-          <Link href="/guides" className="text-pine hover:text-rust">
-            ← All guides
-          </Link>
-        </p>
       </div>
     </>
   );

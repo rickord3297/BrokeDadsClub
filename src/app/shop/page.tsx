@@ -1,27 +1,62 @@
 import type { Metadata } from "next";
-import { ProductCard } from "@/components/product-card";
+import { ShopExplorer } from "@/components/shop-explorer";
+import { ShopFaq } from "@/components/shop-faq";
+import { JsonLd } from "@/components/json-ld";
+import { buildPageMetadata } from "@/lib/seo";
 import { getProducts } from "@/lib/products";
+import { site } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Shop",
-  description: "Broke Dads Club merch: Club Pup tee and other club goods, printed after you check out.",
-};
+export const metadata: Metadata = buildPageMetadata({
+  title: "Shop: Tees, Hoodies, and Club Gear",
+  description:
+    "Buy Broke Dads Club tees, hoodies, totes, and pins. Merch sales help keep the free dad guides and printables free.",
+  path: "/shop",
+  keywords: [
+    "dad merch",
+    "dad apparel",
+    "broke dads club shirt",
+    "dad hoodie",
+    "family budget club wear",
+  ],
+});
 
 export default async function ShopPage() {
   const products = await getProducts();
+  const itemListLd = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Broke Dads Club shop",
+    itemListElement: products.map((product, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      url: `${site.url}/shop/${product.slug}`,
+      name: product.name,
+    })),
+  };
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-      <p className="text-xs uppercase tracking-[0.18em] text-rust">Club goods</p>
-      <h1 className="mt-3 font-display text-5xl">The shop</h1>
+      <JsonLd data={itemListLd} />
+      <h1 className="font-display text-5xl">The Shop</h1>
       <p className="mt-4 max-w-2xl text-lg leading-8 text-ink-soft">
-        Crest, pup, penguin, and the rest. Printed after you check out.
+        Heavyweight blanks, vintage cuts, and gear built for the daily grind.
+        Every piece supports free tools and guides for dads.
       </p>
-      <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {products.map((product) => (
-          <ProductCard key={product.id} product={product} />
-        ))}
-      </div>
+      {site.social.find((item) => item.label === "Etsy") ? (
+        <p className="mt-3 text-sm text-ink-soft">
+          Prefer Etsy checkout?{" "}
+          <a
+            href={site.social.find((item) => item.label === "Etsy")!.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-pine transition hover:text-rust"
+          >
+            Shop on Etsy
+          </a>
+        </p>
+      ) : null}
+      <ShopExplorer products={products} />
+      <ShopFaq />
     </div>
   );
 }
