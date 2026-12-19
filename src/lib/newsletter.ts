@@ -6,6 +6,7 @@ import { parseDealItems } from "@/lib/deal-parse";
 import {
   WHAT_YOU_MISSED_TYPES,
   type NewsletterIssue,
+  type ShopPickRef,
   type WhatYouMissedItem,
 } from "@/lib/newsletter-model";
 
@@ -52,6 +53,16 @@ function parseWhatYouMissed(value: unknown, file: string): WhatYouMissedItem[] {
       },
     ];
   });
+}
+
+function parseShopPick(value: unknown): ShopPickRef | null {
+  if (!value || typeof value !== "object") return null;
+  const row = value as Record<string, unknown>;
+  if (!isNonEmptyString(row.slug)) return null;
+  return {
+    slug: row.slug.trim(),
+    note: typeof row.note === "string" ? row.note.trim() : "",
+  };
 }
 
 /** gray-matter turns unquoted YAML dates into Date objects. */
@@ -109,6 +120,7 @@ function readAllIssues(): NewsletterIssue[] {
               : "",
             whatYouMissed: parseWhatYouMissed(data.whatYouMissed, file),
             deals: parseDealItems(data.deals, `newsletter ${file}`),
+            shopPick: parseShopPick(data.shopPick),
             content,
           },
         ];

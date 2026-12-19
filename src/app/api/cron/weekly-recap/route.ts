@@ -14,6 +14,7 @@ import { isGmailConfigured, sendGmail } from "@/lib/gmail";
 import { getGuide, getGuides, getGuidesSince } from "@/lib/guides";
 import { getAllIssues, getIssueBySlug, getLatestIssue } from "@/lib/newsletter";
 import { buildIssueEmail } from "@/lib/newsletter-email";
+import { resolveIssueShopPick } from "@/lib/newsletter-shop-pick";
 import { buildRecapEmail, recapWindowStart } from "@/lib/recap";
 import { isSesConfigured, sendSesEmail } from "@/lib/ses";
 import { site } from "@/lib/site";
@@ -81,7 +82,8 @@ export async function GET(request: Request) {
       return NextResponse.json({ message: "No live issue to test." }, { status: 404 });
     }
     const testGuide = testIssue.featuredGuideSlug ? getGuide(testIssue.featuredGuideSlug) : null;
-    const email = buildIssueEmail(testIssue, testGuide, `${site.url}/unsubscribe`);
+    const testShopPick = await resolveIssueShopPick(testIssue);
+    const email = buildIssueEmail(testIssue, testGuide, `${site.url}/unsubscribe`, testShopPick);
     await send({ to: testTo, subject: `[Test] ${email.subject}`, html: email.html, text: email.text });
     return NextResponse.json({ ok: true, test: true, to: testTo, issue: testIssue.slug });
   }
@@ -90,6 +92,7 @@ export async function GET(request: Request) {
   const issue = pickSundayIssue(now);
   const featuredGuide =
     issue?.featuredGuideSlug ? getGuide(issue.featuredGuideSlug) : null;
+  const shopPick = issue ? await resolveIssueShopPick(issue) : null;
   const publishedThisWeek = getGuidesSince(since);
   const quietWeek = publishedThisWeek.length === 0;
   const fallback =
@@ -169,7 +172,7 @@ export async function GET(request: Request) {
   for (const subscriber of subscribers) {
     const unsubscribeUrl = `${site.url}/unsubscribe?token=${subscriber.unsubscribe_token}`;
     const email = issue
-      ? buildIssueEmail(issue, featuredGuide, unsubscribeUrl)
+      ? buildIssueEmail(issue, featuredGuide, unsubscribeUrl, shopPick)
       : buildRecapEmail(guides, unsubscribeUrl, { quietWeek });
     try {
       await send({
@@ -190,7 +193,7 @@ export async function GET(request: Request) {
   let ownerCopy = false;
   if (ownerCopyTo && !subscribers.some((row) => normalizeEmail(row.email) === ownerCopyTo)) {
     const copy = issue
-      ? buildIssueEmail(issue, featuredGuide, `${site.url}/unsubscribe`)
+      ? buildIssueEmail(issue, featuredGuide, `${site.url}/unsubscribe`, shopPick)
       : buildRecapEmail(guides, `${site.url}/unsubscribe`, { quietWeek });
     try {
       await send({

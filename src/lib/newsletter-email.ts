@@ -6,6 +6,7 @@ import {
   formatIssueNumber,
   formatTargetPrice,
   type NewsletterIssue,
+  type ShopPickDisplay,
 } from "@/lib/newsletter-model";
 import { buildIssueEmailText, emailHref } from "@/lib/newsletter-email-text";
 import { EMAIL_COLORS, escapeHtml, pillButton } from "@/lib/recap";
@@ -70,6 +71,7 @@ export function buildIssueEmail(
   issue: NewsletterIssue,
   featuredGuide: Guide | null,
   unsubscribeUrl: string,
+  shopPick: ShopPickDisplay | null = null,
 ): { subject: string; html: string; text: string } {
   const campaign = `sunday-dispatch-${String(issue.issueNumber).padStart(3, "0")}`;
   const issueLabel = formatIssueNumber(issue.issueNumber);
@@ -77,7 +79,7 @@ export function buildIssueEmail(
   const onlineUrl = emailHref(`/newsletter/${issue.slug}`, campaign);
 
   const text = [
-    buildIssueEmailText(issue, featuredGuide),
+    buildIssueEmailText(issue, featuredGuide, shopPick),
     "",
     site.tagline,
     `Unsubscribe: ${unsubscribeUrl}`,
@@ -129,6 +131,15 @@ export function buildIssueEmail(
         )
       : "";
 
+  const shop = shopPick
+    ? sectionBox(
+        "From the shop",
+        `${shopPick.name} · ${shopPick.price}`,
+        `<p style="margin:0 0 18px;font-family:Georgia,serif;font-size:16px;line-height:1.6;color:${INK_SOFT};">${escapeHtml(shopPick.note)}</p>
+         ${pillButton("See it in the shop", emailHref(shopPick.href, campaign))}`,
+      )
+    : "";
+
   const html = `<!doctype html>
 <html lang="en">
 <head>
@@ -155,6 +166,7 @@ export function buildIssueEmail(
               ${featured}
               ${missed}
               ${deals}
+              ${shop}
               <p style="margin:28px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:${INK_SOFT};"><a href="${escapeHtml(onlineUrl)}" style="color:${PINE};">Read this issue online</a></p>
             </td>
           </tr>

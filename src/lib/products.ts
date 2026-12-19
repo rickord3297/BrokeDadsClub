@@ -160,16 +160,25 @@ function isShopListed(product: Product) {
   return !SHOP_HIDDEN_SLUGS.has(product.slug);
 }
 
-/** Core brand-identity pieces, shown first in this order. */
-const SHOP_LEAD_ORDER: readonly string[] = [
-  "club-crest-vintage-tee",
-  "club-crest-heavy-tee",
+/**
+ * The /shop grid, in display order. Products left off still resolve at /shop/[slug]
+ * so Etsy, ad, and old email links keep working.
+ */
+export const SHOP_LINEUP_SLUGS: readonly string[] = [
+  "broke-not-broken-tee",
+  "dad-of-all-trades-tee",
+  "distressed-dad-tee",
+  "club-pup-tee",
+  "dad-est-2026-tee",
   "club-crest-cap",
-  "vintage-castle-patch-cap",
-  "club-crest-hoodie",
-  "club-crest-crewneck",
-  "club-crest-tote",
+  "first-father-s-day-mug",
+  "castle-pin",
 ];
+
+/** Second Printify copy of Broke Not Broken; it collides with the main listing's slug. */
+const PRINTIFY_EXCLUDED_IDS = new Set(["6aa844ff3401ff4c1702fccb"]);
+
+const SHOP_LEAD_ORDER = SHOP_LINEUP_SLUGS;
 
 /** One-off graphic designs. Sorted to the bottom and grouped under the Novelty filter. */
 export const NOVELTY_PRODUCT_SLUGS: readonly string[] = [
@@ -340,6 +349,7 @@ async function getPrintifyProducts(): Promise<Product[]> {
   try {
     const catalog = await listPrintifyCatalog();
     return catalog
+      .filter((row) => !PRINTIFY_EXCLUDED_IDS.has(row.id))
       .map((row) => {
         const variants = variantsFromPrintifyProduct(row);
         const copy = printifyProductCopy(row);
@@ -426,11 +436,15 @@ export async function getProductsBySlugs(slugs: string[]): Promise<Product[]> {
   });
 }
 
-/** Homepage shop preview: best sellers and brand anchors. */
+export async function getShopLineupProducts(): Promise<Product[]> {
+  return getProductsBySlugs([...SHOP_LINEUP_SLUGS]);
+}
+
+/** Homepage shop preview: the $19.99 tees. */
 export const HOME_SHOP_SLUGS = [
-  "club-crest-vintage-tee",
-  "club-crest-hoodie",
-  "club-crest-tote",
+  "broke-not-broken-tee",
+  "dad-of-all-trades-tee",
+  "distressed-dad-tee",
 ] as const;
 
 export async function getHomeShopProducts(): Promise<Product[]> {

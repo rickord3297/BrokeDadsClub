@@ -61,6 +61,9 @@ deals:                                 # exactly 3, tied to the lead topic
     targetPrice: Under $25
     note: What makes it worth it, or what to skip. One or two sentences.
     url: https://www.amazon.com/s?k=search+terms   # search URL or ASIN
+shopPick:                              # optional; one product from SHOP_LINEUP_SLUGS (src/lib/products.ts)
+  slug: dad-of-all-trades-tee
+  note: One plain sentence on why this week. No urgency, no fake scarcity.
 ---
 
 Body: the Sunday Note.
@@ -79,6 +82,11 @@ Body: the Sunday Note.
 - Three items that serve the lead tactic. Things a dad would actually use, not gadgets.
 - Target prices a real listing hits. "Under $X" beats exact prices that go stale.
 - Search URLs (`https://www.amazon.com/s?k=...`) are fine when there is no specific ASIN.
+
+### Shop pick
+
+- Every issue shows one "From the shop" item after the deals, on the site and in the email. Without `shopPick`, it rotates through the lineup by issue number.
+- Set `shopPick` when a product fits the week. Do not promise holiday delivery: print-on-demand orders take days to print before they ship.
 
 ## Voice
 

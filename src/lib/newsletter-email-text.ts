@@ -6,6 +6,7 @@ import {
   formatIssueNumber,
   formatTargetPrice,
   type NewsletterIssue,
+  type ShopPickDisplay,
 } from "@/lib/newsletter-model";
 import { site } from "@/lib/site";
 
@@ -52,7 +53,11 @@ function section(title: string, body: string[]): string {
 }
 
 /** Plain-text draft of an issue, ready to paste into the email provider. */
-export function buildIssueEmailText(issue: NewsletterIssue, featuredGuide: Guide | null): string {
+export function buildIssueEmailText(
+  issue: NewsletterIssue,
+  featuredGuide: Guide | null,
+  shopPick: ShopPickDisplay | null = null,
+): string {
   const campaign = `sunday-dispatch-${String(issue.issueNumber).padStart(3, "0")}`;
   const parts: string[] = [
     `THE SUNDAY DISPATCH · ${formatIssueNumber(issue.issueNumber).toUpperCase()} · ${formatIssueDate(issue.publishedAt)}`,
@@ -99,6 +104,17 @@ export function buildIssueEmailText(issue: NewsletterIssue, featuredGuide: Guide
         "",
         "Deals and target prices reflect the date of publication and may expire or change.",
         ...dealDisclosures(issue.deals),
+      ]),
+    );
+  }
+
+  if (shopPick) {
+    parts.push(
+      "",
+      section("From the Shop", [
+        `${shopPick.name} (${shopPick.price})`,
+        shopPick.note,
+        emailHref(shopPick.href, campaign),
       ]),
     );
   }

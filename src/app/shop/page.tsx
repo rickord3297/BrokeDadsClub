@@ -3,13 +3,13 @@ import { ShopExplorer } from "@/components/shop-explorer";
 import { ShopFaq } from "@/components/shop-faq";
 import { JsonLd } from "@/components/json-ld";
 import { buildPageMetadata } from "@/lib/seo";
-import { getProducts } from "@/lib/products";
+import { getShopLineupProducts } from "@/lib/products";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Shop: Tees, Hoodies, and Club Gear",
+  title: "Shop: Dad Tees from $19.99, Caps, and Pins",
   description:
-    "Buy Broke Dads Club tees, hoodies, totes, and pins. Merch sales help keep the free dad guides and printables free.",
+    "Broke Dads Club tees from $19.99, plus a cap, a mug, and a $5 pin. Merch sales help keep the free dad guides and printables free.",
   path: "/shop",
   keywords: [
     "dad merch",
@@ -21,7 +21,7 @@ export const metadata: Metadata = buildPageMetadata({
 });
 
 export default async function ShopPage() {
-  const products = await getProducts();
+  const products = await getShopLineupProducts();
   const itemListLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -39,8 +39,8 @@ export default async function ShopPage() {
       <JsonLd data={itemListLd} />
       <h1 className="font-display text-5xl">The Shop</h1>
       <p className="mt-4 max-w-2xl text-lg leading-8 text-ink-soft">
-        Heavyweight blanks, vintage cuts, and gear built for the daily grind.
-        Every piece supports free tools and guides for dads.
+        Tees from $19.99, one cap, one mug, and a $5 pin. Every piece supports
+        free tools and guides for dads.
       </p>
       {site.social.find((item) => item.label === "Etsy") ? (
         <p className="mt-3 text-sm text-ink-soft">

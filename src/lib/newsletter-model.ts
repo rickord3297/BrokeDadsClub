@@ -45,6 +45,21 @@ export interface WhatYouMissedItem {
   description: string;
 }
 
+/** Optional frontmatter pick. Issues without one rotate through the shop lineup. */
+export interface ShopPickRef {
+  slug: string;
+  note: string;
+}
+
+/** A shop pick resolved against the live catalog, ready to render. */
+export interface ShopPickDisplay {
+  name: string;
+  /** Site path, e.g. "/shop/dad-of-all-trades-tee". */
+  href: string;
+  price: string;
+  note: string;
+}
+
 export interface NewsletterIssue {
   slug: string;
   issueNumber: number;
@@ -61,6 +76,7 @@ export interface NewsletterIssue {
   featuredGuideNote: string;
   whatYouMissed: WhatYouMissedItem[];
   deals: DealItem[];
+  shopPick: ShopPickRef | null;
   /** Markdown body: the Sunday Note. */
   content: string;
 }

@@ -17,6 +17,7 @@ import {
   type WhatYouMissedType,
 } from "@/lib/newsletter";
 import { buildIssueEmailText } from "@/lib/newsletter-email-text";
+import { resolveIssueShopPick } from "@/lib/newsletter-shop-pick";
 import { NOINDEX, absoluteUrl, buildPageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 
@@ -56,6 +57,7 @@ export default async function NewsletterIssuePage({
 
   const { newer, older } = getAdjacentIssues(issue);
   const featuredGuide = issue.featuredGuideSlug ? getGuide(issue.featuredGuideSlug) : null;
+  const shopPick = await resolveIssueShopPick(issue);
   const url = absoluteUrl(`/newsletter/${issue.slug}`);
   const articleLd = {
     "@context": "https://schema.org",
@@ -150,6 +152,29 @@ export default async function NewsletterIssuePage({
         </div>
       ) : null}
 
+      {shopPick ? (
+        <aside
+          aria-label="From the shop"
+          className="mt-10 flex flex-wrap items-center justify-between gap-4 rounded-xl border border-rule bg-paper-2/60 px-5 py-4"
+        >
+          <div className="min-w-0">
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-rust">
+              From the shop
+            </p>
+            <p className="mt-1 font-display text-lg leading-snug">
+              {shopPick.name} · {shopPick.price}
+            </p>
+            <p className="mt-1 text-sm leading-6 text-ink-soft">{shopPick.note}</p>
+          </div>
+          <Link
+            href={shopPick.href}
+            className="shrink-0 whitespace-nowrap rounded-full border border-pine px-4 py-2 text-sm font-semibold text-pine transition hover:bg-pine hover:text-paper"
+          >
+            See it
+          </Link>
+        </aside>
+      ) : null}
+
       {newer || older ? (
         <nav
           aria-label="More dispatches"
@@ -187,7 +212,7 @@ export default async function NewsletterIssuePage({
         />
       </div>
 
-      <CopyEmailTextButton text={buildIssueEmailText(issue, featuredGuide)} />
+      <CopyEmailTextButton text={buildIssueEmailText(issue, featuredGuide, shopPick)} />
     </article>
   );
 }

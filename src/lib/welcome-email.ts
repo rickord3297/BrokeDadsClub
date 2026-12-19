@@ -18,6 +18,7 @@ export function buildWelcomeEmail(unsubscribeUrl: string): { subject: string; ht
   const checklistUrl = siteLink("/resources/grocery-week-checklist");
   const guideUrl = siteLink("/guides/the-47-dollar-grocery-week");
   const latestUrl = latest ? siteLink(`/newsletter/${latest.slug}`) : null;
+  const pinUrl = siteLink("/shop/castle-pin");
   const subject = "Your grocery list is attached";
   const steps = [
     "Write the pairs on the fridge before you shop. Chicken: Mon, Tue. Beef: Wed, Thu.",
@@ -39,6 +40,8 @@ export function buildWelcomeEmail(unsubscribeUrl: string): { subject: string; ht
     "WHAT HAPPENS NEXT",
     "One email every Sunday at 9 a.m. Central. One tactic, a few real numbers, about four minutes. No daily pile.",
     ...(latest && latestUrl ? ["", `While you wait, the latest issue: ${latest.title}`, latestUrl] : []),
+    "",
+    `One more thing: the club crest comes as a $5 pin. It's the cheapest way to wear the club, and every sale keeps the guides free. ${pinUrl}`,
     "",
     "Hit reply if something on the list is off at your store. A real dad reads these.",
     "",
@@ -88,7 +91,8 @@ export function buildWelcomeEmail(unsubscribeUrl: string): { subject: string; ht
                   </td>
                 </tr>
               </table>
-              <p style="margin:28px 0 0;font-family:Georgia,serif;font-size:16px;line-height:1.6;color:${INK};">Hit reply if something on the list is off at your store. A real dad reads these.</p>
+              <p style="margin:24px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;color:${INK_SOFT};">One more thing: the club crest comes as a <a href="${escapeHtml(pinUrl)}" style="color:${PINE};font-weight:bold;">$5 pin</a>. It's the cheapest way to wear the club, and every sale keeps the guides free.</p>
+              <p style="margin:20px 0 0;font-family:Georgia,serif;font-size:16px;line-height:1.6;color:${INK};">Hit reply if something on the list is off at your store. A real dad reads these.</p>
             </td>
           </tr>
           <tr>
