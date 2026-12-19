@@ -8,7 +8,7 @@ Broke Dads Club uses Cursor Automations plus one GitHub Action.
 |-----|-----------|--------------|
 | Daily dad trend scan | Daily | Adds `idea` rows only. Opens a normal PR. Does **not** publish. |
 | Daily SEO health check | Daily | Audits titles, metas, internal links, CTA copy. Opens a PR titled `SEO: …` only when something needs fixing. |
-| Publish guide (every 3 days) | Every 3 days | Drafts/schedules/publishes the next guide. Opens a PR titled `Publish guide: …`. |
+| Publish guide (every 3 days) | Every 3 days | **Paused until 2027-01-18** (see the skill). Drafts/schedules/publishes the next guide. Opens a PR titled `Publish guide: …`. |
 | Publish printable (weekly) | Fridays | Keeps one new printable going live per Friday from `content/printables/`. Opens a PR titled `Publish printable: …`. |
 | Publish newsletter (weekly) | Thursdays | Writes the next Sunday Dispatch in `content/newsletter/`, dated the coming Sunday. Opens a PR titled `Publish newsletter: …`. |
 | `weekly-recap` Vercel cron | Sundays, 9–11 a.m. Central | Emails subscribers (via Gmail) the issue dated that Sunday, or the guide recap if there is none, plus an owner copy. Same-day lock in `cron_job_runs` prevents double sends; a 11 a.m. UTC catch-up slot covers Hobby drift. |

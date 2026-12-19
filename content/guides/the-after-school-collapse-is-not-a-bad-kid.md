@@ -1,5 +1,6 @@
 ---
-title: "The after-school collapse is not a bad kid"
+title: "After-school meltdowns: why snack first beats homework first"
+subtitle: "The after-school collapse is not a bad kid"
 slug: the-after-school-collapse-is-not-a-bad-kid
 seoTitle: "After-School Meltdown Kids: Snack First, Not Homework | Broke Dads Club"
 description: "Your kid held it together all day, then melts down at pickup. Snack first, skip the car interrogation, and protect the first 30 minutes at home after school."

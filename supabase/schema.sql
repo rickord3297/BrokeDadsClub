@@ -137,3 +137,13 @@ on conflict (id) do nothing;
 update public.products
 set active = false
 where image is null;
+
+-- "Was this useful?" votes on guides. Written by /api/guide-feedback with the service role; no public policies.
+create table if not exists public.guide_feedback (
+  id bigint generated always as identity primary key,
+  slug text not null,
+  vote text not null check (vote in ('up', 'down')),
+  created_at timestamptz not null default now()
+);
+create index if not exists guide_feedback_slug_idx on public.guide_feedback (slug);
+alter table public.guide_feedback enable row level security;

@@ -1,5 +1,6 @@
 ---
-title: The class party signup is one job
+title: "Class party signup: take one job, then stop"
+subtitle: "The class party signup is one job"
 slug: the-class-party-signup-is-one-job
 seoTitle: "Class Party Signup: Take One Job | Broke Dads Club"
 description: "The Halloween class signup wants cupcakes, juice, and you in the room. Take one store-bought slot, skip the bakery order, and send a short no for the rest."

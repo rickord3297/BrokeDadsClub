@@ -1,5 +1,6 @@
 ---
-title: One Halloween costume, not three events
+title: "How to make one Halloween costume cover every event"
+subtitle: "One Halloween costume, not three events"
 slug: one-halloween-costume-not-three-events
 seoTitle: "One Halloween Costume, Not Three | Broke Dads Club"
 description: "School parade, trunk-or-treat, and Halloween night do not need three outfits. Set a costume cap, reuse one look all week, and skip the pop-up shop panic."

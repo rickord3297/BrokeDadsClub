@@ -12,7 +12,7 @@ takeaways:
   - "Home Depot's $49.98 pre-lit tree sale ended November 25. If last year's tree still stands, stay home."
   - "USA Today put most Home Depot real trees at $60 to $100. Per-foot farms at $14 to $16 hit $98 to $112 for seven feet."
   - "Measure the stand you already own, write one height and one price, and leave the parking-lot lights alone."
-featuredGuideSlug: the-tree-is-one-price
+featuredGuideSlug: christmas-on-a-budget-for-dads
 featuredGuideNote: >-
   Live Friday as tree lots opened. Check the closet first, then write one height
   and one price before anyone starts pointing at nine-footers.
@@ -51,7 +51,7 @@ Sunday at 1:20 p.m. the lot smells like pine and your kid is already pointing at
 
 This week's tactic: **one height and one price.** Check the closet first. If last year's tree still stands and the lights come on, stay home. Home Depot's **$49.98** pre-lit sale closed November 25, so the lot opening is not a second shot at that price.
 
-If you are buying real, do the math before you park. USA Today put most Home Depot real trees at **$60 to $100**, with the full span reaching **$185**. KETV in Omaha priced one flat-rate farm at **$60** for any tree and two per-foot farms at **$14** and **$16** a foot. Seven feet at $16 is **$112**. Nine feet is **$144**. Measure the stand you already own, cap the height to fit it, and leave the parking-lot lights and wreaths alone. The [tree is one price](/guides/the-tree-is-one-price) walkthrough has the short lines for the lot and the kids.
+If you are buying real, do the math before you park. USA Today put most Home Depot real trees at **$60 to $100**, with the full span reaching **$185**. KETV in Omaha priced one flat-rate farm at **$60** for any tree and two per-foot farms at **$14** and **$16** a foot. Seven feet at $16 is **$112**. Nine feet is **$144**. Measure the stand you already own, cap the height to fit it, and leave the parking-lot lights and wreaths alone. The [tree is one price](/guides/christmas-on-a-budget-for-dads#christmas-tree-one-height-one-price) walkthrough has the short lines for the lot and the kids.
 
 This week: check the closet first. If you go to a lot, write the stand height and one price before you leave the house.
 

@@ -238,6 +238,11 @@ export default async function GuidePage({
             <h1 className="font-display text-4xl leading-tight sm:text-5xl">
               {guide.title}
             </h1>
+            {guide.subtitle ? (
+              <p className="mt-3 font-display text-xl leading-snug text-ink-soft sm:text-2xl">
+                {guide.subtitle}
+              </p>
+            ) : null}
             <p className="mt-3 text-sm text-ink-soft">
               <time dateTime={guide.publishedAt}>
                 Published {formatDate(guide.publishedAt)}

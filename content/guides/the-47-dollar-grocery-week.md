@@ -1,5 +1,6 @@
 ---
-title: The $47 grocery week
+title: "7 family dinners for $47: a real Walmart grocery list"
+subtitle: "The $47 grocery week"
 slug: the-47-dollar-grocery-week
 seoTitle: '7 Family Dinners for $47: A Real Walmart Grocery List'
 description: "Seven dinners for a family of four for $42.58 at Walmart. Every item covers two meals: one pack of chicken, two nights. Real prices, real list."

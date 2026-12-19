@@ -45,7 +45,7 @@ export const GUIDE_SEASONS: Record<string, SeasonId> = {
   "one-nfl-game-for-four-is-a-second-vacation": "nfl",
   "nfl-home-watch-party-on-a-budget": "nfl",
   "fantasy-sunday-with-your-kid-no-betting-app": "nfl",
-  "the-calendar-is-two-dollars": "advent",
+  "christmas-on-a-budget-for-dads": "advent",
   "the-heat-bill-before-it-gets-cold": "heat",
   "the-week-school-closes-and-work-does-not": "fall-break",
   "school-supply-list": "back-to-school",

@@ -2,11 +2,9 @@
 
 Open any file to edit. `status: scheduled` goes live automatically on `publishedAt` after deploy. `status: draft` stays hidden.
 
-**Cadence:** about one new guide every 3 days. See [`AUTOMATIONS.md`](AUTOMATIONS.md) for the Cursor + GitHub Action auto-publish loop.
+**Cadence:** paused until 2027-01-18 while seasonal posts are merged into yearly hubs. Normally about one new guide every 3 days. See [`AUTOMATIONS.md`](AUTOMATIONS.md) for the Cursor + GitHub Action auto-publish loop.
 
 **Review as the website renders them:** open [`/preview/guides`](/preview/guides) (all statuses) or a single article at `/preview/guides/<slug>`.
 
 | Title | Go live | File |
 |-------|---------|------|
-| The car leaves before 10 | 2026-12-18 | [the-car-leaves-before-10.md](guides/the-car-leaves-before-10.md) |
-| The store closes at 6 | 2026-12-21 | [the-store-closes-at-6.md](guides/the-store-closes-at-6.md) |

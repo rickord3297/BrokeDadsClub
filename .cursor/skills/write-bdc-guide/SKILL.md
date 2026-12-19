@@ -24,6 +24,8 @@ A daily scan is for relevance, not volume. One honest dad-angle idea beats five 
 
 ## Every 3 days publish pass
 
+**Paused until 2027-01-18.** Ricky is upgrading existing guides into yearly hubs instead of publishing new micro-posts. Until that date, a scheduled **Publish guide** run only does step 2 (catch up overdue scheduled guides), then stops: no new drafts, no new scheduled guides, no PR if nothing changed. Seasonal topics go into the yearly hub for that season, never a new standalone post.
+
 When the user says **publish cadence**, **every 3 days**, or a scheduled **Publish guide** automation runs:
 
 1. Start from latest `origin/main`. Branch `cursor/publish-<slug>-XXXX`.

@@ -17,6 +17,8 @@ export type GuideProductCtaConfig = {
 export type Guide = {
   slug: string;
   title: string;
+  /** Optional line under the H1, e.g. the original riddle headline. */
+  subtitle?: string;
   seoTitle: string;
   /** When true, meta/OG/Twitter title omit the "| Broke Dads Club" suffix. */
   omitBrandInTitle?: boolean;

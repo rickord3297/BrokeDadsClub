@@ -11,13 +11,14 @@ takeaways:
   - "Wednesday, December 23: leave before 10 a.m. The worst window is 11 a.m. to 8 p.m."
   - "AAA put regular at $3.46 a gallon on December 10. A 15-gallon fill is $51.90. A later start does not change the sign."
   - "If school or work kills Wednesday morning, use Thursday before noon or Christmas morning. Do not join the 11 a.m. jam on purpose."
-featuredGuideSlug: the-car-leaves-before-10
+featuredGuideSlug: christmas-on-a-budget-for-dads
 featuredGuideNote: >-
-  Goes live Friday, with Wednesday's Christmas drive three days after this
-  issue. Pick the leave time before the group thread picks 11.
+  Every December cost in one place, including Wednesday's drive and the
+  6 p.m. Christmas Eve close. Pick the leave time before the group thread
+  picks 11.
 whatYouMissed:
-  - title: The bow is the sweater
-    href: /guides/the-bow-is-the-sweater
+  - title: "Ugly sweater day: tape a bow"
+    href: /guides/christmas-on-a-budget-for-dads#ugly-sweater-day-tape-a-bow
     type: guide
     description: Ugly Sweater Day was Friday, December 18. Target's kids sweaters were $20 to $25. Tape a bow on the one he already owns.
   - title: Four seats or one car
@@ -50,7 +51,7 @@ Tuesday at 8:40 p.m. the group thread already has an 11 a.m. leave time, because
 
 This week's tactic: **leave before 10.** Not at 11. Not after one more email. AAA's December 9 forecast puts **Wednesday, December 23** in the busy window, and INRIX says the worst stretch that day is **11 a.m. to 8 p.m.** The best time is before 10 a.m. Thursday, December 24, leave before noon. Christmas morning is the quiet road in that table.
 
-The gallon does not care what time you leave. On December 10, AAA put regular at **$3.46** a gallon, still more than 50 cents above last year. A 15-gallon fill is **$51.90**. Last holiday season that fill was about $42.75 at $2.85. An 11 a.m. start does not make the sign cheaper. It only puts you in the jam. The [car leaves before 10](/guides/the-car-leaves-before-10) walkthrough has the short lines for work and for the back seat.
+The gallon does not care what time you leave. On December 10, AAA put regular at **$3.46** a gallon, still more than 50 cents above last year. A 15-gallon fill is **$51.90**. Last holiday season that fill was about $42.75 at $2.85. An 11 a.m. start does not make the sign cheaper. It only puts you in the jam. The [car leaves before 10](/guides/christmas-on-a-budget-for-dads#the-christmas-drive-leave-before-10) walkthrough has the short lines for work and for the back seat.
 
 If Wednesday morning is still school or a normal shift, the before-10 window is already gone. Do not wait on dismissal and then join the jam. Use Thursday before noon, or Christmas morning. Pack the food Tuesday night.
 

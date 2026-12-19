@@ -1,5 +1,6 @@
 ---
-title: The loop ends at 8
+title: "What time should trick-or-treating end? Home by 8"
+subtitle: "The loop ends at 8"
 slug: the-loop-ends-at-8
 seoTitle: "Trick-or-Treat Hours: Home by 8 | Broke Dads Club"
 description: "Halloween night is one loop, not a second neighborhood. City hours this year often end at 8 p.m. Name the turnaround house before you leave the driveway."

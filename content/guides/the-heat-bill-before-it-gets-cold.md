@@ -1,5 +1,6 @@
 ---
-title: The heat bill before it gets cold
+title: "How to plan for the winter heating bill before it hits"
+subtitle: "The heat bill before it gets cold"
 slug: the-heat-bill-before-it-gets-cold
 seoTitle: "Name the Winter Heat Bill Before It Hits | Broke Dads Club"
 description: >-

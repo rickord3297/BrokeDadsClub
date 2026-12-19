@@ -1,5 +1,6 @@
 ---
-title: The pie is the assignment
+title: "Told to just bring dessert? Bring the $6 pie"
+subtitle: "The pie is the assignment"
 slug: the-pie-is-the-assignment
 seoTitle: "Thanksgiving Pie: Bring the $6 One | Broke Dads Club"
 description: "The group text says just bring dessert. Costco's pumpkin pie is $5.99. Walmart's 22-ounce pie is $4.94. One pie is the job. A second dish is a second dinner."

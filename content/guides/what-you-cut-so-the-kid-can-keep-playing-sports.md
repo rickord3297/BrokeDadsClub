@@ -1,5 +1,6 @@
 ---
-title: "What you cut so the kid can keep playing"
+title: "How families afford kids sports: what to cut first"
+subtitle: "What you cut so the kid can keep playing"
 slug: what-you-cut-so-the-kid-can-keep-playing-sports
 seoTitle: "What Families Cut to Afford Kids Sports | Broke Dads Club"
 description: >-

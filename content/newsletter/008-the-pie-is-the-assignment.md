@@ -18,7 +18,7 @@ featuredGuideNote: >-
   adds a side, and buy it Tuesday or Wednesday of that week.
 whatYouMissed:
   - title: The calendar is two dollars
-    href: /guides/the-calendar-is-two-dollars
+    href: /guides/christmas-on-a-budget-for-dads#advent-calendar-the-2-box
     type: guide
     description: Aldi's kids chocolate calendar is $1.99. The LEGO one beside it is $34.99. The $2 box is the countdown.
   - title: The donut ends at the bell

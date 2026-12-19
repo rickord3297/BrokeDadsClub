@@ -46,6 +46,66 @@ const nextConfig: NextConfig = {
         destination: "/guides/gas-station-dinner",
         permanent: true,
       },
+      {
+        source: "/guides/the-calendar-is-two-dollars",
+        destination: "/guides/christmas-on-a-budget-for-dads#advent-calendar-the-2-box",
+        permanent: true,
+      },
+      {
+        source: "/guides/the-list-is-one-name",
+        destination: "/guides/christmas-on-a-budget-for-dads#black-friday-toys-one-name",
+        permanent: true,
+      },
+      {
+        source: "/guides/the-card-is-the-gift",
+        destination: "/guides/christmas-on-a-budget-for-dads#teacher-gift-the-card",
+        permanent: true,
+      },
+      {
+        source: "/guides/the-tree-is-one-price",
+        destination: "/guides/christmas-on-a-budget-for-dads#christmas-tree-one-height-one-price",
+        permanent: true,
+      },
+      {
+        source: "/guides/the-photo-is-one-pose",
+        destination: "/guides/christmas-on-a-budget-for-dads#santa-photos-free-first",
+        permanent: true,
+      },
+      {
+        source: "/guides/the-label-is-one-date",
+        destination: "/guides/christmas-on-a-budget-for-dads#shipping-gifts-one-date",
+        permanent: true,
+      },
+      {
+        source: "/guides/the-envelope-is-five-dollars",
+        destination: "/guides/christmas-on-a-budget-for-dads#school-holiday-shop-five-dollars",
+        permanent: true,
+      },
+      {
+        source: "/guides/the-ticket-is-one-adult",
+        destination: "/guides/christmas-on-a-budget-for-dads#winter-concert-one-adult-ticket",
+        permanent: true,
+      },
+      {
+        source: "/guides/the-swap-is-five-dollars",
+        destination: "/guides/christmas-on-a-budget-for-dads#class-gift-swap-spend-five",
+        permanent: true,
+      },
+      {
+        source: "/guides/the-bow-is-the-sweater",
+        destination: "/guides/christmas-on-a-budget-for-dads#ugly-sweater-day-tape-a-bow",
+        permanent: true,
+      },
+      {
+        source: "/guides/the-car-leaves-before-10",
+        destination: "/guides/christmas-on-a-budget-for-dads#the-christmas-drive-leave-before-10",
+        permanent: true,
+      },
+      {
+        source: "/guides/the-store-closes-at-6",
+        destination: "/guides/christmas-on-a-budget-for-dads#christmas-eve-store-hours-done-by-6",
+        permanent: true,
+      },
     ];
   },
 };

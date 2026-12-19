@@ -1,5 +1,6 @@
 ---
-title: Four seats or one car
+title: "Thanksgiving travel: fly or drive with a family of four"
+subtitle: "Four seats or one car"
 slug: four-seats-or-one-car
 seoTitle: "Thanksgiving Travel: Four Seats or One Car | Broke Dads Club"
 description: "Thanksgiving flights average $402 round trip. Four seats are $1,608 before bags. A long drive near $4.25 a gallon is about $170. Choose two tickets or one car."

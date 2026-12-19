@@ -1,5 +1,6 @@
 ---
-title: The porch bowl is one bag
+title: "How much Halloween candy to buy: one bag for the porch"
+subtitle: "The porch bowl is one bag"
 slug: the-porch-bowl-is-one-bag
 seoTitle: "Halloween Candy: One Bag for the Porch | Broke Dads Club"
 description: "Candy costs 7.7% more than last fall. Buy one porch bag before you shop: about $10 on a quiet block, or about $25 if kids actually walk your street this year."

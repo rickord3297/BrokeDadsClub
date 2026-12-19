@@ -21,7 +21,7 @@ related:
   - the-porch-bowl-is-one-bag
   - the-pie-is-the-assignment
   - the-heat-bill-before-it-gets-cold
-  - the-calendar-is-two-dollars
+  - christmas-on-a-budget-for-dads
   - the-book-fair-is-one-number
 shop:
   - broke-mug

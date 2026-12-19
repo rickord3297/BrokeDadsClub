@@ -104,21 +104,10 @@ const RELATED_HOOKS: Record<string, string> = {
   "the-loop-ends-at-8": "If Halloween night is turning into a second neighborhood",
   "four-seats-or-one-car": "If Thanksgiving is turning into four plane tickets",
   "the-basket-is-the-dinner": "If Thanksgiving dinner is turning into a second cart",
-  "the-calendar-is-two-dollars": "If the advent wall wants a $35 toy calendar",
   "the-pie-is-the-assignment": "If the group text says just bring dessert",
+  "christmas-on-a-budget-for-dads": "If December is turning into twelve small carts",
   "the-donut-ends-at-the-bell": "If the dad breakfast wants a dance tunnel",
-  "the-list-is-one-name": "If the Black Friday ad wants a second cart",
-  "the-card-is-the-gift": "If the teacher gift wants a tumbler before break",
   "the-car-leaves-before-noon": "If the Thanksgiving drive wants a 3 p.m. start",
-  "the-tree-is-one-price": "If the lot wants a taller tree than the stand",
-  "the-photo-is-one-pose": "If the Santa line wants a photo package",
-  "the-label-is-one-date": "If the counter wants Express for a gift that can wait",
-  "the-envelope-is-five-dollars": "If the holiday shop envelope wants every name",
-  "the-ticket-is-one-adult": "If the winter concert wants a row of adults",
-  "the-swap-is-five-dollars": "If the class swap wants ten dollars",
-  "the-bow-is-the-sweater": "If ugly sweater day wants a new sweater",
-  "the-car-leaves-before-10": "If the Christmas drive wants an 11 a.m. start",
-  "the-store-closes-at-6": "If Christmas Eve still looks like a 7 p.m. store run",
 };
 
 export function relatedGuideHook(slug: string, category: string): string {

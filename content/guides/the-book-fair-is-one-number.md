@@ -1,5 +1,6 @@
 ---
-title: The book fair is one number
+title: "How much money to send to the school book fair"
+subtitle: "The book fair is one number"
 slug: the-book-fair-is-one-number
 seoTitle: "School Book Fair: One Number, Not a Stack | Broke Dads Club"
 description: "The school book fair wants a stack, a card, and your evening. Send one number, about $20 to $25, skip the eraser aisle, and let your kid pick the book."

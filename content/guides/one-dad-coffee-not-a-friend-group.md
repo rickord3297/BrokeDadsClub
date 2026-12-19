@@ -1,5 +1,6 @@
 ---
-title: One dad coffee, not a friend group
+title: "How to make one dad friend (no group chat required)"
+subtitle: "One dad coffee, not a friend group"
 slug: one-dad-coffee-not-a-friend-group
 seoTitle: "How to Make One Dad Friend (5 Steps, No Group Chat) | Broke Dads Club"
 description: "You do not need six dads and a fantasy league. One repeat face, one specific coffee invite, 30 minutes max: a dad friendship plan that fits your calendar."

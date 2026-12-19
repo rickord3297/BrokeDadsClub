@@ -1,5 +1,6 @@
 ---
-title: The school supply list that quietly wrecks August
+title: "Back-to-school supply list on a budget: what to buy first"
+subtitle: "The school supply list that quietly wrecks August"
 slug: school-supply-list
 seoTitle: Back to School Supply List on a Budget (Dad Triage Guide) | Broke Dads Club
 description: "Back to school supply list on a budget: what to buy, reuse, or skip, where to shop, and scripts for kids so August does not quietly wreck the grocery money."

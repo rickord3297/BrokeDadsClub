@@ -1,5 +1,6 @@
 ---
-title: "Fantasy Sunday with your kid (no betting app)"
+title: "Fantasy football with your kid: a free league, no betting app"
+subtitle: "Fantasy Sunday with your kid (no betting app)"
 slug: fantasy-sunday-with-your-kid-no-betting-app
 seoTitle: "Fantasy Football with Kids: Free League, No Betting | Broke Dads Club"
 description: "Start a free family fantasy football league this NFL weekend. One phone, no cash stakes, a clear Sunday window, and a short talk when the betting ads roll."

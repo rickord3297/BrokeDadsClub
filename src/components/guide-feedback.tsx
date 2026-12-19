@@ -24,6 +24,12 @@ export function GuideFeedback({ slug }: { slug: string }) {
     if (vote) return;
     setVote(next);
     trackGuideFeedback(slug, next);
+    void fetch("/api/guide-feedback", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ slug, vote: next }),
+      keepalive: true,
+    }).catch(() => {});
     try {
       localStorage.setItem(storageKey(slug), next);
     } catch {

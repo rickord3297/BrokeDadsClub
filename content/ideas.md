@@ -76,8 +76,8 @@
 | The ticket is one adult | live | 2026-12-09 | trend 2026-12-04: Penn Alexander adult $5 by Dec 11, door $10; Glenelg $8 through Dec 11, door $10 cash; Oakton reprint $7 online: [`the-ticket-is-one-adult.md`](guides/the-ticket-is-one-adult.md) |
 | The swap is five dollars | live | 2026-12-12 | trend 2026-12-10: Elmwood Ottawa Dec 15 exchange strictly $5-$10 CAD; US notes use $5 elementary. Walmart.com Play-Doh 3 oz 4-pack $3.48: [`the-swap-is-five-dollars.md`](guides/the-swap-is-five-dollars.md) |
 | The bow is the sweater | live | 2026-12-15 | trend 2026-12-10: Ugly Sweater Day is Friday Dec 18. Target kids sweaters were $20-$25 on Dec 4. Tape a bow: [`the-bow-is-the-sweater.md`](guides/the-bow-is-the-sweater.md) |
-| The car leaves before 10 | scheduled | 2026-12-18 | trend 2026-12-13: AAA Dec 9, INRIX Wednesday Dec 23 leave before 10 a.m.; AAA Dec 10 regular $3.46: [`the-car-leaves-before-10.md`](guides/the-car-leaves-before-10.md) |
-| The store closes at 6 | scheduled | 2026-12-21 | trend 2026-12-16: Walmart Christmas Eve close 6 p.m., Target by 8, Home Depot at 5, Kroger at 6; Christmas Day those stores closed: [`the-store-closes-at-6.md`](guides/the-store-closes-at-6.md) |
+| The car leaves before 10 | merged | 2026-12-18 | trend 2026-12-13: AAA Dec 9, INRIX Wednesday Dec 23 leave before 10 a.m.; AAA Dec 10 regular $3.46: [christmas hub](guides/christmas-on-a-budget-for-dads.md) |
+| The store closes at 6 | merged | 2026-12-21 | trend 2026-12-16: Walmart Christmas Eve close 6 p.m., Target by 8, Home Depot at 5, Kroger at 6; Christmas Day those stores closed: [christmas hub](guides/christmas-on-a-budget-for-dads.md) |
 
 ### Status
 

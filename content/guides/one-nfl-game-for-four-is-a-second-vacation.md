@@ -1,5 +1,6 @@
 ---
-title: "One NFL game for four is a second vacation"
+title: "What an NFL game really costs a family of four"
+subtitle: "One NFL game for four is a second vacation"
 slug: one-nfl-game-for-four-is-a-second-vacation
 seoTitle: "NFL Game Cost for Family of 4 (2026) | Broke Dads Club"
 description: "A family of four at an NFL game averages about $1,475 in 2026 before merch. How to decide if the stadium is worth it, or when baseball and the couch win."

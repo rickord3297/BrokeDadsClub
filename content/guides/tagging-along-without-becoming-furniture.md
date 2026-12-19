@@ -1,5 +1,6 @@
 ---
-title: Tagging along without becoming furniture
+title: "How to be useful, not invisible, at your kid's activities"
+subtitle: "Tagging along without becoming furniture"
 slug: tagging-along-without-becoming-furniture
 seoTitle: "Dad at Kid Activities: Stop Being Invisible | Broke Dads Club"
 description: "Plus-one dad at practice or parties? Pick one job (watch, volunteer, connect), phone rules that help, and scripts so your kid sees you, not your screen."

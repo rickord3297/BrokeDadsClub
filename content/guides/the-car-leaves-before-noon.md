@@ -1,5 +1,6 @@
 ---
-title: The car leaves before noon
+title: "Best time to leave for a Thanksgiving drive: before noon"
+subtitle: "The car leaves before noon"
 slug: the-car-leaves-before-noon
 seoTitle: "Thanksgiving Drive: Leave Before Noon | Broke Dads Club"
 description: "INRIX says the worst Thanksgiving drives are Tuesday 2 to 8 p.m. and Wednesday noon to 7 p.m. Leave before 1 p.m. or before noon. A 3 p.m. start is the jam."

@@ -1,5 +1,6 @@
 ---
-title: The extra hour is not extra sleep
+title: "When the clocks fall back: how to keep kids' bedtime on track"
+subtitle: "The extra hour is not extra sleep"
 slug: the-extra-hour-is-not-extra-sleep
 seoTitle: "When Clocks Fall Back, Bedtime Doesn't | Broke Dads Club"
 description: "Clocks fall back November 1, 2026. The extra hour will not fix bedtime. Hold Monday's wake time on Sunday, and use one short line when your kid is up early."

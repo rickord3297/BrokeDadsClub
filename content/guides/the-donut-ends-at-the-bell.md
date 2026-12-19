@@ -1,5 +1,6 @@
 ---
-title: The donut ends at the bell
+title: "Donuts with Dads at school: show up, then leave at the bell"
+subtitle: "The donut ends at the bell"
 slug: the-donut-ends-at-the-bell
 seoTitle: "Donuts with Dads: Leave at the Bell | Broke Dads Club"
 description: "The flyer wants a 7 a.m. donut and a dance tunnel. Eat the donut and leave when the bell rings. A Thursday night bag shift is a second job you did not take."

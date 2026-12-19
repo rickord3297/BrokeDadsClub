@@ -1,5 +1,6 @@
 ---
-title: "Disney World: us against the kids"
+title: "Disney World with kids: how parents stay on the same team"
+subtitle: "Disney World: us against the kids"
 slug: disney-world-us-against-the-kids
 seoTitle: "Disney World with Kids: Team Up, Enjoy the Magic | Broke Dads Club"
 description: >-

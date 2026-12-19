@@ -12,13 +12,13 @@ takeaways:
   - "USA Today framed $15 to $30 as a holiday teacher-gift range. Thanksgiving is not that holiday."
   - "A DoorDash eGift card starts at $5. An Owala FreeSip 24 oz was $29.97 at Walmart. The card is the job."
   - "Many schools send kids home early on Wednesday, November 25. The note has to ride before that morning."
-featuredGuideSlug: the-card-is-the-gift
+featuredGuideSlug: christmas-on-a-budget-for-dads
 featuredGuideNote: >-
   Live Saturday before Thanksgiving. Have your kid write one line tonight and
   put that card in the backpack before Wednesday's early day.
 whatYouMissed:
   - title: The list is one name
-    href: /guides/the-list-is-one-name
+    href: /guides/christmas-on-a-budget-for-dads#black-friday-toys-one-name
     type: guide
     description: Walmart's next Black Friday window opens November 23. A $5 game is the gift. A $128 TV is a second cart.
   - title: Cheap weekend that isn’t just screen time
@@ -51,7 +51,7 @@ Monday at 7:50 a.m. the backpack is already zipped and someone in the group text
 
 This week's tactic: **the card is the gift.** USA Today on November 14 framed **$15 to $30** as a useful range for a holiday teacher gift, and listed DoorDash eGift cards from **$5**, Amazon cards from **$10**, and an Owala FreeSip on the same page. Walmart.com that day had the FreeSip 24 oz at **$29.97**. Five dollars is a card. Thirty dollars is a second Christmas. Thanksgiving is not a teacher-gift holiday. The note is.
 
-You do not need a boxed set. Folded notebook paper is enough. Ask for one sentence. Write the words they say if they freeze, and let them sign it. Put it in the backpack Sunday or Monday. A card that misses Wednesday becomes the December note, not a tumbler order tonight. If a room parent is already collecting for December, that collection is the gift. Reply once, then stop. The [card is the gift](/guides/the-card-is-the-gift) walkthrough has the short lines for your kid and for the text thread.
+You do not need a boxed set. Folded notebook paper is enough. Ask for one sentence. Write the words they say if they freeze, and let them sign it. Put it in the backpack Sunday or Monday. A card that misses Wednesday becomes the December note, not a tumbler order tonight. If a room parent is already collecting for December, that collection is the gift. Reply once, then stop. The [card is the gift](/guides/christmas-on-a-budget-for-dads#teacher-gift-the-card) walkthrough has the short lines for your kid and for the text thread.
 
 This week: one line on paper, in the bag before the early day. Leave the tumbler in the tab.
 

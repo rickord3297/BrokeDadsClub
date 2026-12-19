@@ -1,5 +1,5 @@
 ---
-title: "Your kid's first real injury"
+title: "Your kid's first real injury: how to support them and your partner"
 slug: kids-first-injury-support
 seoTitle: "Kid's First Injury: Support Them and Your Partner | Broke Dads Club"
 description: "When your kid gets hurt for real: calm support for them, how to back up your partner, what not to say in the ER waiting room, and how to handle the week after."

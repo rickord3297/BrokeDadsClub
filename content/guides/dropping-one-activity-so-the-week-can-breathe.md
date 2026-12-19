@@ -1,5 +1,6 @@
 ---
-title: "Dropping one activity so the week can breathe"
+title: "How to drop a kids activity without the guilt"
+subtitle: "Dropping one activity so the week can breathe"
 slug: dropping-one-activity-so-the-week-can-breathe
 seoTitle: "How to Drop a Kids Activity Without Guilt | Broke Dads Club"
 description: "Cut one kids activity so weeknights stop breaking. A simple keep or cut test, short scripts for the kid and the coach, and what to protect with the time."

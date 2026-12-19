@@ -12,17 +12,17 @@ takeaways:
   - "Overseas and military mail has until Wednesday, December 9. Lower 48 Ground Advantage has until Thursday, December 17."
   - "Priority Mail Express Flat Rate Envelope is $38.25 at the counter. Ground Advantage up to 8 ounces is $8.40 to $10.20."
   - "Write one send-by date on the box before you look at the menu, and leave Express for a box you held too long."
-featuredGuideSlug: the-label-is-one-date
+featuredGuideSlug: christmas-on-a-budget-for-dads
 featuredGuideNote: >-
   Live Thursday, with Wednesday's overseas and military deadline three days
   after this issue. Pick the date first, then the service.
 whatYouMissed:
   - title: The photo is one pose
-    href: /guides/the-photo-is-one-pose
+    href: /guides/christmas-on-a-budget-for-dads#santa-photos-free-first
     type: guide
     description: Holyoke's Santa visit is free and packages start at $44.99. Montgomery sells one digital for $24.95. Buy the one pose.
   - title: The envelope is five dollars
-    href: /guides/the-envelope-is-five-dollars
+    href: /guides/christmas-on-a-budget-for-dads#school-holiday-shop-five-dollars
     type: guide
     description: School holiday shops run December 8-10 and 14-16. Send one name and five dollars, and leave the $12.50 table alone.
   - title: The heat bill before it gets cold
@@ -51,7 +51,7 @@ Thursday at 5:40 p.m. the box is on the counter, the clerk is pointing at three 
 
 This week's tactic: **one date on the box.** Write it before you look at the menu. USPS says overseas gifts and First-Class or Priority Mail to most military ZIP groups should go by **Wednesday, December 9**. For the lower 48, Ground Advantage and First-Class Mail have until **Thursday, December 17**. If a Hanukkah gift was supposed to land for the first night on December 4, a label does not fix that. Buy it in town.
 
-The prices are what make a date useful. At the counter, Ground Advantage up to 8 ounces is **$8.40** in zone 1 and **$10.20** in zone 8. The Priority Mail Express Flat Rate Envelope is **$38.25**. Express is a late fee, not a better gift. If your date is still open, say "Ground Advantage" and keep the slower one. The [label is one date](/guides/the-label-is-one-date) walkthrough has the short lines for the clerk.
+The prices are what make a date useful. At the counter, Ground Advantage up to 8 ounces is **$8.40** in zone 1 and **$10.20** in zone 8. The Priority Mail Express Flat Rate Envelope is **$38.25**. Express is a late fee, not a better gift. If your date is still open, say "Ground Advantage" and keep the slower one. The [label is one date](/guides/christmas-on-a-budget-for-dads#shipping-gifts-one-date) walkthrough has the short lines for the clerk.
 
 This week: weigh the box, write one send-by date on it, and mail it on that day or sooner.
 

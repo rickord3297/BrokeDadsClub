@@ -1,5 +1,6 @@
 ---
-title: The basket is the dinner
+title: "Thanksgiving dinner on a budget: one $35 basket, then stop"
+subtitle: "The basket is the dinner"
 slug: the-basket-is-the-dinner
 seoTitle: "Thanksgiving Dinner: One $35 Basket | Broke Dads Club"
 description: "Walmart's Thanksgiving basket is $35 for ten. Aldi feeds ten for under $39. Target is $30 for six. Pick one list. A second cart is how $35 becomes about $90."

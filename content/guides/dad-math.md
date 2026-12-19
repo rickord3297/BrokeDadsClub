@@ -1,5 +1,6 @@
 ---
-title: 'Dad math: I can do that cheaper'
+title: "Cheap DIY home repair: when doing it yourself actually saves money"
+subtitle: "Dad math: I can do that cheaper"
 slug: dad-math
 seoTitle: 'Cheap DIY Home Repair: When Dad Math Saves Money | Broke Dads Club'
 description: "How to do a cheap DIY repair without buying a new tool every time. Run the hire vs materials vs tool-tax math so dad pride does not wreck the family budget."
@@ -21,7 +22,7 @@ related:
   - the-porch-bowl-is-one-bag
   - the-pie-is-the-assignment
   - the-heat-bill-before-it-gets-cold
-  - the-calendar-is-two-dollars
+  - christmas-on-a-budget-for-dads
   - the-book-fair-is-one-number
 shop:
   - club-pup-tee

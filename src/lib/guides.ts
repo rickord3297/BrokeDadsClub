@@ -132,6 +132,10 @@ function readAllGuides(): Guide[] {
           {
             slug: data.slug as string,
             title,
+            subtitle:
+              typeof data.subtitle === "string" && data.subtitle.trim()
+                ? data.subtitle.trim()
+                : undefined,
             seoTitle:
               typeof data.seoTitle === "string" && data.seoTitle.length > 0
                 ? data.seoTitle

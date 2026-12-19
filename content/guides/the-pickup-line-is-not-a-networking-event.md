@@ -1,5 +1,6 @@
 ---
-title: The pickup line is not a networking event
+title: "School pickup small talk for dads: what to actually say"
+subtitle: "The pickup line is not a networking event"
 slug: the-pickup-line-is-not-a-networking-event
 seoTitle: "School Pickup Small Talk for Dads (Scripts That Work) | Broke Dads Club"
 description: "Awkward at school pickup? Copy-paste small talk for dads: 5 lines that work, 5 that backfire, and the two-week rule for turning nods into actual connection."
