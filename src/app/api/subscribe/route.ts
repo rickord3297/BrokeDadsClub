@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { sanitizeAttribution } from "@/lib/attribution";
 import { validateEmail } from "@/lib/email";
 import { site } from "@/lib/site";
 import { addSubscriber } from "@/lib/subscribers";
@@ -7,6 +8,7 @@ export async function POST(request: Request) {
   const body = (await request.json()) as {
     email?: string;
     source?: string;
+    attribution?: unknown;
   };
   const email = body.email ?? "";
   const invalid = validateEmail(email);
@@ -14,7 +16,11 @@ export async function POST(request: Request) {
     return NextResponse.json({ message: invalid }, { status: 400 });
   }
 
-  const result = await addSubscriber(email, typeof body.source === "string" ? body.source : "");
+  const result = await addSubscriber(
+    email,
+    typeof body.source === "string" ? body.source : "",
+    sanitizeAttribution(body.attribution),
+  );
   if (!result.ok) {
     return NextResponse.json(
       { message: "Could not subscribe right now. Try again in a bit." },

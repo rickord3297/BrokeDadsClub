@@ -1,4 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { sanitizeAttribution } from "@/lib/attribution";
 import { validateEmail } from "@/lib/email";
 import { getLeadMagnet, getLeadMagnetPdf, type LeadMagnet } from "@/lib/lead-magnets";
 import { addSubscriber } from "@/lib/subscribers";
@@ -11,7 +12,7 @@ export async function POST(request: NextRequest, ctx: RouteContext<"/api/lead-ma
     return NextResponse.json({ message: "That download doesn't exist." }, { status: 404 });
   }
 
-  let body: { email?: unknown; company?: unknown; source?: unknown };
+  let body: { email?: unknown; company?: unknown; source?: unknown; attribution?: unknown };
   try {
     body = (await request.json()) as typeof body;
   } catch {
@@ -31,7 +32,7 @@ export async function POST(request: NextRequest, ctx: RouteContext<"/api/lead-ma
       typeof body.source === "string" && /^[a-z0-9_-]{1,60}$/.test(body.source)
         ? body.source
         : magnet.source;
-    const result = await addSubscriber(email, source);
+    const result = await addSubscriber(email, source, sanitizeAttribution(body.attribution));
     if (!result.ok) {
       // Still hand over the PDF. Losing one signup beats punishing the reader for our outage.
       console.error(`Lead magnet ${slug}: could not store subscriber: ${result.message}`);

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Fraunces, Inter, Oswald } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import { AttributionCapture } from "@/components/attribution-capture";
 import { CartProvider } from "@/components/cart-provider";
 import { MetaPixelHead } from "@/components/meta-pixel";
 import { SiteChrome } from "@/components/site-chrome";
@@ -101,6 +102,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <SiteFooter />
           </SiteChrome>
         </CartProvider>
+        <AttributionCapture />
         <Analytics />
         <SpeedInsights />
       </body>

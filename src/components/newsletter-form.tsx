@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useId, useState } from "react";
 import { trackEmailSignup } from "@/lib/analytics";
+import { readAttribution } from "@/lib/attribution";
 import { validateEmail } from "@/lib/email";
 import { site } from "@/lib/site";
 
@@ -62,7 +63,7 @@ export function NewsletterForm({
       const response = await fetch("/api/subscribe", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, source }),
+        body: JSON.stringify({ email, source, attribution: readAttribution() }),
       });
       payload = (await response.json().catch(() => ({}))) as { message?: string };
       if (!response.ok) {

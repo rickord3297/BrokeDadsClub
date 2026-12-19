@@ -30,6 +30,16 @@ create table if not exists public.subscribers (
 -- alter table public.subscribers add column if not exists drip_day3_sent_at timestamptz;
 -- alter table public.subscribers add column if not exists drip_day7_sent_at timestamptz;
 
+-- Signup attribution (where the reader came from before the form):
+alter table public.subscribers add column if not exists referrer text;
+alter table public.subscribers add column if not exists landing_path text;
+alter table public.subscribers add column if not exists utm_source text;
+alter table public.subscribers add column if not exists utm_medium text;
+alter table public.subscribers add column if not exists utm_campaign text;
+alter table public.subscribers add column if not exists utm_content text;
+alter table public.subscribers add column if not exists utm_term text;
+alter table public.subscribers add column if not exists click_source text;
+
 create table if not exists public.orders (
   id uuid primary key default gen_random_uuid(),
   stripe_session_id text unique not null,

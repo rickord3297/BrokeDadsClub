@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
 import { trackEmailSignup, trackLeadMagnetDownload } from "@/lib/analytics";
+import { readAttribution } from "@/lib/attribution";
 import { validateEmail } from "@/lib/email";
 
 function saveFile(href: string, fileName: string) {
@@ -63,6 +64,7 @@ export function LeadMagnetForm({
         body: JSON.stringify({
           email,
           company: honeypot.current?.value ?? "",
+          attribution: readAttribution(),
           ...(storeSource ? { source } : {}),
         }),
       });
