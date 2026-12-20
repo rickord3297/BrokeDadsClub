@@ -7,7 +7,7 @@ excerpt: Rotisserie, hot dogs, one fruit at the pump, or a trunk kit so the pump
 category: Money
 readTime: 6 min
 publishedAt: '2026-08-22'
-updatedAt: "2026-11-07"
+updatedAt: "2026-12-20"
 status: published
 keywords:
   - gas station dinner for kids
@@ -24,6 +24,7 @@ keywords:
   - road trip dinner kit
   - emergency dinner for kids on the go
 related:
+  - the-car-leaves-before-noon
   - dad-math
   - the-47-dollar-grocery-week
   - explaining-we-cant-go
@@ -167,4 +168,4 @@ Eat. Wipe hands. Get home. Put one real meal on the calendar for tomorrow so ton
 
 ## The point
 
-Broke does not mean you stop feeding people. It means you use the tools in front of you, including the fluorescent aisle next to the fuel pumps, and you keep the story straight: this was a bridge, not a personality.
+Broke does not mean you stop feeding people. It means you use the tools in front of you, including the fluorescent aisle next to the fuel pumps, and you keep the story straight: this was a bridge, not a personality. If the drive is the holiday plan, pack the kit the night before. The Thanksgiving clock is in [the car leaves before noon](/guides/the-car-leaves-before-noon).

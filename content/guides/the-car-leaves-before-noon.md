@@ -10,7 +10,7 @@ excerpt: >-
 category: Time
 readTime: 6 min
 publishedAt: "2026-11-24"
-updatedAt: "2026-11-19"
+updatedAt: "2026-12-20"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-10-01"
@@ -23,6 +23,7 @@ keywords:
   - thanksgiving drive with kids snacks
 related:
   - four-seats-or-one-car
+  - christmas-on-a-budget-for-dads
   - gas-station-dinner
   - the-pie-is-the-assignment
   - the-basket-is-the-dinner
@@ -122,4 +123,4 @@ Do this before the group thread picks 3 p.m. because that is when people get off
 
 > Say: "Car leaves before noon. I'll text when we're on the road."
 
-Broke does not mean broken. Leaving while the coffee is still warm is a real Thanksgiving drive. The 3 p.m. start is how a simple trip becomes the jam everybody already posted.
+Broke does not mean broken. Leaving while the coffee is still warm is a real Thanksgiving drive. The 3 p.m. start is how a simple trip becomes the jam everybody already posted. The Christmas drive has its own clock: [leave before 10](/guides/christmas-on-a-budget-for-dads#the-christmas-drive-leave-before-10).
