@@ -28,6 +28,7 @@ export async function POST(request: Request) {
 
   if (event.type === "checkout.session.completed") {
     const session = event.data.object;
+    if (session.metadata?.app === "gfv") return NextResponse.json({ received: true });
     const printify = await submitPrintifyOrder(session);
 
     const supabase = createAdminClient();
