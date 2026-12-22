@@ -12,7 +12,7 @@ excerpt: >-
 category: Money
 readTime: 6 min
 publishedAt: '2026-07-21'
-updatedAt: "2026-11-10"
+updatedAt: "2026-12-22"
 status: published
 keywords:
   - is dad tax a real thing
@@ -33,6 +33,7 @@ keywords:
   - cost of raising kids
   - budgeting with kids
 related:
+  - christmas-on-a-budget-for-dads
   - the-47-dollar-grocery-week
   - birthday-party-math
   - car-vs-daycare
@@ -124,7 +125,7 @@ The formal version shows up in "cost of raising a child" studies. The lived vers
 
 So when someone asks "is dad tax a real thing," the honest answer is: the phrase is informal, the invoices are not.
 
-You cannot opt out. You can stop being surprised. For the grocery version of this problem, start with [the $47 grocery week](/guides/the-47-dollar-grocery-week). For the party version, see [birthday party math](/guides/birthday-party-math) and the free [birthday party budget template](/resources/birthday-party-budget).
+You cannot opt out. You can stop being surprised. For the grocery version of this problem, start with [the $47 grocery week](/guides/the-47-dollar-grocery-week). For the party version, see [birthday party math](/guides/birthday-party-math) and the free [birthday party budget template](/resources/birthday-party-budget). December is the same stack with a bow on it. One number per ask is in [Christmas on a budget for dads](/guides/christmas-on-a-budget-for-dads).
 
 ## Name the multipliers
 

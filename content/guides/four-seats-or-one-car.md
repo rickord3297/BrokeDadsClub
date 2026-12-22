@@ -10,7 +10,7 @@ excerpt: >-
 category: Money
 readTime: 6 min
 publishedAt: "2026-11-03"
-updatedAt: "2026-10-28"
+updatedAt: "2026-12-22"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-10-01"
@@ -22,6 +22,8 @@ keywords:
   - how much are thanksgiving plane tickets
   - grandparents fly for thanksgiving instead
 related:
+  - christmas-on-a-budget-for-dads
+  - the-car-leaves-before-noon
   - dad-math
   - explaining-we-cant-go
   - the-47-dollar-grocery-week
@@ -97,6 +99,8 @@ That $170 is gas only. A hotel on the way, tolls, and a drive-through can pass a
 
 > Say: "We're driving. I wrote the miles down."
 
+If the plan is one car, write the leave time too. Tuesday before 1 p.m., Wednesday before noon. [The car leaves before noon](/guides/the-car-leaves-before-noon).
+
 Hosting is the other cheap seat. Dinner for the people already in the house is a grocery week, not a fare. The pair-the-nights plan is in [the $47 grocery week](/guides/the-47-dollar-grocery-week). If they stay over, the heat runs. That bill already has a move in [the heat bill before it gets cold](/guides/the-heat-bill-before-it-gets-cold). A full house is still cheaper than four Sunday seats. The wider pattern, small asks that turn into a real bill, is the [dad tax](/guides/the-dad-tax). Four plane seats are this month's version.
 
 ## Do it this week
@@ -110,6 +114,8 @@ Write three lines. Text one of them. Do not text all three and let the group pic
 > To your kid: "We're doing Thanksgiving here. Or we drive. Not four plane seats."
 
 ## The point
+
+Christmas travel uses a different clock. Wednesday, December 23, leave before 10 a.m. The rest of the December asks are in [Christmas on a budget for dads](/guides/christmas-on-a-budget-for-dads).
 
 Broke does not mean broken. The table can be your kitchen. The visit can be two people on a Tuesday flight. The car can be the plan when the miles are short enough to say out loud. Four Sunday seats are how a Thursday dinner turns into a bill you still feel in January.
 
