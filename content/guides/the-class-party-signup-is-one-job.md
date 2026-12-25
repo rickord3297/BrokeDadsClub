@@ -10,7 +10,7 @@ excerpt: >-
 category: Time
 readTime: 6 min
 publishedAt: "2026-10-19"
-updatedAt: "2026-10-13"
+updatedAt: "2026-12-25"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-09-01"
@@ -22,7 +22,7 @@ keywords:
   - store bought food for class parties
   - nut free drinks for a class party
 related:
-  - the-lonely-dad
+  - the-donut-ends-at-the-bell
   - one-halloween-costume-not-three-events
   - dont-say-yes-to-team-parent-first-huddle
   - the-dad-tax
@@ -75,6 +75,8 @@ Spider crackers and ghost pretzels photograph well. The kids eat the pretzels. S
 The costume decision is a different bill. If you already picked one outfit for school, trunk-or-treat, and the 31st, this signup does not get to invent another look. That plan lives in [one Halloween costume, not three events](/guides/one-halloween-costume-not-three-events).
 
 Same muscle as [not saying yes to team parent in the first huddle](/guides/dont-say-yes-to-team-parent-first-huddle). A team clipboard is a season. This is one party. The sentence is shorter, and it still works.
+
+The dad breakfast uses the same one-job rule. Eat the donut and leave when the bell rings. [The donut ends at the bell](/guides/the-donut-ends-at-the-bell).
 
 > Truth: Plain food that shows up beats a cute tray you resent.
 
