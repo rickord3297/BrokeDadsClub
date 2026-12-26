@@ -9,7 +9,7 @@ excerpt: >-
 category: Time
 readTime: 6 min
 publishedAt: "2026-09-28"
-updatedAt: "2026-09-28"
+updatedAt: "2026-12-26"
 status: published
 keywords:
   - team parent volunteer
@@ -18,6 +18,7 @@ keywords:
   - snack schedule youth sports
   - first practice volunteer pressure
 related:
+  - the-donut-ends-at-the-bell
   - the-lonely-dad
   - the-sports-signup-fee-you-didnt-budget-for
   - dropping-one-activity-so-the-week-can-breathe
@@ -91,6 +92,8 @@ Sometimes the huddle looks at Mom by default. If you are there, do not leave her
 > To your partner later: "I already said snack only. You do not have to fix it."
 
 If the season is already full, pair this with [dropping one activity](/guides/dropping-one-activity-so-the-week-can-breathe). A clipboard will not create a free night.
+
+The school breakfast is the same boundary. Eat the donut and leave when the bell rings. [The donut ends at the bell](/guides/the-donut-ends-at-the-bell).
 
 ## When you should take it
 
