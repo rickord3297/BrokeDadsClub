@@ -22,6 +22,7 @@ keywords:
   - how much are thanksgiving plane tickets
   - grandparents fly for thanksgiving instead
 related:
+  - christmas-on-a-budget-for-dads
   - dad-math
   - explaining-we-cant-go
   - the-47-dollar-grocery-week
@@ -93,7 +94,7 @@ If they cannot travel, you are back to four seats or the car. That is a choice. 
 
 AAA listed the national average for regular at **$4.25 a gallon** on October 28, 2026. The figure on the page that day was $4.247. At 25 miles a gallon, every 100 miles of the round trip is 4 gallons, about $17. A 1,000-mile round trip is 40 gallons, about **$170**.
 
-That $170 is gas only. A hotel on the way, tolls, and a drive-through can pass a cheap pair of tickets. Write the miles before you announce the drive. If the map says two days each way, price the beds out loud. If it says one long day, the car is usually the cheaper seat.
+That $170 is gas only. A hotel on the way, tolls, and a drive-through can pass a cheap pair of tickets. Write the miles before you announce the drive. If the map says two days each way, price the beds out loud. If it says one long day, the car is usually the cheaper seat. The Christmas drive and store hours sit on a different clock, in [Christmas on a budget for dads](/guides/christmas-on-a-budget-for-dads).
 
 > Say: "We're driving. I wrote the miles down."
 

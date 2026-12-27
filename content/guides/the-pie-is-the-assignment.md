@@ -22,6 +22,7 @@ keywords:
   - store bought pie for thanksgiving
   - just bring dessert thanksgiving
 related:
+  - christmas-on-a-budget-for-dads
   - the-dad-tax
   - the-basket-is-the-dinner
   - the-47-dollar-grocery-week
@@ -105,7 +106,7 @@ A cousin will talk about a pie from scratch. You do not owe a speech about money
 
 > To your kid: "We're bringing the pie. That's our part."
 
-If the expensive part is getting there, seats versus the car is a different cut, in [four seats or one car](/guides/four-seats-or-one-car). If you are not going, the short no is in [explaining we can't go](/guides/explaining-we-cant-go). Dessert is not how you make the trip make sense.
+If the expensive part is getting there, seats versus the car is a different cut, in [four seats or one car](/guides/four-seats-or-one-car). If you are not going, the short no is in [explaining we can't go](/guides/explaining-we-cant-go). Dessert is not how you make the trip make sense. After Thanksgiving, the swap, the shop envelope, and the drive each get one number in [Christmas on a budget for dads](/guides/christmas-on-a-budget-for-dads).
 
 > To your kid: "Store pie still counts."
 

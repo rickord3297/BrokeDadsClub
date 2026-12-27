@@ -22,6 +22,7 @@ keywords:
   - tuesday vs wednesday thanksgiving traffic
   - thanksgiving drive with kids snacks
 related:
+  - christmas-on-a-budget-for-dads
   - four-seats-or-one-car
   - gas-station-dinner
   - the-pie-is-the-assignment
@@ -72,7 +73,7 @@ A 3 p.m. start is the traffic. That is the hour after a full workday, after pick
 
 > Say: "We're leaving before noon."
 
-Thursday, November 26, is marked minimal traffic. A Thursday morning start is a late lunch, and it is still the holiday. On the way home, Sunday, November 29, runs noon to 8 p.m. Leave before 11 a.m. Monday, November 30, runs 2 p.m. to 7 p.m. Leave before 1 p.m. Friday before noon works too.
+Thursday, November 26, is marked minimal traffic. A Thursday morning start is a late lunch, and it is still the holiday. On the way home, Sunday, November 29, runs noon to 8 p.m. Leave before 11 a.m. Monday, November 30, runs 2 p.m. to 7 p.m. Leave before 1 p.m. Friday before noon works too. The Christmas drive uses a later table. Leave times through January 3 are in [Christmas on a budget for dads](/guides/christmas-on-a-budget-for-dads).
 
 ## If Wednesday is still a school day
 

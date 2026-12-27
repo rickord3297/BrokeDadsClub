@@ -22,6 +22,7 @@ related:
   - birthday-party-math
   - the-dad-tax
   - disney-world-us-against-the-kids
+  - christmas-on-a-budget-for-dads
 shop:
   - sticker-pack
   - club-pup-tee
@@ -41,7 +42,7 @@ takeaways:
 
 "We can't go" is a complete sentence. Kids will ask why. You do not owe a board meeting.
 
-The goal is honesty without horror, enough truth that they trust you, not so much detail that they start managing the household budget at age eight. For a deeper age-by-age version, read [talking to kids about money](/guides/talking-to-kids-about-money).
+The goal is honesty without horror, enough truth that they trust you, not so much detail that they start managing the household budget at age eight. For a deeper age-by-age version, read [talking to kids about money](/guides/talking-to-kids-about-money). December stacks the same short no on smaller asks. One number per ask is in [Christmas on a budget for dads](/guides/christmas-on-a-budget-for-dads).
 
 ## The short script
 
