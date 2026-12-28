@@ -108,6 +108,11 @@ const RELATED_HOOKS: Record<string, string> = {
   "christmas-on-a-budget-for-dads": "If December is turning into twelve small carts",
   "the-donut-ends-at-the-bell": "If the dad breakfast wants a dance tunnel",
   "the-car-leaves-before-noon": "If the Thanksgiving drive wants a 3 p.m. start",
+  "packing-school-lunch-without-a-guilt-spiral": "If lunch is turning into a $12 guilt spiral",
+  "second-grocery-trip-blows-the-week": "If the second trip is how a tight week blows up",
+  "the-after-school-collapse-is-not-a-bad-kid": "If pickup is when the meltdown starts",
+  "when-you-yelled-and-youre-the-last-one-awake": "If you yelled and you are the last one awake",
+  "dropping-one-activity-so-the-week-can-breathe": "If the week needs one less practice",
 };
 
 export function relatedGuideHook(slug: string, category: string): string {

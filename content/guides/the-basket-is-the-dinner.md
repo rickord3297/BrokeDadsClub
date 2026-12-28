@@ -23,6 +23,7 @@ keywords:
   - how much to spend on thanksgiving dinner
 related:
   - four-seats-or-one-car
+  - the-car-leaves-before-noon
   - the-47-dollar-grocery-week
   - explaining-we-cant-go
   - the-dad-tax

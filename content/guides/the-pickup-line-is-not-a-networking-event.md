@@ -18,10 +18,10 @@ keywords:
   - how to talk to parents at pickup
   - making friends at school pickup
 related:
+  - the-donut-ends-at-the-bell
   - the-lonely-dad
   - tagging-along-without-becoming-furniture
   - one-dad-coffee-not-a-friend-group
-  - cheap-date-night
 shop:
   - sticker-pack
   - club-pup-tee

@@ -22,10 +22,10 @@ keywords:
   - how much are thanksgiving plane tickets
   - grandparents fly for thanksgiving instead
 related:
-  - dad-math
+  - the-car-leaves-before-noon
   - explaining-we-cant-go
   - the-47-dollar-grocery-week
-  - the-heat-bill-before-it-gets-cold
+  - the-basket-is-the-dinner
   - the-dad-tax
 takeaways:
   - Four average Thanksgiving seats are $1,608 before a bag

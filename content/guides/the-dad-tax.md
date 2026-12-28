@@ -33,6 +33,7 @@ keywords:
   - cost of raising kids
   - budgeting with kids
 related:
+  - christmas-on-a-budget-for-dads
   - the-47-dollar-grocery-week
   - birthday-party-math
   - car-vs-daycare

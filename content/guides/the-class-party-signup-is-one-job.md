@@ -22,11 +22,11 @@ keywords:
   - store bought food for class parties
   - nut free drinks for a class party
 related:
+  - the-donut-ends-at-the-bell
   - the-lonely-dad
   - one-halloween-costume-not-three-events
   - dont-say-yes-to-team-parent-first-huddle
   - the-dad-tax
-  - packing-school-lunch-without-a-guilt-spiral
 takeaways:
   - Take one slot on the sheet, not the bakery order and the afternoon
   - A sealed 30-pouch drink box is a full class of help
