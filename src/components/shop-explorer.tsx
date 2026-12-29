@@ -93,7 +93,7 @@ export function ShopExplorer({ products }: { products: Product[] }) {
 
 export function CastlePinUpsell({ product }: { product: Product }) {
   const image = product.images?.[0]?.src ?? product.image;
-  const sizeNote = product.defaultSize ? `${product.defaultSize} enamel pin` : "Enamel pin";
+  const sizeNote = product.defaultSize ? `${product.defaultSize} button pin` : "Button pin";
 
   return (
     <aside
@@ -128,7 +128,7 @@ export function CastlePinUpsell({ product }: { product: Product }) {
             </h2>
             <p className="mt-1 text-sm leading-6 text-ink-soft">
               Want to back the mission without buying a tee? Grab the official
-              enamel pin to toss on your pack or jacket.
+              button pin to toss on your pack or jacket.
             </p>
           </div>
         </div>

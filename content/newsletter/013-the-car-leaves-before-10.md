@@ -1,7 +1,7 @@
 ---
 slug: the-car-leaves-before-10
 issueNumber: 13
-title: The car leaves before 10
+title: Christmas drive with kids? Leave before 10 a.m.
 publishedAt: "2026-12-20"
 readTime: 4 min
 excerpt: >-

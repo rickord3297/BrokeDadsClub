@@ -1,16 +1,11 @@
 import Link from "next/link";
-import { NewsletterForm } from "@/components/newsletter-form";
 import { ResourcePreview } from "@/components/resource-preview";
 import type { Resource } from "@/lib/resources";
-import { site } from "@/lib/site";
-
-const TRUST_LINE =
-  "Sent every Sunday at 9 AM CT. Free forever. Unsubscribe anytime.";
 
 const PREVIEW_POINTS = [
-  "Seven dinners for $42.58, every item covering two nights",
+  "Seven dinners for $42.58. The big items cover two nights",
   "Swap box for store markdowns without blowing the week",
-  "Fillable on your phone or print after signup",
+  "Fillable on your phone or print. No email needed",
 ];
 
 function CardSection({
@@ -30,7 +25,7 @@ function CardSection({
   );
 }
 
-/** Homepage preview: full PDF unlocked via Sunday email signup. */
+/** Homepage preview. The checklist itself stays free. */
 export function GatedResourceCard({
   resource,
   preview,
@@ -43,7 +38,7 @@ export function GatedResourceCard({
     <article className="overflow-hidden rounded-2xl border border-rule bg-paper shadow-sm shadow-ink/5">
       <div className="p-6 sm:p-8 lg:p-10">
         <p className="text-xs font-semibold uppercase tracking-[0.14em] text-rust">
-          Preview · full PDF with signup
+          Free checklist · no email wall
         </p>
         <h3 className="mt-2 font-display text-2xl leading-tight sm:text-[1.75rem]">
           {resource.title}
@@ -80,15 +75,12 @@ export function GatedResourceCard({
         </div>
 
         <div className="mt-6">
-          <NewsletterForm
-            variant="inline"
-            source="homepage_printable_gate"
-            submitLabel="Get the free checklist"
-            successMessage={site.weekStart.success}
-            successHref={`/resources/${resource.slug}`}
-            successLinkLabel="Open fillable checklist"
-            trustLine={TRUST_LINE}
-          />
+          <Link
+            href={`/resources/${resource.slug}`}
+            className="inline-flex h-11 items-center rounded-full bg-pine px-5 text-sm font-semibold text-paper transition hover:bg-pine-2"
+          >
+            Open the free checklist
+          </Link>
         </div>
         <p className="mt-4 text-sm leading-6 text-ink-soft">
           <Link

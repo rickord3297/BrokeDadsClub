@@ -25,7 +25,7 @@ const C = {
 };
 
 const RULES = [
-  ["Buy for pairs.", "Every item covers two dinners or stays on the shelf."],
+  ["Buy for pairs.", "The big items cover two dinners. Tortillas, pasta, sauce, and bread can finish one plate."],
   ["Shop once.", "A second trip is how $47 turns into $90."],
   ["Cook the whole pack.", "Tuesday and Thursday are leftovers with a new name."],
 ] as const;

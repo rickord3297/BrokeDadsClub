@@ -119,6 +119,10 @@ export function buildIssueEmailText(
     );
   }
 
+  if (issue.replyQuestion) {
+    parts.push("", "HIT REPLY", issue.replyQuestion);
+  }
+
   parts.push("", `Read this issue online: ${emailHref(`/newsletter/${issue.slug}`, campaign)}`);
   return parts.join("\n");
 }

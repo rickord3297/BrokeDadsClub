@@ -77,6 +77,8 @@ export interface NewsletterIssue {
   whatYouMissed: WhatYouMissedItem[];
   deals: DealItem[];
   shopPick: ShopPickRef | null;
+  /** Optional question at the end of the note. Readers reply to the email. */
+  replyQuestion: string;
   /** Markdown body: the Sunday Note. */
   content: string;
 }

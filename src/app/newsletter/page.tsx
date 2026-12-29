@@ -17,7 +17,7 @@ export const metadata: Metadata = buildPageMetadata({
   title: "The Sunday Dispatch Archive · Broke Dads Club",
   absoluteTitle: true,
   description:
-    "Every past issue of the Sunday Dispatch: one guide breakdown, real dad math, and 3 vetted deals that offset the dad tax. No fluff, no hustle-bro advice.",
+    "Every past issue of the Sunday Dispatch: one thing to do, real dad math, and one deal. No fluff, no hustle-bro advice.",
   path: "/newsletter",
   keywords: [
     "dad newsletter",
@@ -56,8 +56,8 @@ export default function NewsletterPage() {
           The Sunday Dispatch Archive
         </h1>
         <p className="mt-4 max-w-2xl text-lg leading-8 text-ink-soft">
-          One email every Sunday: a guide breakdown, real dad math, and 3 vetted deals
-          that offset the dad tax. No fluff, no hustle-bro advice.
+          One email every Sunday: one thing to do, real dad math, and one deal.
+          No fluff, no hustle-bro advice.
         </p>
       </header>
 

@@ -149,7 +149,10 @@ export default async function GuidesPage({
           />
           {totalPages > 1 ? (
             <p className="mt-3 text-sm text-ink-soft">
-              Showing {rangeStart}-{rangeEnd} of {current.length}
+              Showing {rangeStart}-{rangeEnd} of {current.length} in season
+              {pastSeason.length > 0
+                ? ` · ${guides.length} guides total, including past-season`
+                : ""}
               {safePage > 1 ? ` · Page ${safePage}` : ""}
             </p>
           ) : null}

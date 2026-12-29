@@ -20,8 +20,8 @@ export function GuideRecipeSignup({ guideSlug }: { guideSlug: string }) {
       </h2>
       <p className="mt-2 max-w-2xl text-sm leading-6 text-ink-soft">
         Fridge-ready sheet: each night uses a few ingredients from this cart.
-        Monday&apos;s chicken is Tuesday&apos;s quesadillas. Different signup from
-        the grocery checklist, so you only grab what you need.
+        Monday&apos;s chicken is Tuesday&apos;s quesadillas. The grocery checklist
+        stays free on the site.
       </p>
       <div className="mt-5 max-w-md">
         <LeadMagnetForm

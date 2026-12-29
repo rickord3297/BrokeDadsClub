@@ -167,6 +167,11 @@ export function buildIssueEmail(
               ${missed}
               ${deals}
               ${shop}
+              ${
+                issue.replyQuestion
+                  ? `<p style="margin:28px 0 0;font-family:Georgia,serif;font-size:17px;line-height:1.65;color:${INK};"><strong>Hit reply.</strong> ${escapeHtml(issue.replyQuestion)}</p>`
+                  : ""
+              }
               <p style="margin:28px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:${INK_SOFT};"><a href="${escapeHtml(onlineUrl)}" style="color:${PINE};">Read this issue online</a></p>
             </td>
           </tr>

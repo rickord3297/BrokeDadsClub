@@ -121,6 +121,8 @@ function readAllIssues(): NewsletterIssue[] {
             whatYouMissed: parseWhatYouMissed(data.whatYouMissed, file),
             deals: parseDealItems(data.deals, `newsletter ${file}`),
             shopPick: parseShopPick(data.shopPick),
+            replyQuestion:
+              typeof data.replyQuestion === "string" ? data.replyQuestion.trim() : "",
             content,
           },
         ];

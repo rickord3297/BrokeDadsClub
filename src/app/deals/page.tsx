@@ -3,7 +3,6 @@ import Link from "next/link";
 import { DealCard } from "@/components/deal-card";
 import { InlineEmailBar } from "@/components/inline-email-bar";
 import { JsonLd } from "@/components/json-ld";
-import { isAmazonCreatorsConfigured } from "@/lib/amazon-creators";
 import {
   getDealsBoard,
   getLatestDispatchDeals,
@@ -11,11 +10,9 @@ import {
 import { formatDate } from "@/lib/format";
 import {
   dealDisclosures,
-  dealHasDiscount,
   formatIssueNumber,
   type DealItem,
 } from "@/lib/newsletter-model";
-import { getScannedDeals } from "@/lib/scanned-deals";
 import { absoluteUrl, buildPageMetadata } from "@/lib/seo";
 
 export const revalidate = 1800;
@@ -48,11 +45,12 @@ function DealList({ deals, keyPrefix }: { deals: DealItem[]; keyPrefix: string }
 }
 
 export default async function DealsPage() {
-  const [scannedDeals, board, dispatch] = await Promise.all([
-    getScannedDeals(18),
+  const [board, dispatch] = await Promise.all([
     Promise.resolve(getDealsBoard()),
     Promise.resolve(getLatestDispatchDeals()),
   ]);
+  // Hand-checked or API prices without the required Amazon timestamp stay off the page.
+  const scannedDeals: DealItem[] = [];
 
   const boardDeals = board?.deals ?? [];
   const seasonal = boardDeals.filter((deal) => deal.section === "seasonal");
@@ -60,9 +58,7 @@ export default async function DealsPage() {
     (deal) => deal.section === "always" || deal.section == null,
   );
   const house = boardDeals.filter((deal) => deal.section === "house");
-  const onSaleBoard = boardDeals.filter(dealHasDiscount);
-  const liveOnSale = [...scannedDeals, ...onSaleBoard];
-  const hasLivePrices = scannedDeals.length > 0 || onSaleBoard.length > 0;
+  const hasLivePrices = false;
 
   const scannedAsins = new Set(
     scannedDeals.map((deal) => deal.asin).filter(Boolean) as string[],
@@ -85,7 +81,6 @@ export default async function DealsPage() {
     ...boardDeals,
     ...(dispatchOnly?.deals ?? []),
   ]);
-  const scanReady = isAmazonCreatorsConfigured();
   const seasonalLabel =
     seasonal.find((deal) => deal.sectionLabel)?.sectionLabel ??
     "This week · seasonal";
@@ -124,26 +119,6 @@ export default async function DealsPage() {
         <p className="mt-3 text-sm text-ink-soft">
           Watchlist updated {formatDate(board.updatedAt)}
           {hasLivePrices ? " · Live scan refreshes twice a day" : ""}
-        </p>
-      ) : null}
-
-      {hasLivePrices ? (
-        <section aria-labelledby="on-sale-now" className="mt-12">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-pine">
-            Live scan
-          </p>
-          <h2 id="on-sale-now" className="mt-2 font-display text-3xl">
-            On sale now
-          </h2>
-          <p className="mt-2 text-sm leading-6 text-ink-soft">
-            Items Amazon is already marking down. Sorted by percent off.
-          </p>
-          <DealList deals={liveOnSale} keyPrefix="sale" />
-        </section>
-      ) : scanReady ? (
-        <p className="mt-10 rounded-2xl border border-rule bg-paper-2/60 px-5 py-6 text-sm leading-6 text-ink-soft">
-          No live markdowns in the latest scan. Next run is 8 a.m. or 2 p.m.
-          Central. The watchlist below still stands.
         </p>
       ) : null}
 
@@ -222,7 +197,7 @@ export default async function DealsPage() {
           embedded
           source="deals_watchlist_alerts"
           title="Email me when these drop below target"
-          body="Join the Sunday list. When a watchlist item hits the target, we call it out in the Dispatch and link back here. Same list also brings the free grocery checklist."
+          body="Join the Sunday list. When a watchlist item is worth buying, we call it out in the Dispatch. The grocery checklist stays free on the site."
           submitLabel="Watch the list"
         />
       </div>

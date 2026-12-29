@@ -12,13 +12,13 @@ export const metadata: Metadata = {
 
 /** Signup sources that already handed over the grocery PDF. */
 const PDF_SOURCES = new Set(["free_grocery_list_landing"]);
-const DOWNLOAD_HREF = "/api/lead-magnets/grocery-reset-trunk-kit";
+const DOWNLOAD_HREF = "/api/lead-magnets/week-dinner-recipes";
 
 const NEXT_STEPS = [
   {
     kicker: "Fill it in on your phone",
     title: "The $47 grocery-week checklist",
-    body: "Seven dinners, every item covering two nights. Print it or fill it in on your phone.",
+    body: "Seven dinners. The big items cover two nights. Print it or fill it in on your phone. No email needed.",
     href: "/resources/grocery-week-checklist",
     cta: "Open the checklist",
   },
@@ -40,13 +40,13 @@ export default async function ThankYouPage({ searchParams }: PageProps<"/thank-y
         </h1>
         {gotPdf ? (
           <p className="mx-auto mt-5 max-w-xl text-lg leading-8 text-ink-soft">
-            Your grocery list is downloading. A copy is on its way to your inbox too,
+            Your dinner recipes are downloading. A copy is on its way to your inbox too,
             in case your phone hid the download. After that, one email every Sunday at
             9 a.m. Central. Unsubscribe anytime.
           </p>
         ) : (
           <p className="mx-auto mt-5 max-w-xl text-lg leading-8 text-ink-soft">
-            Your grocery list is ready below, and a copy is on its way to your inbox.
+            Your dinner recipes are ready below, and a copy is on its way to your inbox.
             After that, one email every Sunday at 9 a.m. Central. Unsubscribe anytime.
           </p>
         )}
@@ -56,7 +56,7 @@ export default async function ThankYouPage({ searchParams }: PageProps<"/thank-y
             download
             className="inline-flex h-12 items-center rounded-md bg-pine px-6 text-sm font-semibold text-paper transition hover:bg-pine-2"
           >
-            {gotPdf ? "Download didn't start? Get the PDF" : "Download the grocery list (PDF)"}
+            {gotPdf ? "Download didn't start? Get the PDF" : "Download the recipes (PDF)"}
           </a>
           <Link
             href="/guides"

@@ -39,7 +39,7 @@ function buildDay3(unsubscribeUrl: string): { subject: string; html: string; tex
   const text = [
     "Quick check-in.",
     "",
-    "If the PDF is still sitting in your inbox, use one rule this week: nothing in the cart gets bought for one night. One pack of chicken is Monday and Tuesday.",
+    "If the recipes are still sitting in your inbox, use one rule this week: the big items cover two nights. One pack of chicken is Monday and Tuesday.",
     "",
     `Fill the checklist on your phone: ${checklistUrl}`,
     `The full walkthrough: ${guideUrl}`,
@@ -55,7 +55,7 @@ function buildDay3(unsubscribeUrl: string): { subject: string; html: string; tex
     "Day 3",
     "One rule for the grocery list",
     `
-      <p style="margin:0 0 18px;font-family:Georgia,serif;font-size:17px;line-height:1.65;color:${INK};">If the PDF is still sitting in your inbox, use <strong>one rule</strong> this week: nothing in the cart gets bought for one night. One pack of chicken is Monday and Tuesday.</p>
+      <p style="margin:0 0 18px;font-family:Georgia,serif;font-size:17px;line-height:1.65;color:${INK};">If the recipes are still sitting in your inbox, use <strong>one rule</strong> this week: the big items cover two nights. One pack of chicken is Monday and Tuesday.</p>
       ${pillButton("Fill the checklist", checklistUrl)}
       <p style="margin:14px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:${INK_SOFT};">Or read <a href="${escapeHtml(guideUrl)}" style="color:${PINE};">the $47 grocery week</a>.</p>
       <p style="margin:22px 0 0;font-family:Georgia,serif;font-size:16px;line-height:1.6;color:${INK};">Sunday still brings one short tactic. No daily pile.</p>

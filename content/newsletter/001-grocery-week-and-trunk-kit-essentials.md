@@ -28,7 +28,7 @@ whatYouMissed:
   - title: The Castle Pin
     href: /shop/castle-pin
     type: shop
-    description: "$5. The club crest in enamel. The cheapest way to back the free guides without buying a shirt."
+    description: "$5. The club crest on a round button pin. The cheapest way to back the free guides without buying a shirt."
 deals:
   - title: Collapsible trunk organizer tote
     merchant: Amazon

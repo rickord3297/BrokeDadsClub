@@ -121,7 +121,11 @@ export default async function NewsletterIssuePage({
           <SectionHeading
             id="what-you-missed"
             eyebrow="02 · Around the site"
-            title="What You Missed This Week"
+            title={
+              issue.whatYouMissed.length > 0
+                ? "What You Missed This Week"
+                : "This week's guide"
+            }
           />
           <div className="mt-5 space-y-4">
             {featuredGuide ? (
@@ -150,6 +154,13 @@ export default async function NewsletterIssuePage({
             heading="Dad Tax Offsets"
           />
         </div>
+      ) : null}
+
+      {issue.replyQuestion ? (
+        <p className="mt-10 rounded-xl border border-rule bg-paper-2/60 px-5 py-4 text-base leading-7 text-ink">
+          <span className="font-semibold">Hit reply. </span>
+          {issue.replyQuestion}
+        </p>
       ) : null}
 
       {shopPick ? (
@@ -205,7 +216,7 @@ export default async function NewsletterIssuePage({
         <NewsletterSignupCard
           kicker="04 · Sunday Dispatch"
           title="Sign up to stay informed"
-          body="One email every Sunday at 9am Central: a guide breakdown, real dad math, and 3 vetted deals."
+          body="One email every Sunday at 9am Central: one thing to do, one guide, and one deal."
           source="newsletter_issue"
           headingLevel="h2"
           showArchiveLink={false}

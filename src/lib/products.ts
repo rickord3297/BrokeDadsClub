@@ -275,7 +275,7 @@ const printifyCopyOverrides: Record<
     slug: "castle-pin",
     name: "Castle Pin",
     description:
-      "The official club crest, in pin form. Navy, tan, and a castle you cannot actually afford. Stick it on the jacket that has seen every school drop-off.",
+      "The official club crest on a round button pin. Navy, tan, and a castle you cannot actually afford. Pin it on the jacket that has seen every school drop-off.",
     price_cents: 500,
     defaultSize: "2.25\"",
   },

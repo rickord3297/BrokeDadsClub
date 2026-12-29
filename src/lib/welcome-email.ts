@@ -21,7 +21,7 @@ export function buildWelcomeEmail(unsubscribeUrl: string): { subject: string; ht
   const guideUrl = siteLink("/guides/the-47-dollar-grocery-week");
   const latestUrl = latest ? siteLink(`/newsletter/${latest.slug}`) : null;
   const shopUrl = siteLink("/shop");
-  const subject = "Your grocery list is attached";
+  const subject = "Your 7 dinner recipes are attached";
   const steps = [
     "Write the pairs on the fridge before you shop. Chicken: Mon, Tue. Beef: Wed, Thu.",
     "Shop once. The second trip is where the week goes over.",
@@ -31,7 +31,7 @@ export function buildWelcomeEmail(unsubscribeUrl: string): { subject: string; ht
   const text = [
     "You're in.",
     "",
-    "The grocery list is attached as a PDF, in case the download on the site didn't stick. Seven dinners for a family of four came to $42.58 at Walmart, because every item covers two nights.",
+    "The 7 dinner recipes are attached as a PDF. Seven dinners for a family of four came to $42.58 at Walmart, because the big items cover two nights. The grocery checklist stays free on the site.",
     "",
     "HOW TO USE IT",
     ...steps.map((step) => `- ${step}`),
@@ -59,7 +59,7 @@ export function buildWelcomeEmail(unsubscribeUrl: string): { subject: string; ht
   <title>${escapeHtml(subject)}</title>
 </head>
 <body style="margin:0;padding:0;background:${PAPER};color:${INK};">
-  <div style="display:none;max-height:0;overflow:hidden;opacity:0;">Seven dinners for $42.58. The list is attached, plus what happens on Sunday.</div>
+  <div style="display:none;max-height:0;overflow:hidden;opacity:0;">Seven dinners for $42.58. The recipes are attached, plus what happens on Sunday.</div>
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${PAPER};">
     <tr>
       <td align="center" style="padding:24px 12px;">
@@ -73,7 +73,7 @@ export function buildWelcomeEmail(unsubscribeUrl: string): { subject: string; ht
           <tr>
             <td style="background:#fff;padding:32px;border-left:1px solid ${RULE};border-right:1px solid ${RULE};">
               <h1 style="margin:0 0 16px;font-family:Georgia,serif;font-size:28px;line-height:1.2;color:${INK};font-weight:normal;">You're in.</h1>
-              <p style="margin:0 0 18px;font-family:Georgia,serif;font-size:17px;line-height:1.65;color:${INK};">The grocery list is <strong>attached as a PDF</strong>, in case the download on the site didn't stick. Seven dinners for a family of four came to <strong>$42.58</strong> at Walmart, because every item covers two nights.</p>
+              <p style="margin:0 0 18px;font-family:Georgia,serif;font-size:17px;line-height:1.65;color:${INK};">The 7 dinner recipes are <strong>attached as a PDF</strong>. Seven dinners for a family of four came to <strong>$42.58</strong> at Walmart, because the big items cover two nights. The grocery checklist stays free on the site.</p>
               <div style="font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:${RUST};padding-top:6px;">How to use it</div>
               <ol style="margin:10px 0 22px;padding-left:22px;font-family:Georgia,serif;font-size:16px;line-height:1.6;color:${INK};">
                 ${steps.map((step) => `<li style="margin:0 0 8px;">${escapeHtml(step)}</li>`).join("")}
@@ -134,11 +134,11 @@ async function unsubscribeUrlFor(email: string): Promise<string> {
   return `${site.url}/unsubscribe`;
 }
 
-/** Sends the welcome email with the grocery PDF attached. Never throws: a failed welcome must not fail a signup. */
+/** Sends the welcome email with the recipe PDF attached. Never throws: a failed welcome must not fail a signup. */
 export async function sendWelcomeEmail(email: string): Promise<void> {
   if (!isGmailConfigured() || isUndeliverableTestAddress(email)) return;
   try {
-    const magnet = getLeadMagnet("grocery-reset-trunk-kit");
+    const magnet = getLeadMagnet("week-dinner-recipes");
     const [unsubscribeUrl, pdf] = await Promise.all([
       unsubscribeUrlFor(email),
       magnet ? getLeadMagnetPdf(magnet) : Promise.resolve(null),

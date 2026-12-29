@@ -6,15 +6,15 @@ publishedAt: "2026-10-11"
 readTime: 4 min
 excerpt: >-
   The $47 grocery week got rebuilt with real Walmart prices. Seven dinners for
-  four came to $42.58, because nothing in the cart gets bought for one night.
+  four came to $42.58, because the big items cover two nights.
 takeaways:
   - "Buy for pairs, not for nights. One pack of chicken is Monday's dinner and Tuesday's quesadillas."
   - "Seven dinners for four came to $42.58 at Walmart. Breakfast and lunch are about $28 more, and we say so."
   - "Cook the whole pack the first night. Leftovers you planned are dinner. Leftovers you did not plan are trash."
 featuredGuideSlug: the-47-dollar-grocery-week
 featuredGuideNote: >-
-  Rebuilt with October Walmart prices. Every item in the cart covers two
-  dinners, and there is a swap for each one when it costs more than it should.
+  Rebuilt with October Walmart prices. The big items cover two dinners, and
+  there is a swap when chicken, beef, eggs, or potatoes cost more than they should.
 whatYouMissed:
   - title: The heat bill before it gets cold
     href: /guides/the-heat-bill-before-it-gets-cold

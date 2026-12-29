@@ -66,7 +66,7 @@ export default function AboutPage() {
           </li>
           <li>
             <strong>The shop:</strong> Everyday gear and club apparel. Buying a
-            hoodie helps keep the guides and templates free; skipping it because
+            $19.99 tee helps keep the guides and templates free; skipping it because
             groceries won this week is also 100% club behavior. Browse the{" "}
             <Link href="/shop">shop</Link> when the budget allows.
           </li>

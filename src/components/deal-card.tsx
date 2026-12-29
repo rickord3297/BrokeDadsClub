@@ -23,6 +23,7 @@ function MerchantBadge({ merchant }: { merchant: ApprovedMerchant }) {
 }
 
 function DiscountBadge({ deal }: { deal: DealItem }) {
+  if (deal.merchant === "amazon") return null;
   const label = formatDealDiscountLabel(deal);
   if (!label) return null;
   return (
@@ -64,7 +65,9 @@ export function DealCard({
   showDisclosure?: boolean;
 }) {
   const { name: merchant, disclosure } = AFFILIATE_CONFIG[deal.merchant];
-  const onSale = dealHasDiscount(deal);
+  // Amazon only allows prices it serves itself or that come from its API.
+  // A hand-checked Amazon price is not allowed, so Amazon cards show the target only.
+  const onSale = deal.merchant !== "amazon" && dealHasDiscount(deal);
   const internal = isInternalDeal(deal);
   const disclosureLine =
     showDisclosure && disclosure ? (
@@ -149,7 +152,9 @@ export function DealCard({
           <p className="text-right text-xs leading-4 text-ink-soft">
             {onSale ? "Now" : "Target price"}
             <span className="block font-display text-xl leading-6 text-ink">
-              {formatTargetPrice(deal.price ?? deal.targetPrice)}
+              {formatTargetPrice(
+                onSale ? (deal.price ?? deal.targetPrice) : deal.targetPrice,
+              )}
             </span>
           </p>
         </div>
@@ -193,7 +198,7 @@ export function DealCard({
             {deal.whyThis}
           </p>
         ) : null}
-        {deal.lastChecked ? (
+        {deal.lastChecked && deal.merchant !== "amazon" ? (
           <p className="mt-2 text-xs text-ink-soft">
             Last checked {formatDate(deal.lastChecked)}
           </p>

@@ -157,7 +157,7 @@ export function productMaterialNote(product: Product): string {
       return "Vinyl · Weather-resistant";
     case "patch":
       return product.slug.includes("pin")
-        ? "Soft enamel pin · Rubber clutch"
+        ? "Round button pin · Pin back"
         : "Iron-on or sew-on patch";
     default:
       return "";

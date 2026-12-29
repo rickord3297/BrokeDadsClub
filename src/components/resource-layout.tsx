@@ -69,17 +69,13 @@ export function ResourceLayout({
         <InlineEmailBar
           embedded
           source={`resource-inline:${resource.slug}`}
-          title={
-            resource.slug === "grocery-week-checklist"
-              ? "Email yourself the printable + Sunday tactic"
-              : "Get the free $47 grocery list too"
-          }
+          title="Get the 7 dinner recipes"
           body={
             resource.slug === "grocery-week-checklist"
-              ? "This sheet stays free here. Leave your email for the PDF copy and one short dad tactic every Sunday."
-              : "Seven dinners for $42.58 at Walmart. This sheet stays free here. The grocery list PDF comes with the Sunday email."
+              ? "This sheet stays free here. Leave your email for the 7 dinner recipes and one short dad tactic every Sunday."
+              : "Seven dinners for $42.58 at Walmart. This sheet stays free here. The recipe PDF comes with the Sunday email."
           }
-          submitLabel="Get the free list"
+          submitLabel="Send me the recipes"
           successHref={
             resource.slug === "grocery-week-checklist"
               ? `/resources/${resource.slug}`

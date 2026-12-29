@@ -9,7 +9,7 @@ const INK = "#1c1915";
 const LINES = [
   ["Protein", "Chicken thighs, ground beef, eggs", "$19"],
   ["Starch", "Rice, potatoes, pasta, tortillas", "$11"],
-  ["Two nights each", "Mon chicken is Tue quesadillas", ""],
+  ["Big items, two nights", "Mon chicken is Tue quesadillas", ""],
 ] as const;
 
 export function GET() {
@@ -34,7 +34,7 @@ export function GET() {
           <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
             <div style={{ fontSize: 76, lineHeight: 1.02, fontWeight: 800 }}>7 family dinners for $42.58.</div>
             <div style={{ fontSize: 32, lineHeight: 1.3, color: "#f0e6d4" }}>
-              The free grocery list where every item covers two nights. Walmart prices.
+              The free grocery list where the big items cover two nights. Walmart prices.
             </div>
           </div>
           <div style={{ display: "flex", fontSize: 26, color: RUST, fontWeight: 700 }}>brokedadsclub.com</div>

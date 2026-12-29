@@ -165,7 +165,7 @@ function GroceryCardPreview() {
         </div>
         <div className="rounded-md border border-ink/20 bg-paper-2/40 p-3">
           <p className="text-xs font-semibold uppercase tracking-[0.14em]">
-            Two nights each
+            Big items, two nights
           </p>
           <p className="mt-1 text-sm text-ink-soft">
             Mon chicken is Tue quesadillas
@@ -256,7 +256,7 @@ function GroceryMini() {
       <p className="mt-1 font-semibold">Produce · about $7</p>
       <Line>Onions + frozen veg</Line>
       <div className="mt-auto rounded border border-ink/20 p-1">
-        <p className="font-semibold">Two nights each</p>
+        <p className="font-semibold">Big items, two nights</p>
         <p className="text-ink/60">Mon chicken, Tue quesadillas</p>
       </div>
     </div>

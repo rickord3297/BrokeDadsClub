@@ -67,9 +67,9 @@ export const site = {
   ].filter((item): item is { label: string; href: string } => Boolean(item)),
   weekStart: {
     kicker: "Sunday email",
-    title: "The free grocery list + one weekly tactic",
-    body: "Get the free grocery list (7 dinners came to $42.58 at Walmart; $47 leaves a buffer), then one short dad tactic every Sunday at 9am Central. No daily spam pile.",
-    button: "Get the free list",
-    success: "You're on the Sunday list. Grab the grocery checklist while you wait.",
+    title: "The 7 dinner recipes + one weekly tactic",
+    body: "Get the 7 dinner recipes from the $42.58 Walmart cart, then one short dad tactic every Sunday at 9am Central. The grocery checklist stays free, no email needed.",
+    button: "Send me the recipes",
+    success: "You're on the Sunday list. The recipes are downloading, and a copy is headed to your inbox.",
   },
 } as const;

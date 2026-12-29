@@ -241,7 +241,7 @@ export async function buildWeekDinnerRecipesPdf(): Promise<Uint8Array> {
   drawLines(
     page,
     wrap(
-      "Nothing in the cart gets bought for one night. Full cart and prices: brokedadsclub.com/guides/the-47-dollar-grocery-week",
+      "The big items cover two nights. Full cart and prices: brokedadsclub.com/guides/the-47-dollar-grocery-week",
       fonts.body,
       8,
       width - 16,

@@ -44,7 +44,7 @@ export function NewsletterDeals({
           id={headingId}
           className="text-xs font-semibold uppercase tracking-[0.18em] text-ink-soft"
         >
-          {heading ?? `${deals.length === 3 ? "3 vetted deals" : "Vetted deals"} this week`}
+          {heading ?? (deals.length === 1 ? "One deal this week" : "Deals this week")}
         </h3>
       )}
       <ul className={`grid gap-3 ${isCallout ? "mt-5" : "mt-3"}`}>

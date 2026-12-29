@@ -34,8 +34,8 @@ export function guideShowsEarlySignup(guide: {
 export function guideSignupCopy(slug: string): GuideSignupCopy | null {
   if (!GROCERY_FOCUSED_SLUGS.has(slug)) return null;
   return {
-    title: "Get the free $47 grocery list",
-    body: "Seven dinners for $42.58 at Walmart. Every item covers two nights. Then one short dad tactic every Sunday.",
-    button: "Get the free list",
+    title: "Get the 7 dinner recipes",
+    body: "Seven dinners for $42.58 at Walmart. The big items cover two nights. Then one short dad tactic every Sunday.",
+    button: "Send me the recipes",
   };
 }

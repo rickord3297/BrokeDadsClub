@@ -20,16 +20,16 @@ export function HomeHero() {
           </p>
           <p className="mt-3 max-w-2xl text-base leading-7 text-ink-soft sm:text-lg sm:leading-8">
             Get the{" "}
-            <strong className="font-semibold text-ink">$47 Grocery Week Checklist</strong>
-            : 7 family dinners came to $42.58 at Walmart; $47 leaves a buffer for price
-            changes. Plus our free Sunday tactical drop.
+            <strong className="font-semibold text-ink">7 dinner recipes</strong> from
+            the $42.58 Walmart cart. The grocery checklist stays free, no email
+            needed. Plus one short note every Sunday.
           </p>
 
           <div id="signup" className="mt-7 w-full max-w-md scroll-mt-24">
             <NewsletterForm
               variant="inline"
               source="homepage_hero"
-              submitLabel="Get the free grocery list"
+              submitLabel="Send me the recipes"
               redirectTo="/thank-you"
               trustLine={TRUST_LINE}
             />
@@ -53,7 +53,7 @@ export function HomeHero() {
               cardWidthClass="max-w-[19rem] lg:max-w-[22rem]"
             />
             <figcaption className="mt-4 text-center text-sm text-ink-soft">
-              The $42.58 dinner breakdown you get. Every item covers two nights.
+              The $42.58 cart. The big items cover two nights.
             </figcaption>
           </figure>
         ) : null}

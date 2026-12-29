@@ -94,8 +94,7 @@ export default function ResourcesPage() {
             The $47 Weekly Grocery Reset &amp; Trunk Kit Checklist
           </h2>
           <p className="mt-1 max-w-2xl text-sm leading-6 text-ink-soft">
-            The cart, seven dinners, price swaps, and the car kit on one printed page. This one asks
-            for your email, then downloads instantly.
+            The cart, seven dinners, price swaps, and the car kit on one printed page. No email needed.
           </p>
         </div>
         <Link

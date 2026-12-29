@@ -80,8 +80,8 @@ export default function GroceryWeekChecklistPage() {
         <div>
           <h2 className="font-display text-3xl">Who this feeds</h2>
           <p className="mt-3 text-base leading-7">
-            <strong>Seven dinners for 3-4 people.</strong> Every item covers
-            two nights, so nothing gets bought for one dinner. This cart came to
+            <strong>Seven dinners for 3-4 people.</strong> The big items cover
+            two nights, so the chicken is cooked once. This cart came to
             $42.58 at Walmart in November 2026 using standard cuts (or about
             $52.41 with boneless chicken, leaner beef, and cage-free eggs).
           </p>
@@ -98,8 +98,8 @@ export default function GroceryWeekChecklistPage() {
           <h2 className="font-display text-3xl">The three rules</h2>
           <ol className="mt-4 list-decimal space-y-2 pl-5 text-base leading-7">
             <li>
-              <strong>Buy for pairs.</strong> If an item only shows up one
-              night, it gets a second job or stays on the shelf.
+              <strong>Buy for pairs.</strong> The big items cover two nights.
+              Tortillas, pasta, sauce, and bread can finish one plate.
             </li>
             <li>
               <strong>Shop once.</strong> A second trip is how $47 becomes $90.
@@ -194,7 +194,7 @@ export default function GroceryWeekChecklistPage() {
         <div>
           <h2 className="font-display text-3xl">The week</h2>
           <p className="mt-2 text-sm text-ink-soft">
-            Dinner plan at a glance. Each pair is one purchase, two nights.
+            Dinner plan at a glance. The big items cover two nights.
           </p>
           <WeekMealPlan days={week} />
         </div>

@@ -3,7 +3,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/json-ld";
-import { LeadMagnetForm } from "@/components/lead-magnet-form";
 import { getLeadMagnet } from "@/lib/lead-magnets";
 import { absoluteUrl, buildPageMetadata } from "@/lib/seo";
 import preview from "../../../../public/lead-magnets/grocery-reset-trunk-kit-preview.jpg";
@@ -14,7 +13,7 @@ export const metadata: Metadata = buildPageMetadata({
   title: "Free $47 Grocery Reset & Trunk Kit Checklist (Printable PDF) | Broke Dads Club",
   absoluteTitle: true,
   description:
-    "A free one-page printable: seven family dinners for about $47 at Walmart, every item covering two nights, price spike swaps, and a car emergency dinner kit checklist.",
+    "A free one-page printable: seven family dinners for about $47 at Walmart, the big items covering two nights, price spike swaps, and a car emergency dinner kit checklist.",
   path: `/resources/${SLUG}`,
   keywords: [
     "printable grocery budget checklist",
@@ -31,7 +30,7 @@ const INSIDE = [
   },
   {
     title: "Seven dinners",
-    body: "Every purchase covers two nights. Monday's chicken is Tuesday's quesadillas. One pound of beef is spaghetti and taco bowls.",
+    body: "The big items cover two nights. Monday's chicken is Tuesday's quesadillas. One pound of beef is spaghetti and taco bowls.",
   },
   {
     title: "Price spike swaps",
@@ -82,14 +81,28 @@ export default function GroceryResetTrunkKitPage() {
             aria-labelledby="signup-heading"
             className="mt-8 rounded-2xl border border-rule border-l-[3px] border-l-rust bg-paper-2/70 p-5 sm:p-7"
           >
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-rust">Instant download</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-rust">No email wall</p>
             <h2 id="signup-heading" className="mt-1 font-display text-2xl leading-snug">
               Get the checklist
             </h2>
             <p className="mt-1 mb-4 text-sm leading-6 text-ink-soft">
-              Enter your email and the PDF downloads right away.
+              The PDF downloads here. The fillable sheet stays on the site too.
             </p>
-            <LeadMagnetForm slug={magnet.slug} fileName={magnet.fileName} source={magnet.source} />
+            <div className="flex flex-wrap gap-3">
+              <a
+                href={`/api/lead-magnets/${magnet.slug}`}
+                download={magnet.fileName}
+                className="inline-flex h-11 items-center rounded-full bg-pine px-5 text-sm font-semibold text-paper transition hover:bg-pine-2"
+              >
+                Download the PDF
+              </a>
+              <Link
+                href="/resources/grocery-week-checklist"
+                className="inline-flex h-11 items-center rounded-full border border-pine px-5 text-sm font-semibold text-pine transition hover:bg-pine hover:text-paper"
+              >
+                Open the fillable sheet
+              </Link>
+            </div>
           </section>
 
           <section aria-labelledby="inside-heading" className="mt-10">

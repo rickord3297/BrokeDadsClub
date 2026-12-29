@@ -3,14 +3,14 @@ title: "7 family dinners for $47: a real Walmart grocery list"
 subtitle: "The $47 grocery week"
 slug: the-47-dollar-grocery-week
 seoTitle: '7 Family Dinners for $47: A Real Walmart Grocery List'
-description: "Seven dinners for a family of four for $42.58 at Walmart. Every item covers two meals: one pack of chicken, two nights. Real prices, real list."
+description: "Seven dinners for a family of four for $42.58 at Walmart. The big items cover two nights: one pack of chicken, two dinners. Real prices, real list."
 excerpt: >-
-  Seven dinners for a family of four, $42.58 at Walmart. Every item on the
-  list covers two meals, so nothing gets bought for one night.
+  Seven dinners for a family of four, $42.58 at Walmart. The big items cover
+  two nights, so the chicken you cook Monday is Tuesday's dinner.
 category: Money
 readTime: 7 min
 publishedAt: '2026-08-04'
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-29"
 priceYear: 2026
 priceRefreshBy: "2027-08-01"
 status: published
@@ -53,16 +53,15 @@ faq:
       targets, so you can check it off in the aisle.
   - question: Can I get the dinner recipes as a fridge sheet?
     answer: >-
-      Yes. There is a separate free download with seven simple dinners, a few
-      ingredients each, matched to this cart. It is a different signup from the
-      grocery checklist.
+      Yes. Leave your email for seven simple dinners, a few ingredients each,
+      matched to this cart. The grocery checklist stays free on the site.
 takeaways:
-  - Every item covers two dinners, so nothing is bought for one night
+  - The big items cover two dinners, so the chicken is cooked once
   - Seven dinners for four came to $42.58 at Walmart (or ~$52.41 with leaner cuts)
 action: Write this week's two-night pairs on the fridge before you shop.
 ---
 
-You do not need a 37-step meal-prep Sunday. You need a cart where nothing is bought for one night.
+You do not need a 37-step meal-prep Sunday. You need a cart where the big items cover two nights.
 
 That is the whole trick. One pack of chicken is Monday's dinner and Tuesday's quesadillas. One pound of ground beef is Wednesday's spaghetti and Thursday's taco bowls. One bag of potatoes is two dinners. Buy for pairs, not for nights, and seven dinners for a family of four came to **$42.58 at Walmart** in November 2026 (or about **$52.41** if you prefer boneless chicken, leaner beef, and cage-free eggs).
 
@@ -73,7 +72,7 @@ This is the grocery hub. Two related guides go deeper on one piece each:
 - [The second grocery trip](/guides/second-grocery-trip-blows-the-week): how a $47 week becomes $90 when you go back midweek.
 - [Packing school lunch without a guilt spiral](/guides/packing-school-lunch-without-a-guilt-spiral): cheap lunch boxes that ride on the same cart.
 
-> Remember: Nothing in the cart gets bought for one night.
+> Remember: The big items cover two nights. Tortillas, pasta, sauce, and bread can finish one plate.
 
 ## The cart
 
@@ -129,9 +128,9 @@ Oil, salt, and whatever seasoning is already in the cabinet are assumed. If the 
 
 **Sun: Fried rice.** Day-old rice from Thursday, a few eggs, onion, the last bag of veg, and any chicken that survived. This is the clean-out night. *About $2.49.*
 
-The nights add up to about $41. The other $3 is what you take home: rice, bread, eggs, and an onion for next week.
+The nights add up to about $41. The other $1.52 is what you take home: rice, bread, eggs, and an onion for next week.
 
-Want the fridge sheet with ingredients and the move for each night? [Get the 7 dinner recipes](#meal-recipes). That is a separate signup from the grocery checklist.
+Want the fridge sheet with ingredients and the move for each night? [Get the 7 dinner recipes](#meal-recipes). The grocery checklist stays free.
 
 ## Breakfast and lunch are a separate line
 
@@ -151,7 +150,7 @@ That is about **$28 more**, so a full week for a family with young kids lands ne
 
 ## The rules
 
-1. **Buy for pairs.** If an item only shows up one night, it either gets a second job or it stays on the shelf.
+1. **Buy for pairs.** The big items cover two nights. Tortillas, pasta, sauce, and bread can finish one plate. A specialty item with no second job stays on the shelf.
 2. **Shop once.** A second trip is how a $47 plan becomes $90 of "we needed milk and also these chips."
 3. **Cook the whole pack.** Half-cooked plans are how the second half goes bad in the fridge on Friday.
 
@@ -160,7 +159,7 @@ These are not discipline rules, they are load-bearing. Break the first one and t
 ## Where the money actually leaks
 
 - **Boneless and pre-cut.** The 4 lb bone-in bag is $1.99 a pound. Boneless, pre-cut, and "family size" trays usually cost more per pound for the same bird. Read the small per-pound number, not the sticker.
-- **Single-night ingredients.** The special cheese for one recipe, the herb you use a teaspoon of. Same rule: no second job, no spot in the cart.
+- **Single-night extras.** The special cheese for one recipe, the herb you use a teaspoon of. If it is not on this cart and it has no second job, it stays on the shelf.
 - **Anything in a cup, pouch, or single serving.** Yogurt cups, applesauce pouches, snack packs. Same food, two to three times the price.
 - **The impulse shelf at the register.** It is at kid eye level on purpose.
 

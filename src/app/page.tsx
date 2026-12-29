@@ -113,8 +113,8 @@ export default async function Home() {
                 One sheet for the fridge
               </h2>
               <p className="mt-2 max-w-xl text-sm leading-6 text-ink-soft">
-                The whole one-page PDF: the cart, the week, the swaps. Sign up
-                and it lands in your inbox, plus the Sunday drop.
+                The whole one-page checklist: the cart, the week, the swaps.
+                Free on the site, no email needed.
               </p>
             </div>
             <div className="mt-6">

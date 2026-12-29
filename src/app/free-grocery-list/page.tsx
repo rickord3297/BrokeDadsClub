@@ -11,10 +11,10 @@ import preview from "../../../public/lead-magnets/grocery-reset-trunk-kit-previe
 export const metadata: Metadata = {
   title: "Free grocery list: 7 family dinners for $42.58",
   description:
-    "A free one-page Walmart grocery list where every item covers two dinners. Seven family dinners came to $42.58.",
+    "A free one-page Walmart grocery list where the big items cover two dinners. Seven family dinners came to $42.58.",
   openGraph: {
     title: "Free grocery list: 7 family dinners for $42.58",
-    description: "A free one-page Walmart grocery list where every item covers two dinners.",
+    description: "A free one-page Walmart grocery list where the big items cover two dinners.",
     url: `${site.url}/free-grocery-list`,
     siteName: site.name,
     type: "website",
@@ -23,13 +23,13 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Free grocery list: 7 family dinners for $42.58",
-    description: "A free one-page Walmart grocery list where every item covers two dinners.",
+    description: "A free one-page Walmart grocery list where the big items cover two dinners.",
     images: [GROCERY_LIST_OG_IMAGE.url],
   },
   ...NOINDEX,
 };
 
-const magnet = LEAD_MAGNETS["grocery-reset-trunk-kit"];
+const magnet = LEAD_MAGNETS["week-dinner-recipes"];
 const SOURCE = "free_grocery_list_landing";
 
 const WEEK = [
@@ -44,7 +44,7 @@ const WEEK = [
 
 const INSIDE = [
   "The whole cart on one page, 14 items, store-brand Walmart prices",
-  "Which two dinners each item covers, so nothing is bought for one night",
+  "Which two dinners the big items cover, so the chicken is cooked once",
   "A swap for every main item when the price jumps",
   "A trunk snack kit for the 5:40 p.m. drive-thru moment",
 ] as const;
@@ -73,19 +73,30 @@ export default function FreeGroceryListPage() {
             7 family dinners for $42.58.
           </h1>
           <p className="mt-4 max-w-xl text-lg leading-8 text-ink-soft">
-            A real Walmart list where every item covers two nights. One pack of chicken
+            A real Walmart list where the big items cover two nights. One pack of chicken
             is Monday&apos;s dinner and Tuesday&apos;s quesadillas.
           </p>
 
           <div id="get-list" className="mt-7 max-w-md scroll-mt-6">
-            <LeadMagnetForm
-              slug={magnet.slug}
-              fileName={magnet.fileName}
-              source={SOURCE}
-              storeSource
-              redirectTo="/thank-you"
-              submitLabel="Send me the list"
-            />
+            <Link
+              href="/resources/grocery-week-checklist"
+              className="inline-flex h-12 items-center rounded-md bg-pine px-6 text-sm font-semibold text-paper transition hover:bg-pine-2"
+            >
+              Open the free checklist
+            </Link>
+            <p className="mt-3 text-sm leading-6 text-ink-soft">
+              No email needed. Want the 7 dinner recipes too? Leave your email.
+            </p>
+            <div className="mt-4">
+              <LeadMagnetForm
+                slug={magnet.slug}
+                fileName={magnet.fileName}
+                source={SOURCE}
+                storeSource
+                redirectTo="/thank-you"
+                submitLabel="Send me the recipes"
+              />
+            </div>
           </div>
 
           <ul className="mt-8 space-y-3">
@@ -112,7 +123,7 @@ export default function FreeGroceryListPage() {
       <section className="border-t border-rule bg-paper-2">
         <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6">
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-rust">The week</p>
-          <h2 className="mt-2 font-display text-3xl text-ink">Nothing gets bought for one night.</h2>
+          <h2 className="mt-2 font-display text-3xl text-ink">The big items cover two nights.</h2>
           <ol className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {WEEK.map((night) => (
               <li key={night.day} className="rounded-lg border border-rule bg-paper px-4 py-3">
@@ -133,12 +144,12 @@ export default function FreeGroceryListPage() {
             Dinners for 3 to 4 people. Store-brand prices checked at Walmart in November 2026.
             Your store will be a little different. Breakfast and lunch are not included.
           </p>
-          <a
-            href="#get-list"
+          <Link
+            href="/resources/grocery-week-checklist"
             className="mt-7 inline-flex h-12 items-center rounded-md bg-pine px-6 text-sm font-semibold text-paper transition hover:bg-pine-2"
           >
-            Send me the free list
-          </a>
+            Open the free checklist
+          </Link>
         </div>
       </section>
 

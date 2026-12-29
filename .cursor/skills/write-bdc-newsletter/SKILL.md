@@ -40,7 +40,7 @@ One issue per Sunday. Never date an issue on a day that is not a Sunday.
 ---
 slug: kebab-case-slug                 # matches the file name after the number
 issueNumber: 4
-title: Short headline, sentence case   # "&" is fine, no dashes
+title: Plain headline that says the thing   # "New Year's Eve drive? Leave before 1 p.m." Not "Leave before 1"
 publishedAt: "YYYY-MM-DD"             # a Sunday, quoted
 readTime: 4 min
 excerpt: >-
@@ -50,20 +50,15 @@ takeaways:                             # exactly 3, quoted, one sentence each
 featuredGuideSlug: live-guide-slug     # usually the lead
 featuredGuideNote: >-
   1-2 sentences on why this guide, this week.
-whatYouMissed:                         # 2-3 items, all live by publishedAt
-  - title: Exact page title
-    href: /guides/slug                 # or /resources/slug or /shop/slug
-    type: guide                        # guide | printable | shop
-    description: One sentence, concrete.
-deals:                                 # exactly 3, tied to the lead topic
+whatYouMissed: []                      # leave empty; the featured guide is the one link
+deals:                                 # exactly 1, tied to the lead tactic
   - title: Plain product name
     merchant: Amazon                   # must be an approved merchant (src/lib/affiliate.ts)
-    targetPrice: Under $25
+    asin: B00PKNO7LK                   # required for Amazon; a search URL is not a pick
+    url: B00PKNO7LK
+    targetPrice: Under $30             # our number. Never quote an Amazon price or a "was" price.
     note: What makes it worth it, or what to skip. One or two sentences.
-    url: https://www.amazon.com/s?k=search+terms   # search URL or ASIN
-shopPick:                              # optional; one product from SHOP_LINEUP_SLUGS (src/lib/products.ts)
-  slug: dad-of-all-trades-tee
-  note: One plain sentence on why this week. No urgency, no fake scarcity.
+replyQuestion: One question a dad can answer in a sentence.
 ---
 
 Body: the Sunday Note.
@@ -71,22 +66,23 @@ Body: the Sunday Note.
 
 ### Sunday Note body
 
-- 150-250 words. 3 to 5 short paragraphs.
-- Open with the problem in a concrete moment ("Thursday at 5:40 p.m."), not a greeting.
+- About 150-250 words. 3 to 5 short paragraphs. A tight note is fine if the dad is actually in it.
+- Open with the problem in a concrete moment, written for the Sunday 9 a.m. Central send. Do not describe Sunday evening as already happening.
+- Put the Chicago-area dad of two with a desk job in the note. One real detail from that week, not a traffic bulletin.
+- Do not repeat the previous issue's tactic, forecast, or dollar figure.
 - One tactic, **bolded** once or twice. Link the guide or printable inline with a relative link.
-- End with one thing to do this week, then `See you next Sunday.` on its own line.
+- End with one thing to do this week, then `See you next Sunday.` on its own line. The reply question lives in frontmatter, not in the body.
 - Only paragraphs, bold, links, bullet lists, and `>` quotes. No tables or images (the email renderer does not support them).
 
 ### Deals
 
-- Three items that serve the lead tactic. Things a dad would actually use, not gadgets.
-- Target prices a real listing hits. "Under $X" beats exact prices that go stale.
-- Search URLs (`https://www.amazon.com/s?k=...`) are fine when there is no specific ASIN.
+- One item that serves the lead tactic. A product you picked, linked by ASIN.
+- Target price only. Amazon's Associates rules do not allow a hand-checked Amazon price or a "was $X on [date]" line. "Under $X" is the safe form.
+- Do not use a search URL.
 
 ### Shop pick
 
-- Every issue shows one "From the shop" item after the deals, on the site and in the email. Without `shopPick`, it rotates through the lineup by issue number.
-- Set `shopPick` when a product fits the week. Do not promise holiday delivery: print-on-demand orders take days to print before they ship.
+- Leave the shop out unless Ricky asks for a product that week. No automatic rotation.
 
 ## Voice
 
@@ -101,6 +97,7 @@ Same as `.cursor/skills/write-bdc-guide/SKILL.md`:
 - [ ] `publishedAt` is a Sunday and no other issue uses it
 - [ ] `issueNumber` is the next number; file name prefix matches
 - [ ] Every `whatYouMissed` href and `featuredGuideSlug` is live by `publishedAt`
-- [ ] Lead topic and deals differ from the last two issues
+- [ ] Lead topic differs from the last two issues, and the deal is one ASIN with a target price only
+- [ ] Title says what the reader gets, and the note is timed for Sunday morning
 - [ ] No em or en dashes anywhere in the file
 - [ ] `npm run build` passes
