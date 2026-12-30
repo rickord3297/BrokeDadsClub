@@ -40,6 +40,8 @@ export const GUIDE_SEASONS: Record<string, SeasonId> = {
   "four-seats-or-one-car": "thanksgiving",
   "the-basket-is-the-dinner": "thanksgiving",
   "the-pie-is-the-assignment": "thanksgiving",
+  "the-car-leaves-before-noon": "thanksgiving",
+  "the-donut-ends-at-the-bell": "thanksgiving",
   "nfl-on-a-budget": "nfl",
   "nfl-sunday-without-a-thousand-dollar-stream": "nfl",
   "one-nfl-game-for-four-is-a-second-vacation": "nfl",

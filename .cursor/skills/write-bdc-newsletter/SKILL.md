@@ -99,5 +99,6 @@ Same as `.cursor/skills/write-bdc-guide/SKILL.md`:
 - [ ] Every `whatYouMissed` href and `featuredGuideSlug` is live by `publishedAt`
 - [ ] Lead topic differs from the last two issues, and the deal is one ASIN with a target price only
 - [ ] Title says what the reader gets, and the note is timed for Sunday morning
+- [ ] Keep the slug unchanged if you retitle an issue that already has links
 - [ ] No em or en dashes anywhere in the file
 - [ ] `npm run build` passes

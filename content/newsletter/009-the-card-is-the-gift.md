@@ -1,7 +1,7 @@
 ---
 slug: the-card-is-the-gift
 issueNumber: 9
-title: The card is the gift
+title: Teacher thank-you before break? Write a card.
 publishedAt: "2026-11-22"
 readTime: 4 min
 excerpt: >-

@@ -41,10 +41,10 @@ export function NewsletterSignupCard({
           <NewsletterForm
             variant="inline"
             source={source}
-            submitLabel="Keep me posted"
+            submitLabel="Send me the recipes"
             successMessage={site.weekStart.success}
-            successHref="/resources/grocery-week-checklist"
-            successLinkLabel="Print the grocery checklist"
+            successHref="/api/lead-magnets/week-dinner-recipes"
+            successLinkLabel="Download the recipes"
             showArchiveLink={showArchiveLink}
           />
         </div>

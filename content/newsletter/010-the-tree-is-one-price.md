@@ -1,7 +1,7 @@
 ---
 slug: the-tree-is-one-price
 issueNumber: 10
-title: The tree is one price
+title: Buying a Christmas tree? Pick one price.
 publishedAt: "2026-11-29"
 readTime: 4 min
 excerpt: >-

@@ -102,7 +102,7 @@ export default function AboutPage() {
         </p>
       </div>
 
-      <aside className="mt-12 border-t border-rule pt-8">
+      <aside id="contact" className="mt-12 scroll-mt-24 border-t border-rule pt-8">
         <p className="text-xs font-semibold uppercase tracking-[0.18em] text-rust">
           Contact us
         </p>

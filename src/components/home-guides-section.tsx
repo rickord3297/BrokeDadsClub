@@ -2,26 +2,40 @@ import Link from "next/link";
 import { GuideCard } from "@/components/guide-card";
 import type { GuideListItem } from "@/lib/guide-model";
 import { GUIDE_PILLARS } from "@/lib/guide-pillars";
+import { seasonStatusForSlug } from "@/lib/guide-season";
 import { START_HERE_SLUGS } from "@/lib/guides";
 
 const LATEST_COUNT = 10;
+const HOME_LATEST_SLUGS = [
+  "the-heat-bill-before-it-gets-cold",
+  "second-grocery-trip-blows-the-week",
+  "cheap-weekend-not-just-screens",
+] as const;
 
 export function HomeGuidesSection({
   guides,
-  chronological,
 }: {
   guides: GuideListItem[];
-  /** Newest-first for the Latest list (not seasonal browse rank). */
-  chronological: GuideListItem[];
 }) {
   const bySlug = new Map(guides.map((guide) => [guide.slug, guide]));
   const featured = START_HERE_SLUGS.map((slug) => bySlug.get(slug)).filter(
     (guide): guide is GuideListItem => Boolean(guide),
   );
   const featuredSlugs = new Set(featured.map((guide) => guide.slug));
-  const latest = chronological
-    .filter((guide) => !featuredSlugs.has(guide.slug))
-    .slice(0, LATEST_COUNT);
+  const currentGuides = guides.filter(
+    (guide) =>
+      !featuredSlugs.has(guide.slug) &&
+      seasonStatusForSlug(guide.slug) !== "expired",
+  );
+  const pinnedLatest = HOME_LATEST_SLUGS.flatMap((slug) => {
+    const guide = bySlug.get(slug);
+    return guide && !featuredSlugs.has(guide.slug) ? [guide] : [];
+  });
+  const pinnedSlugs = new Set(pinnedLatest.map((guide) => guide.slug));
+  const latest = [
+    ...pinnedLatest,
+    ...currentGuides.filter((guide) => !pinnedSlugs.has(guide.slug)),
+  ].slice(0, LATEST_COUNT);
 
   const topics = GUIDE_PILLARS.filter((pillar) =>
     guides.some((guide) => guide.category === pillar.category),

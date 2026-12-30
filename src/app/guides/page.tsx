@@ -232,7 +232,7 @@ export default async function GuidesPage({
         <NewsletterSignupCard
           kicker="New guides"
           title="Sign up to stay informed"
-          body="One email on Sunday when a new guide drops, plus the free grocery checklist to start the week."
+          body="Get the 7 dinner recipes, then one email on Sunday when a new guide drops."
           source="guides_index"
         />
       </div>

@@ -1,7 +1,7 @@
 ---
 slug: four-seats-or-one-car
 issueNumber: 7
-title: Four seats or one car
+title: Thanksgiving with four people? Fly or drive.
 publishedAt: "2026-11-08"
 readTime: 4 min
 excerpt: >-

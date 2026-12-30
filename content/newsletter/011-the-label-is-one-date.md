@@ -1,7 +1,7 @@
 ---
 slug: the-label-is-one-date
 issueNumber: 11
-title: The label is one date
+title: Mailing gifts? Here's your USPS deadline.
 publishedAt: "2026-12-06"
 readTime: 4 min
 excerpt: >-

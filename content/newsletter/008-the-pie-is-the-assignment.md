@@ -1,7 +1,7 @@
 ---
 slug: the-pie-is-the-assignment
 issueNumber: 8
-title: The pie is the assignment
+title: Told to just bring dessert? Bring one pie.
 publishedAt: "2026-11-15"
 readTime: 4 min
 excerpt: >-

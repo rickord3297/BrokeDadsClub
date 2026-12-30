@@ -1,7 +1,7 @@
 ---
 slug: the-porch-bowl-is-one-bag
 issueNumber: 6
-title: The porch bowl is one bag
+title: Halloween candy for the porch? Buy one bag.
 publishedAt: "2026-11-01"
 readTime: 4 min
 excerpt: >-

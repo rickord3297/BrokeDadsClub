@@ -196,9 +196,9 @@ export default async function DealsPage() {
         <InlineEmailBar
           embedded
           source="deals_watchlist_alerts"
-          title="Email me when these drop below target"
-          body="Join the Sunday list. When a watchlist item is worth buying, we call it out in the Dispatch. The grocery checklist stays free on the site."
-          submitLabel="Watch the list"
+          title="Get one deal worth buying each Sunday."
+          body="Join the Sunday list. Each Dispatch has one deal worth buying. The grocery checklist stays free on the site."
+          submitLabel="Send me the recipes"
         />
       </div>
 

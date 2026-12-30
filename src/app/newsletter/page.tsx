@@ -66,7 +66,7 @@ export default function NewsletterPage() {
           id="subscribe"
           kicker="Sunday Dispatch"
           title="Sign up to stay informed"
-          body="One email every Sunday at 9am Central, plus the free grocery checklist to start the week."
+          body="Get the 7 dinner recipes, then one email every Sunday at 9am Central."
           source="newsletter_index"
           headingLevel="h2"
           showArchiveLink={false}

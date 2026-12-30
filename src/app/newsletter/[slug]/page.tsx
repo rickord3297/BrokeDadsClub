@@ -158,8 +158,10 @@ export default async function NewsletterIssuePage({
 
       {issue.replyQuestion ? (
         <p className="mt-10 rounded-xl border border-rule bg-paper-2/60 px-5 py-4 text-base leading-7 text-ink">
-          <span className="font-semibold">Hit reply. </span>
-          {issue.replyQuestion}
+          {issue.replyQuestion}{" "}
+          <Link href="/about#contact" className="font-medium text-pine hover:text-rust">
+            Send your answer on the contact form.
+          </Link>
         </p>
       ) : null}
 

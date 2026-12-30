@@ -218,7 +218,7 @@ export function getGuide(slug: string): Guide | null {
 export const START_HERE_SLUGS = [
   "the-dad-tax",
   "the-47-dollar-grocery-week",
-  "school-supply-list",
+  "second-grocery-trip-blows-the-week",
   "talking-to-kids-about-money",
 ] as const;
 

@@ -1,7 +1,7 @@
 ---
 slug: the-swap-is-five-dollars
 issueNumber: 12
-title: The swap is five dollars
+title: Class party swap? Spend five dollars.
 publishedAt: "2026-12-13"
 readTime: 4 min
 excerpt: >-

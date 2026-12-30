@@ -1,7 +1,7 @@
 ---
 slug: the-book-fair-is-one-number
 issueNumber: 5
-title: The book fair is one number
+title: School book fair? Send one number.
 publishedAt: "2026-10-25"
 readTime: 4 min
 excerpt: >-
