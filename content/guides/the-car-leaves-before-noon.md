@@ -10,7 +10,7 @@ excerpt: >-
 category: Time
 readTime: 6 min
 publishedAt: "2026-11-24"
-updatedAt: "2026-11-19"
+updatedAt: "2026-12-31"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-10-01"
@@ -22,11 +22,11 @@ keywords:
   - tuesday vs wednesday thanksgiving traffic
   - thanksgiving drive with kids snacks
 related:
+  - christmas-on-a-budget-for-dads
   - four-seats-or-one-car
   - gas-station-dinner
   - the-pie-is-the-assignment
   - the-basket-is-the-dinner
-  - explaining-we-cant-go
 takeaways:
   - Tuesday's worst window is 2 to 8 p.m. Leave before 1
   - Wednesday's jam is noon to 7 p.m. Leave before noon
@@ -121,5 +121,7 @@ Do this before the group thread picks 3 p.m. because that is when people get off
 - Tires and fluids the night before. No new gear.
 
 > Say: "Car leaves before noon. I'll text when we're on the road."
+
+The trip home uses a different hour. New Year's Eve, leave before 1 p.m. Coming home Sunday, January 3, leave before noon. That clock is in [Christmas on a budget for dads](/guides/christmas-on-a-budget-for-dads).
 
 Broke does not mean broken. Leaving while the coffee is still warm is a real Thanksgiving drive. The 3 p.m. start is how a simple trip becomes the jam everybody already posted.

@@ -10,7 +10,7 @@ excerpt: >-
 category: Money
 readTime: 6 min
 publishedAt: "2026-11-03"
-updatedAt: "2026-10-28"
+updatedAt: "2026-12-31"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-10-01"
@@ -22,10 +22,10 @@ keywords:
   - how much are thanksgiving plane tickets
   - grandparents fly for thanksgiving instead
 related:
-  - dad-math
+  - christmas-on-a-budget-for-dads
+  - the-car-leaves-before-noon
   - explaining-we-cant-go
   - the-47-dollar-grocery-week
-  - the-heat-bill-before-it-gets-cold
   - the-dad-tax
 takeaways:
   - Four average Thanksgiving seats are $1,608 before a bag
@@ -93,7 +93,7 @@ If they cannot travel, you are back to four seats or the car. That is a choice. 
 
 AAA listed the national average for regular at **$4.25 a gallon** on October 28, 2026. The figure on the page that day was $4.247. At 25 miles a gallon, every 100 miles of the round trip is 4 gallons, about $17. A 1,000-mile round trip is 40 gallons, about **$170**.
 
-That $170 is gas only. A hotel on the way, tolls, and a drive-through can pass a cheap pair of tickets. Write the miles before you announce the drive. If the map says two days each way, price the beds out loud. If it says one long day, the car is usually the cheaper seat.
+That $170 is gas only. A hotel on the way, tolls, and a drive-through can pass a cheap pair of tickets. Write the miles before you announce the drive. If the map says two days each way, price the beds out loud. If it says one long day, the car is usually the cheaper seat. If the plan is one car, write the leave time too. [The car leaves before noon](/guides/the-car-leaves-before-noon).
 
 > Say: "We're driving. I wrote the miles down."
 
@@ -110,6 +110,8 @@ Write three lines. Text one of them. Do not text all three and let the group pic
 > To your kid: "We're doing Thanksgiving here. Or we drive. Not four plane seats."
 
 ## The point
+
+The trip home uses a different clock. New Year's Eve, leave before 1 p.m. Sunday, January 3, leave before noon. The rest of the December asks are in [Christmas on a budget for dads](/guides/christmas-on-a-budget-for-dads).
 
 Broke does not mean broken. The table can be your kitchen. The visit can be two people on a Tuesday flight. The car can be the plan when the miles are short enough to say out loud. Four Sunday seats are how a Thursday dinner turns into a bill you still feel in January.
 
