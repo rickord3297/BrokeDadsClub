@@ -12,7 +12,7 @@ excerpt: >-
 category: Money
 readTime: 6 min
 publishedAt: "2026-10-10"
-updatedAt: "2026-10-10"
+updatedAt: "2027-01-01"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-08-01"
@@ -67,7 +67,7 @@ You need one figure, not a spreadsheet.
 - Gas or electric: last January, plus December if January was a weird month.
 - Rent with heat included: you are done. Say that out loud so nobody stress-buys a space heater that quietly becomes the electric bill.
 
-Write it on a sticky note. Round it. "$1,800 last year" is more useful than a reconstruction project at 10 p.m.
+Write it on a sticky note. Round it. "$1,800 last year" is more useful than a reconstruction project at 10 p.m. If you want last winter, the one call, and the rooms that stay warm on one page, print the [winter heat number card](/resources/winter-heat-number-card).
 
 If you cannot find the bill, call and ask for last winter's total. That is a normal request. You are not confessing anything.
 
