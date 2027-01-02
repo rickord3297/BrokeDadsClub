@@ -12,7 +12,7 @@ excerpt: >-
 category: Money
 readTime: 14 min
 publishedAt: "2026-12-18"
-updatedAt: "2026-12-18"
+updatedAt: "2027-01-02"
 status: published
 priceYear: 2026
 priceRefreshBy: "2027-10-15"
@@ -32,6 +32,7 @@ related:
   - explaining-we-cant-go
   - talking-to-kids-about-money
   - four-seats-or-one-car
+  - the-car-leaves-before-noon
   - gas-station-dinner
   - the-47-dollar-grocery-week
 takeaways:
@@ -251,7 +252,7 @@ The rest of the 2026 table:
 
 If school or work kills Wednesday morning, do not join the 11 a.m. jam on purpose. Use Thursday before noon or Christmas morning.
 
-Gas does not care what time you leave. AAA put regular at $3.46 a gallon on December 10, 2026, more than 50 cents above a year earlier. A 15-gallon fill is $51.90. Pack food the night before so the plaza is not dinner: [gas station dinner](/guides/gas-station-dinner) has the plan. Flying versus driving is its own math in [four seats or one car](/guides/four-seats-or-one-car).
+Gas does not care what time you leave. AAA put regular at $3.46 a gallon on December 10, 2026, more than 50 cents above a year earlier. A 15-gallon fill is $51.90. Pack food the night before so the plaza is not dinner: [gas station dinner](/guides/gas-station-dinner) has the plan. Flying versus driving is its own math in [four seats or one car](/guides/four-seats-or-one-car). Thanksgiving leave windows are a different clock. Tuesday and Wednesday hours are in [the car leaves before noon](/guides/the-car-leaves-before-noon).
 
 > Say: "Car leaves before 10. I'll text when we're on the road."
 

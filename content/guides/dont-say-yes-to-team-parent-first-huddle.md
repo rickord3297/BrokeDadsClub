@@ -9,7 +9,7 @@ excerpt: >-
 category: Time
 readTime: 6 min
 publishedAt: "2026-09-28"
-updatedAt: "2026-09-28"
+updatedAt: "2027-01-02"
 status: published
 keywords:
   - team parent volunteer
@@ -22,6 +22,7 @@ related:
   - the-sports-signup-fee-you-didnt-budget-for
   - dropping-one-activity-so-the-week-can-breathe
   - tagging-along-without-becoming-furniture
+  - the-donut-ends-at-the-bell
   - the-dad-tax
 takeaways:
   - One concrete help beats a vague yes to everything
@@ -76,7 +77,7 @@ Bad first-huddle yeses:
 - "Sure, I'll figure out the app"
 - Owning fundraising before you know the all-in sports cost
 
-Same energy as [tagging along without becoming furniture](/guides/tagging-along-without-becoming-furniture): present and useful, not the new operations manager.
+Same energy as [tagging along without becoming furniture](/guides/tagging-along-without-becoming-furniture): present and useful, not the new operations manager. A school dad breakfast is the same shape. Show up, then leave at the bell: [the donut ends at the bell](/guides/the-donut-ends-at-the-bell).
 
 > Say: "I can take October 12 snack. I cannot run the calendar."
 
